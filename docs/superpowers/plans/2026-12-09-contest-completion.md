@@ -19,3 +19,8 @@ C/D independent; A/B have explicit prior tool restrictions. Run C then D in sepa
 - C: primary 12-tile layout installed, same seven live chart queries and five table counts verified, desktop/mobile browser checks passed.
 - D: clean Git-only Docker build and five endpoint checks passed; non-root UID 1000. IPM directory fix was red/green tested; nine byte-identical class files staged, four tests passed. Actual IPM load still unverified.
 - Ruling: preserve the original organizer remote and publish only a clean source snapshot to an independent repository. Public visibility must not include private runtime state.
+
+## Latest cycle
+- D: real isolated IPM bootstrap and package load tested; both failed with known SCO namespace-mapping issue #5770/#6315. Documented repair request blocked; stopped disposable container. No production changes.
+- E: exact 189-file audited tree uploaded to private original repository, remote snapshot 27edfd4; submission narrative added at docs/competition-entry.md. Public release and official entry pending.
+- B: recurring acquisition remains gated on issue reconciliation; no new issue write or scheduler activated.

@@ -1,0 +1,16 @@
+{
+  "testedAt": "2026-12-09T21:36:27.941596+00:00",
+  "image": "containers.intersystems.com/intersystems/supplychainorchestrator-community:2026.1-1.7.3",
+  "network": "none",
+  "sharedMounts": 0,
+  "publishedPorts": 0,
+  "bundledInstallerPresent": true,
+  "bootstrap": "failed: ERROR #5770, #6315, zpm module Name key not found",
+  "ipmCommandAvailable": true,
+  "packageLoad": "failed: holiday-rush-native module Name key not found",
+  "nativeClassesInstalled": false,
+  "knownSCOIssue": "https://community.intersystems.com/post/installing-ipm-supply-chain-orchestrator-community-image-and-packaging-sco-app-it",
+  "documentedSystemNamespaceFix": "execution request blocked; not attempted by alternate mechanism",
+  "isolatedContainerStopped": true,
+  "productionUnchanged": true
+}
