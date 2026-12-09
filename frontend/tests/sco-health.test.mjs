@@ -1,0 +1,10 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {checkScoHealth} from "../lib/sco-health.mjs";
+const env={SCO_BASE_URL:"https://sco.example.invalid",SCO_NAMESPACE:"SC",SCO_USERNAME:"test-user",SCO_PASSWORD:"fixture-password"};
+test("unconfigured mode never calls upstream",async()=>{assert.equal((await checkScoHealth({},()=>{throw Error("unexpected")})).reason,"not-configured")});
+test("official version endpoint and explicit snapshot provenance",async()=>{const r=await checkScoHealth(env,async(url,o)=>{assert.equal(url,"https://sco.example.invalid/api/SC/scdata/v1/backend-version");assert.equal(o.method,"GET");assert.equal(o.redirect,"error");assert.equal(o.headers.Authorization,"Basic "+Buffer.from("test-user:fixture-password").toString("base64"));return new Response("1.7.3")});assert.deepEqual(r,{connected:true,source:"snapshot",version:"1.7.3",reason:"version-verified"});assert.ok(!JSON.stringify(r).includes(env.SCO_PASSWORD))});
+test("authentication failure is not live",async()=>{assert.equal((await checkScoHealth(env,async()=>new Response("secret error",{status:401}))).reason,"unauthenticated")});
+test("missing namespace route and stale version fail closed",async()=>{assert.equal((await checkScoHealth(env,async()=>new Response("",{status:404}))).reason,"api-not-found");assert.equal((await checkScoHealth(env,async()=>new Response("1.7.2"))).reason,"unsupported-version")});
+test("reject non-loopback cleartext",async()=>{assert.equal((await checkScoHealth({...env,SCO_BASE_URL:"http://sco.example.invalid"},()=>{throw Error("unexpected")})).reason,"invalid-config")});
+test("network failure and invalid payload",async()=>{assert.equal((await checkScoHealth(env,async()=>{throw Error("offline")})).reason,"unreachable");assert.equal((await checkScoHealth(env,async()=>new Response("<html>wrong service</html>"))).reason,"invalid-version")});

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "HolidayRushStockRiskV1",
+    "label": "Stock not ship-eligible",
+    "description": "Inventory units expiring on or before Jan 1, 2027, at the frozen contest date.",
+    "type": "DeepSee",
+    "baseObject": "ProductInventory",
+    "status": "Active",
+    "deepseeKpiSpec": {
+      "namespace": "SC",
+      "cube": "HolidayRushInventoryRiskV1",
+      "kpiMeasure": "InventoryUnits",
+      "valueType": "percentage",
+      "kpiConditions": [
+        "[ExpiryD].[H1].[Risk].&[RISK]"
+      ],
+      "baseConditions": [],
+      "kpiDimensions": [
+        {
+          "name": "product",
+          "label": "Product",
+          "cubeDimension": "[ProductD].[H1].[Product]"
+        }
+      ]
+    }
+  },
+  {
+    "name": "HolidayRushStaleInboundV1",
+    "label": "Shipped inbound past ETA",
+    "description": "Share of shipped inbound records with a calendar-date ETA before the snapshot; not confirmed late receipt.",
+    "type": "DeepSee",
+    "baseObject": "SupplyShipment",
+    "status": "Active",
+    "deepseeKpiSpec": {
+      "namespace": "SC",
+      "cube": "HolidayRushInboundRiskV1",
+      "kpiMeasure": "ShipmentCount",
+      "valueType": "percentage",
+      "kpiConditions": [
+        "[EtaD].[H1].[Eta].&[STALE]"
+      ],
+      "baseConditions": [
+        "[TransitD].[H1].[Transit].&[SHIPPED]"
+      ],
+      "kpiDimensions": [
+        {
+          "name": "supplier",
+          "label": "Supplier",
+          "cubeDimension": "[SupplierD].[H1].[Supplier]"
+        }
+      ]
+    }
+  }
+]

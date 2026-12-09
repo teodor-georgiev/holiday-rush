@@ -1,0 +1,643 @@
+{
+  "orders": 3620,
+  "lots": 120,
+  "products": 24,
+  "suppliers": 6,
+  "rows": 30938,
+  "weeks": [
+    {
+      "week": "12-07",
+      "quantity": 120.0
+    },
+    {
+      "week": "12-08",
+      "quantity": 1080.0
+    },
+    {
+      "week": "12-09",
+      "quantity": 400.0
+    },
+    {
+      "week": "12-13",
+      "quantity": 140.0
+    },
+    {
+      "week": "12-14",
+      "quantity": 450.0
+    },
+    {
+      "week": "12-15",
+      "quantity": 410.0
+    },
+    {
+      "week": "12-16",
+      "quantity": 140.0
+    },
+    {
+      "week": "12-21",
+      "quantity": 60.0
+    },
+    {
+      "week": "12-22",
+      "quantity": 810.0
+    },
+    {
+      "week": "12-23",
+      "quantity": 320.0
+    },
+    {
+      "week": "12-28",
+      "quantity": 420.0
+    },
+    {
+      "week": "12-29",
+      "quantity": 780.0
+    },
+    {
+      "week": "12-30",
+      "quantity": 250.0
+    },
+    {
+      "week": "01-04",
+      "quantity": 120.0
+    },
+    {
+      "week": "01-05",
+      "quantity": 500.0
+    },
+    {
+      "week": "01-06",
+      "quantity": 280.0
+    },
+    {
+      "week": "01-07",
+      "quantity": 690.0
+    },
+    {
+      "week": "01-11",
+      "quantity": 370.0
+    },
+    {
+      "week": "01-12",
+      "quantity": 610.0
+    },
+    {
+      "week": "01-13",
+      "quantity": 330.0
+    },
+    {
+      "week": "01-18",
+      "quantity": 350.0
+    },
+    {
+      "week": "01-19",
+      "quantity": 380.0
+    },
+    {
+      "week": "01-20",
+      "quantity": 410.0
+    },
+    {
+      "week": "01-25",
+      "quantity": 350.0
+    },
+    {
+      "week": "01-26",
+      "quantity": 840.0
+    },
+    {
+      "week": "01-27",
+      "quantity": 360.0
+    }
+  ],
+  "snapshot": "2026-12-11",
+  "inventoryUnits": 122783.0,
+  "inventoryStatus": [
+    {
+      "name": "Eligible",
+      "value": 53123.0
+    },
+    {
+      "name": "Expiring ≤21 days",
+      "value": 64569.0
+    },
+    {
+      "name": "Expired",
+      "value": 5091.0
+    }
+  ],
+  "riskUnits": 69660.0,
+  "onTimeRate": 59.6,
+  "delivered": 1667,
+  "lateOpenOrders": 2,
+  "supplierStats": [
+    {
+      "name": "North Pole Confections",
+      "id": "SUP-0001",
+      "total": 304,
+      "rate": 55.6
+    },
+    {
+      "name": "Golden Oven Bakery",
+      "id": "SUP-0002",
+      "total": 292,
+      "rate": 56.5
+    },
+    {
+      "name": "Prairie Crunch Snacks",
+      "id": "SUP-0005",
+      "total": 267,
+      "rate": 57.3
+    },
+    {
+      "name": "Ribbon & Box Packaging",
+      "id": "SUP-0006",
+      "total": 269,
+      "rate": 60.2
+    },
+    {
+      "name": "Harvest Hollow Nut Co.",
+      "id": "SUP-0004",
+      "total": 259,
+      "rate": 61.8
+    },
+    {
+      "name": "Cocoa Ridge Chocolatiers",
+      "id": "SUP-0003",
+      "total": 276,
+      "rate": 67.0
+    }
+  ],
+  "riskLots": [
+    {
+      "product": "Chocolate Covered Pretzels (8 oz)",
+      "quantity": 230.0,
+      "expires": "2026-11-21",
+      "status": "Expired"
+    },
+    {
+      "product": "Milk Chocolate Truffles (12 ct)",
+      "quantity": 340.0,
+      "expires": "2026-11-24",
+      "status": "Expired"
+    },
+    {
+      "product": "Gingerbread Cookies (10 ct)",
+      "quantity": 320.0,
+      "expires": "2026-11-30",
+      "status": "Expired"
+    },
+    {
+      "product": "Gift Basket & Wrap Set",
+      "quantity": 1766.0,
+      "expires": "2026-11-30",
+      "status": "Expired"
+    },
+    {
+      "product": "Caramel Popcorn Tin",
+      "quantity": 1725.0,
+      "expires": "2026-12-02",
+      "status": "Expired"
+    },
+    {
+      "product": "Caramel Popcorn Tin",
+      "quantity": 90.0,
+      "expires": "2026-12-02",
+      "status": "Expired"
+    },
+    {
+      "product": "Dark Chocolate Santas",
+      "quantity": 350.0,
+      "expires": "2026-12-09",
+      "status": "Expired"
+    },
+    {
+      "product": "Cranberry Granola Bars (6 ct)",
+      "quantity": 270.0,
+      "expires": "2026-12-09",
+      "status": "Expired"
+    },
+    {
+      "product": "Roasted Cinnamon Almonds (8 oz)",
+      "quantity": 410.0,
+      "expires": "2026-12-12",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Cranberry Granola Bars (6 ct)",
+      "quantity": 2190.0,
+      "expires": "2026-12-12",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Butter Sugar Cookies (12 ct)",
+      "quantity": 1690.0,
+      "expires": "2026-12-14",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Hot Cocoa Mix (6 pk)",
+      "quantity": 710.0,
+      "expires": "2026-12-14",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Honey Roasted Cashews (8 oz)",
+      "quantity": 240.0,
+      "expires": "2026-12-14",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Cranberry Granola Bars (6 ct)",
+      "quantity": 3152.0,
+      "expires": "2026-12-14",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Peppermint Bark (8 oz)",
+      "quantity": 2239.0,
+      "expires": "2026-12-15",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread Cookies (10 ct)",
+      "quantity": 30.0,
+      "expires": "2026-12-15",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Hot Cocoa Mix (6 pk)",
+      "quantity": 730.0,
+      "expires": "2026-12-15",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Caramel Popcorn Tin",
+      "quantity": 610.0,
+      "expires": "2026-12-15",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gift Basket & Wrap Set",
+      "quantity": 1190.0,
+      "expires": "2026-12-15",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Butter Sugar Cookies (12 ct)",
+      "quantity": 3570.0,
+      "expires": "2026-12-16",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Peppermint Bark (8 oz)",
+      "quantity": 480.0,
+      "expires": "2026-12-17",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Mixed Holiday Nuts (16 oz)",
+      "quantity": 1080.0,
+      "expires": "2026-12-17",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Cranberry Granola Bars (6 ct)",
+      "quantity": 2210.0,
+      "expires": "2026-12-17",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Honey Roasted Cashews (8 oz)",
+      "quantity": 500.0,
+      "expires": "2026-12-18",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Mixed Holiday Nuts (16 oz)",
+      "quantity": 690.0,
+      "expires": "2026-12-18",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Butter Sugar Cookies (12 ct)",
+      "quantity": 3910.0,
+      "expires": "2026-12-19",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Shortbread Tin",
+      "quantity": 780.0,
+      "expires": "2026-12-19",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Honey Roasted Cashews (8 oz)",
+      "quantity": 250.0,
+      "expires": "2026-12-19",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Mixed Holiday Nuts (16 oz)",
+      "quantity": 1060.0,
+      "expires": "2026-12-19",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Cranberry Granola Bars (6 ct)",
+      "quantity": 1920.0,
+      "expires": "2026-12-19",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread Cookies (10 ct)",
+      "quantity": 30.0,
+      "expires": "2026-12-20",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread House Kit",
+      "quantity": 170.0,
+      "expires": "2026-12-20",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Dark Chocolate Santas",
+      "quantity": 40.0,
+      "expires": "2026-12-20",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Roasted Cinnamon Almonds (8 oz)",
+      "quantity": 920.0,
+      "expires": "2026-12-20",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Honey Roasted Cashews (8 oz)",
+      "quantity": 669.0,
+      "expires": "2026-12-20",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Caramel Popcorn Tin",
+      "quantity": 1110.0,
+      "expires": "2026-12-20",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Caramel Popcorn Tin",
+      "quantity": 700.0,
+      "expires": "2026-12-20",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Milk Chocolate Truffles (12 ct)",
+      "quantity": 1260.0,
+      "expires": "2026-12-21",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Dark Chocolate Santas",
+      "quantity": 100.0,
+      "expires": "2026-12-21",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Roasted Cinnamon Almonds (8 oz)",
+      "quantity": 1370.0,
+      "expires": "2026-12-21",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Hot Cocoa Mix (6 pk)",
+      "quantity": 1170.0,
+      "expires": "2026-12-23",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Mixed Holiday Nuts (16 oz)",
+      "quantity": 1020.0,
+      "expires": "2026-12-23",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Butter Sugar Cookies (12 ct)",
+      "quantity": 6164.0,
+      "expires": "2026-12-24",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread Cookies (10 ct)",
+      "quantity": 30.0,
+      "expires": "2026-12-24",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread House Kit",
+      "quantity": 110.0,
+      "expires": "2026-12-24",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Shortbread Tin",
+      "quantity": 920.0,
+      "expires": "2026-12-24",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Dark Chocolate Santas",
+      "quantity": 100.0,
+      "expires": "2026-12-24",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread House Kit",
+      "quantity": 300.0,
+      "expires": "2026-12-25",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Milk Chocolate Truffles (12 ct)",
+      "quantity": 1620.0,
+      "expires": "2026-12-25",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gift Basket & Wrap Set",
+      "quantity": 1100.0,
+      "expires": "2026-12-26",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Butter Sugar Cookies (12 ct)",
+      "quantity": 3560.0,
+      "expires": "2026-12-27",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Chocolate Covered Pretzels (8 oz)",
+      "quantity": 1100.0,
+      "expires": "2026-12-27",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Hot Cocoa Mix (6 pk)",
+      "quantity": 480.0,
+      "expires": "2026-12-28",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Chocolate Covered Pretzels (8 oz)",
+      "quantity": 2710.0,
+      "expires": "2026-12-28",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Hot Cocoa Mix (6 pk)",
+      "quantity": 670.0,
+      "expires": "2026-12-29",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Cranberry Granola Bars (6 ct)",
+      "quantity": 1270.0,
+      "expires": "2026-12-29",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Peppermint Bark (8 oz)",
+      "quantity": 1170.0,
+      "expires": "2026-12-30",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread House Kit",
+      "quantity": 536.0,
+      "expires": "2026-12-30",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Shortbread Tin",
+      "quantity": 1149.0,
+      "expires": "2026-12-30",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Gingerbread Cookies (10 ct)",
+      "quantity": 70.0,
+      "expires": "2027-01-01",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Milk Chocolate Truffles (12 ct)",
+      "quantity": 2900.0,
+      "expires": "2027-01-01",
+      "status": "Expiring ≤21 days"
+    },
+    {
+      "product": "Honey Roasted Cashews (8 oz)",
+      "quantity": 410.0,
+      "expires": "2027-01-01",
+      "status": "Expiring ≤21 days"
+    }
+  ],
+  "eligibleLots": {
+    "PART001": {
+      "id": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012",
+      "product": "Candy Canes (12 ct)",
+      "quantity": 10.0,
+      "expires": "2028-01-14 14:42:00"
+    },
+    "PART002": {
+      "id": "1c9129bd-4003-4e36-a232-46e49e7400e1",
+      "product": "Peppermint Bark (8 oz)",
+      "quantity": 1560.0,
+      "expires": "2027-01-02 16:48:00"
+    },
+    "PART003": {
+      "id": "111f92ef-a269-4ef6-8e60-475015b0d418",
+      "product": "Butter Sugar Cookies (12 ct)",
+      "quantity": 2960.0,
+      "expires": "2027-01-11 14:26:00"
+    },
+    "PART004": {
+      "id": "7c6c1fec-05e8-4c04-864c-c1be8d6d942e",
+      "product": "Gingerbread Cookies (10 ct)",
+      "quantity": 93.0,
+      "expires": "2027-01-04 16:46:00"
+    },
+    "PART005": {
+      "id": "efc9a110-86dc-4a39-a477-10e2a92ae18d",
+      "product": "Gingerbread House Kit",
+      "quantity": 210.0,
+      "expires": "2027-01-09 08:13:00"
+    },
+    "PART006": {
+      "id": "ff7cdb7c-2da2-42eb-978b-c5a4f0ccee74",
+      "product": "Shortbread Tin",
+      "quantity": 250.0,
+      "expires": "2027-01-10 12:46:00"
+    },
+    "PART007": {
+      "id": "0ffff886-2f11-440c-838c-7936e1f4c0b0",
+      "product": "Milk Chocolate Truffles (12 ct)",
+      "quantity": 1880.0,
+      "expires": "2027-01-11 11:01:00"
+    },
+    "PART008": {
+      "id": "992db0b1-e51d-49d3-8538-01541d1e12ad",
+      "product": "Dark Chocolate Santas",
+      "quantity": 60.0,
+      "expires": "2027-01-11 09:28:00"
+    },
+    "PART009": {
+      "id": "51ca52a8-a489-4d56-87fe-01083852c8cb",
+      "product": "Hot Cocoa Mix (6 pk)",
+      "quantity": 300.0,
+      "expires": "2027-01-24 11:05:00"
+    },
+    "PART010": {
+      "id": "6742eed0-28ce-41d8-9e13-4f691b079fe2",
+      "product": "Roasted Cinnamon Almonds (8 oz)",
+      "quantity": 1804.0,
+      "expires": "2027-01-03 11:24:00"
+    },
+    "PART011": {
+      "id": "d7fe2bac-d18e-4feb-a9cf-f26c2849e6ab",
+      "product": "Honey Roasted Cashews (8 oz)",
+      "quantity": 190.0,
+      "expires": "2027-01-06 09:51:00"
+    },
+    "PART012": {
+      "id": "8cd72e81-7c4b-453c-bb15-e2a4f21740c0",
+      "product": "Mixed Holiday Nuts (16 oz)",
+      "quantity": 810.0,
+      "expires": "2027-01-05 09:44:00"
+    },
+    "PART013": {
+      "id": "6d9a80a5-f2c8-484d-b9bd-c040b7e480ee",
+      "product": "Caramel Popcorn Tin",
+      "quantity": 360.0,
+      "expires": "2027-01-11 13:30:00"
+    },
+    "PART014": {
+      "id": "05889868-3f55-44bb-983c-ad194380f269",
+      "product": "Cranberry Granola Bars (6 ct)",
+      "quantity": 950.0,
+      "expires": "2027-01-27 13:15:00"
+    },
+    "PART015": {
+      "id": "263260df-84be-437a-b740-1f8270d31c72",
+      "product": "Chocolate Covered Pretzels (8 oz)",
+      "quantity": 1650.0,
+      "expires": "2027-01-11 16:17:00"
+    },
+    "PART016": {
+      "id": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085",
+      "product": "Gift Basket & Wrap Set",
+      "quantity": 1280.0,
+      "expires": "2027-01-25 15:42:00"
+    }
+  }
+}

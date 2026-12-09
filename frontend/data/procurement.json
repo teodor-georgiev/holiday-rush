@@ -1,0 +1,339 @@
+{
+  "runId": "procurement-scenario-v1",
+  "snapshot": "2026-12-11",
+  "end": "2026-12-18",
+  "scope": "Seven-day new bookings, not delivery forecast. Existing due orders plus immediate reservation of all new bookings. Aggregate component pool, not dated basket fulfillment. Assumed equiprobable 0/50/100% of in-transit and due PO balances, fresh incoming stock, purchase availability by horizon; no MOQ or supplier capacity. Shortage penalty 3x and excess 0.2x historical median unit cost. No actual purchase or realized savings.",
+  "trainingDays": 7,
+  "historicalDiagnostic": {
+    "recent7": {
+      "maePerProduct": 116.875,
+      "predictedTotal": 2077.0,
+      "actualTotal": 1142
+    },
+    "expanding": {
+      "maePerProduct": 208.35833333333335,
+      "predictedTotal": 2808.866666666667,
+      "actualTotal": 1142
+    }
+  },
+  "scenarioCounts": [
+    1024,
+    2048
+  ],
+  "seeds": [
+    20261209,
+    20261210
+  ],
+  "forecast": [
+    {
+      "product": "PROD001",
+      "name": "Classic Holiday Cookie Basket",
+      "knownDue": 39,
+      "p10": 137.3,
+      "p50": 161.0,
+      "p90": 186.0
+    },
+    {
+      "product": "PROD002",
+      "name": "Peppermint Lovers Basket",
+      "knownDue": 47,
+      "p10": 135.0,
+      "p50": 162.0,
+      "p90": 184.70000000000005
+    },
+    {
+      "product": "PROD003",
+      "name": "Chocolate Deluxe Basket",
+      "knownDue": 41,
+      "p10": 114.0,
+      "p50": 143.0,
+      "p90": 169.0
+    },
+    {
+      "product": "PROD004",
+      "name": "Gingerbread House Kit Basket",
+      "knownDue": 30,
+      "p10": 107.0,
+      "p50": 134.0,
+      "p90": 156.0
+    },
+    {
+      "product": "PROD005",
+      "name": "Nutcracker Nut Sampler",
+      "knownDue": 32,
+      "p10": 117.0,
+      "p50": 142.5,
+      "p90": 162.0
+    },
+    {
+      "product": "PROD006",
+      "name": "Fireside Snack Box",
+      "knownDue": 36,
+      "p10": 101.0,
+      "p50": 123.0,
+      "p90": 144.0
+    },
+    {
+      "product": "PROD007",
+      "name": "Winter Wonderland Grand Basket",
+      "knownDue": 28,
+      "p10": 115.30000000000001,
+      "p50": 136.0,
+      "p90": 154.0
+    },
+    {
+      "product": "PROD008",
+      "name": "Office Party Sharing Tray",
+      "knownDue": 35,
+      "p10": 116.0,
+      "p50": 145.0,
+      "p90": 173.0
+    }
+  ],
+  "totalForecast": {
+    "0.1": 972.0,
+    "0.5": 1151.5,
+    "0.9": 1295.7
+  },
+  "knownDue": 288,
+  "recommendations": [
+    {
+      "part": "PART001",
+      "name": "Candy Canes (12 ct)",
+      "eligibleStock": 70,
+      "inTransit": 2448,
+      "unshippedPO": 2082,
+      "medianUnitCost": 2.5,
+      "quantity": 0
+    },
+    {
+      "part": "PART002",
+      "name": "Peppermint Bark (8 oz)",
+      "eligibleStock": 2410,
+      "inTransit": 2860,
+      "unshippedPO": 650,
+      "medianUnitCost": 6.0,
+      "quantity": 0
+    },
+    {
+      "part": "PART003",
+      "name": "Butter Sugar Cookies (12 ct)",
+      "eligibleStock": 9400,
+      "inTransit": 5816,
+      "unshippedPO": 1674,
+      "medianUnitCost": 4.25,
+      "quantity": 0
+    },
+    {
+      "part": "PART004",
+      "name": "Gingerbread Cookies (10 ct)",
+      "eligibleStock": 140,
+      "inTransit": 2541,
+      "unshippedPO": 749,
+      "medianUnitCost": 4.5,
+      "quantity": 0
+    },
+    {
+      "part": "PART005",
+      "name": "Gingerbread House Kit",
+      "eligibleStock": 480,
+      "inTransit": 3302,
+      "unshippedPO": 2588,
+      "medianUnitCost": 12.0,
+      "quantity": 0
+    },
+    {
+      "part": "PART006",
+      "name": "Shortbread Tin",
+      "eligibleStock": 2670,
+      "inTransit": 2829,
+      "unshippedPO": 1711,
+      "medianUnitCost": 7.75,
+      "quantity": 0
+    },
+    {
+      "part": "PART007",
+      "name": "Milk Chocolate Truffles (12 ct)",
+      "eligibleStock": 11568,
+      "inTransit": 2695,
+      "unshippedPO": 1935,
+      "medianUnitCost": 8.5,
+      "quantity": 0
+    },
+    {
+      "part": "PART008",
+      "name": "Dark Chocolate Santas",
+      "eligibleStock": 380,
+      "inTransit": 1898,
+      "unshippedPO": 952,
+      "medianUnitCost": 3.25,
+      "quantity": 0
+    },
+    {
+      "part": "PART009",
+      "name": "Hot Cocoa Mix (6 pk)",
+      "eligibleStock": 1762,
+      "inTransit": 3980,
+      "unshippedPO": 90,
+      "medianUnitCost": 3.75,
+      "quantity": 0
+    },
+    {
+      "part": "PART010",
+      "name": "Roasted Cinnamon Almonds (8 oz)",
+      "eligibleStock": 1130,
+      "inTransit": 3523,
+      "unshippedPO": 867,
+      "medianUnitCost": 5.5,
+      "quantity": 0
+    },
+    {
+      "part": "PART011",
+      "name": "Honey Roasted Cashews (8 oz)",
+      "eligibleStock": 670,
+      "inTransit": 4011,
+      "unshippedPO": 1209,
+      "medianUnitCost": 6.25,
+      "quantity": 0
+    },
+    {
+      "part": "PART012",
+      "name": "Mixed Holiday Nuts (16 oz)",
+      "eligibleStock": 3137,
+      "inTransit": 1720,
+      "unshippedPO": 200,
+      "medianUnitCost": 9.0,
+      "quantity": 0
+    },
+    {
+      "part": "PART013",
+      "name": "Caramel Popcorn Tin",
+      "eligibleStock": 2040,
+      "inTransit": 1720,
+      "unshippedPO": 1340,
+      "medianUnitCost": 6.5,
+      "quantity": 0
+    },
+    {
+      "part": "PART014",
+      "name": "Cranberry Granola Bars (6 ct)",
+      "eligibleStock": 1960,
+      "inTransit": 3669,
+      "unshippedPO": 871,
+      "medianUnitCost": 3.5,
+      "quantity": 0
+    },
+    {
+      "part": "PART015",
+      "name": "Chocolate Covered Pretzels (8 oz)",
+      "eligibleStock": 8559,
+      "inTransit": 2630,
+      "unshippedPO": 1230,
+      "medianUnitCost": 4.75,
+      "quantity": 0
+    },
+    {
+      "part": "PART016",
+      "name": "Gift Basket & Wrap Set",
+      "eligibleStock": 2290,
+      "inTransit": 2983,
+      "unshippedPO": 847,
+      "medianUnitCost": 3.0,
+      "quantity": 0
+    }
+  ],
+  "sensitivity": [
+    {
+      "shortagePenalty": 3,
+      "noBuy": {
+        "quantity": 0,
+        "purchaseCost": 0.0,
+        "expectedProxyCost": 8584.546875,
+        "meanShortageUnits": 846.50244140625,
+        "meanExcessUnits": 0.0
+      },
+      "optimal": {
+        "quantity": 0,
+        "purchaseCost": 0.0,
+        "expectedProxyCost": 8584.546875,
+        "meanShortageUnits": 846.50244140625,
+        "meanExcessUnits": 0.0
+      }
+    },
+    {
+      "shortagePenalty": 5,
+      "noBuy": {
+        "quantity": 0,
+        "purchaseCost": 0.0,
+        "expectedProxyCost": 14307.578125,
+        "meanShortageUnits": 846.50244140625,
+        "meanExcessUnits": 0.0
+      },
+      "optimal": {
+        "quantity": 2342,
+        "purchaseCost": 7915.25,
+        "expectedProxyCost": 10215.82666015625,
+        "meanShortageUnits": 72.580078125,
+        "meanExcessUnits": 1568.07763671875
+      }
+    },
+    {
+      "shortagePenalty": 10,
+      "noBuy": {
+        "quantity": 0,
+        "purchaseCost": 0.0,
+        "expectedProxyCost": 28615.15625,
+        "meanShortageUnits": 846.50244140625,
+        "meanExcessUnits": 0.0
+      },
+      "optimal": {
+        "quantity": 2613,
+        "purchaseCost": 8850.0,
+        "expectedProxyCost": 10905.740747070313,
+        "meanShortageUnits": 24.60791015625,
+        "meanExcessUnits": 1791.10546875
+      }
+    }
+  ],
+  "noBuy": {
+    "quantity": 0,
+    "purchaseCost": 0.0,
+    "expectedProxyCost": 8584.546875,
+    "meanShortageUnits": 846.50244140625,
+    "meanExcessUnits": 0.0
+  },
+  "meanShortfall": {
+    "quantity": 830,
+    "purchaseCost": 2807.75,
+    "expectedProxyCost": 8896.153515625,
+    "meanShortageUnits": 564.03857421875,
+    "meanExcessUnits": 547.5361328125
+  },
+  "optimal": {
+    "quantity": 0,
+    "purchaseCost": 0.0,
+    "expectedProxyCost": 8584.546875,
+    "meanShortageUnits": 846.50244140625,
+    "meanExcessUnits": 0.0
+  },
+  "sourceHashes": {
+    "BOM.csv": "840d398e22e3787031881cc6ba788cf7108c64499f54f41ca6bff1e911a77c16",
+    "carriers.csv": "d695064972435872dfd46cdd3e29888eba22b99d1dc3c247952b970f65859d34",
+    "customers.csv": "b81852662e326fd924b3231fe566041f185a6e4264d051e755691530128526f3",
+    "demandPlan.csv": "a2dba63922291d3984ebfdd737bc74f3830248ce4d3fb9bd367d3c8c4fcd95d3",
+    "inventoryThresholds.csv": "43ce0abefbb8a17e045eb98ae79722fa1f2767dc8fde9300d0399d1c90497047",
+    "locations.csv": "d11d1ab784af399a3680ebda2fd6a6583256a9888f6579a7f300c7bbad6e6b45",
+    "productInventory.csv": "18791bc28acfb60d9817953a66834a31b1417be0d794702c0a09ca5274315104",
+    "products.csv": "f94d761d56e7a3d0efee4edc5bdb36565413592c5e1f941d370077978b98de52",
+    "purchaseOrderLines.csv": "7a3a2ff748127ff2f2e4744740a2c31e927806a5fd913aa55aa6a8753246de08",
+    "purchaseOrders.csv": "86835e24850b17af4c3d89dbeb044234d479276cff82198ef716b465b89788a3",
+    "salesOrderLines.csv": "3f3366b587f2eb19a53517fe208662f3e0b62023d812f618ec6ce438ece23496",
+    "salesOrders.csv": "c69f348703a51cf5eddb7a8397734d513f77bf786a12e9806473c65badaad0f1",
+    "salesShipmentLines.csv": "77244e2237fb9b971f25c6221fa4e8ae69796a2efd84e772ec76907fd8731c53",
+    "salesShipments.csv": "36029ccddf1173d4a2b91f51c79fbbd0cdad23180e7912ed8c4f27e4f24dc705",
+    "suppliers.csv": "dcda6dc4e0ec31760853ec4651e1a1b28d5cb7ed8fd6bd1bbfe87755a12d7db9",
+    "supplyShipmentLines.csv": "74df38c647adc75e397775025e56079981e613de021ce441bb2d8fe25ae28967",
+    "supplyShipments.csv": "e36b47be75ba9384c4f289753d9b31daa949ffcf823e5a4809be90283b7cdf88"
+  },
+  "runtimeSeconds": 0.346
+}

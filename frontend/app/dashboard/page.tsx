@@ -1,0 +1,1 @@
+import CommandCenter from "../../components/command-center";import data from "../../data/summary.json";export default function Dashboard(){return <CommandCenter data={data}/>}

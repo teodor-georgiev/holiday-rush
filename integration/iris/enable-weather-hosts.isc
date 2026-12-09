@@ -1,0 +1,3 @@
+set sc=##class(Ens.Director).EnableConfigItem("SC.Workbench.IntegrationHRWeatherV1.BP.HolidayRushWeatherProcess",1,1) do $SYSTEM.Status.DisplayError(sc) write "HR_ENABLED=",$SYSTEM.Status.IsOK(sc),!
+set sc=##class(Ens.Director).EnableConfigItem("SC.Workbench.IntegrationHRWeatherV1.BS.HolidayRushWeatherService",1,1) do $SYSTEM.Status.DisplayError(sc) write "HR_ENABLED=",$SYSTEM.Status.IsOK(sc),!
+halt

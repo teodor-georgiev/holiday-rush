@@ -1,0 +1,391 @@
+{
+  "checks": [
+    {
+      "item": "PART001",
+      "asOf": "2026-12-11",
+      "expectedUid": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012",
+      "nativeUid": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012"
+    },
+    {
+      "item": "PART002",
+      "asOf": "2026-12-11",
+      "expectedUid": "1c9129bd-4003-4e36-a232-46e49e7400e1",
+      "nativeUid": "1c9129bd-4003-4e36-a232-46e49e7400e1"
+    },
+    {
+      "item": "PART003",
+      "asOf": "2026-12-11",
+      "expectedUid": "111f92ef-a269-4ef6-8e60-475015b0d418",
+      "nativeUid": "111f92ef-a269-4ef6-8e60-475015b0d418"
+    },
+    {
+      "item": "PART004",
+      "asOf": "2026-12-11",
+      "expectedUid": "7c6c1fec-05e8-4c04-864c-c1be8d6d942e",
+      "nativeUid": "7c6c1fec-05e8-4c04-864c-c1be8d6d942e"
+    },
+    {
+      "item": "PART005",
+      "asOf": "2026-12-11",
+      "expectedUid": "efc9a110-86dc-4a39-a477-10e2a92ae18d",
+      "nativeUid": "efc9a110-86dc-4a39-a477-10e2a92ae18d"
+    },
+    {
+      "item": "PART006",
+      "asOf": "2026-12-11",
+      "expectedUid": "ff7cdb7c-2da2-42eb-978b-c5a4f0ccee74",
+      "nativeUid": "ff7cdb7c-2da2-42eb-978b-c5a4f0ccee74"
+    },
+    {
+      "item": "PART007",
+      "asOf": "2026-12-11",
+      "expectedUid": "0ffff886-2f11-440c-838c-7936e1f4c0b0",
+      "nativeUid": "0ffff886-2f11-440c-838c-7936e1f4c0b0"
+    },
+    {
+      "item": "PART008",
+      "asOf": "2026-12-11",
+      "expectedUid": "992db0b1-e51d-49d3-8538-01541d1e12ad",
+      "nativeUid": "992db0b1-e51d-49d3-8538-01541d1e12ad"
+    },
+    {
+      "item": "PART009",
+      "asOf": "2026-12-11",
+      "expectedUid": "51ca52a8-a489-4d56-87fe-01083852c8cb",
+      "nativeUid": "51ca52a8-a489-4d56-87fe-01083852c8cb"
+    },
+    {
+      "item": "PART010",
+      "asOf": "2026-12-11",
+      "expectedUid": "6742eed0-28ce-41d8-9e13-4f691b079fe2",
+      "nativeUid": "6742eed0-28ce-41d8-9e13-4f691b079fe2"
+    },
+    {
+      "item": "PART011",
+      "asOf": "2026-12-11",
+      "expectedUid": "d7fe2bac-d18e-4feb-a9cf-f26c2849e6ab",
+      "nativeUid": "d7fe2bac-d18e-4feb-a9cf-f26c2849e6ab"
+    },
+    {
+      "item": "PART012",
+      "asOf": "2026-12-11",
+      "expectedUid": "8cd72e81-7c4b-453c-bb15-e2a4f21740c0",
+      "nativeUid": "8cd72e81-7c4b-453c-bb15-e2a4f21740c0"
+    },
+    {
+      "item": "PART013",
+      "asOf": "2026-12-11",
+      "expectedUid": "6d9a80a5-f2c8-484d-b9bd-c040b7e480ee",
+      "nativeUid": "6d9a80a5-f2c8-484d-b9bd-c040b7e480ee"
+    },
+    {
+      "item": "PART014",
+      "asOf": "2026-12-11",
+      "expectedUid": "05889868-3f55-44bb-983c-ad194380f269",
+      "nativeUid": "05889868-3f55-44bb-983c-ad194380f269"
+    },
+    {
+      "item": "PART015",
+      "asOf": "2026-12-11",
+      "expectedUid": "263260df-84be-437a-b740-1f8270d31c72",
+      "nativeUid": "263260df-84be-437a-b740-1f8270d31c72"
+    },
+    {
+      "item": "PART016",
+      "asOf": "2026-12-11",
+      "expectedUid": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085",
+      "nativeUid": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085"
+    },
+    {
+      "item": "PART001",
+      "asOf": "2026-12-12",
+      "expectedUid": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012",
+      "nativeUid": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012"
+    },
+    {
+      "item": "PART002",
+      "asOf": "2026-12-12",
+      "expectedUid": "a19888ce-e9a9-4f0a-8783-a5829e81bd03",
+      "nativeUid": "a19888ce-e9a9-4f0a-8783-a5829e81bd03"
+    },
+    {
+      "item": "PART003",
+      "asOf": "2026-12-12",
+      "expectedUid": "111f92ef-a269-4ef6-8e60-475015b0d418",
+      "nativeUid": "111f92ef-a269-4ef6-8e60-475015b0d418"
+    },
+    {
+      "item": "PART004",
+      "asOf": "2026-12-12",
+      "expectedUid": "7c6c1fec-05e8-4c04-864c-c1be8d6d942e",
+      "nativeUid": "7c6c1fec-05e8-4c04-864c-c1be8d6d942e"
+    },
+    {
+      "item": "PART005",
+      "asOf": "2026-12-12",
+      "expectedUid": "efc9a110-86dc-4a39-a477-10e2a92ae18d",
+      "nativeUid": "efc9a110-86dc-4a39-a477-10e2a92ae18d"
+    },
+    {
+      "item": "PART006",
+      "asOf": "2026-12-12",
+      "expectedUid": "ff7cdb7c-2da2-42eb-978b-c5a4f0ccee74",
+      "nativeUid": "ff7cdb7c-2da2-42eb-978b-c5a4f0ccee74"
+    },
+    {
+      "item": "PART007",
+      "asOf": "2026-12-12",
+      "expectedUid": "0ffff886-2f11-440c-838c-7936e1f4c0b0",
+      "nativeUid": "0ffff886-2f11-440c-838c-7936e1f4c0b0"
+    },
+    {
+      "item": "PART008",
+      "asOf": "2026-12-12",
+      "expectedUid": "992db0b1-e51d-49d3-8538-01541d1e12ad",
+      "nativeUid": "992db0b1-e51d-49d3-8538-01541d1e12ad"
+    },
+    {
+      "item": "PART009",
+      "asOf": "2026-12-12",
+      "expectedUid": "51ca52a8-a489-4d56-87fe-01083852c8cb",
+      "nativeUid": "51ca52a8-a489-4d56-87fe-01083852c8cb"
+    },
+    {
+      "item": "PART010",
+      "asOf": "2026-12-12",
+      "expectedUid": "6742eed0-28ce-41d8-9e13-4f691b079fe2",
+      "nativeUid": "6742eed0-28ce-41d8-9e13-4f691b079fe2"
+    },
+    {
+      "item": "PART011",
+      "asOf": "2026-12-12",
+      "expectedUid": "d7fe2bac-d18e-4feb-a9cf-f26c2849e6ab",
+      "nativeUid": "d7fe2bac-d18e-4feb-a9cf-f26c2849e6ab"
+    },
+    {
+      "item": "PART012",
+      "asOf": "2026-12-12",
+      "expectedUid": "8cd72e81-7c4b-453c-bb15-e2a4f21740c0",
+      "nativeUid": "8cd72e81-7c4b-453c-bb15-e2a4f21740c0"
+    },
+    {
+      "item": "PART013",
+      "asOf": "2026-12-12",
+      "expectedUid": "6d9a80a5-f2c8-484d-b9bd-c040b7e480ee",
+      "nativeUid": "6d9a80a5-f2c8-484d-b9bd-c040b7e480ee"
+    },
+    {
+      "item": "PART014",
+      "asOf": "2026-12-12",
+      "expectedUid": "05889868-3f55-44bb-983c-ad194380f269",
+      "nativeUid": "05889868-3f55-44bb-983c-ad194380f269"
+    },
+    {
+      "item": "PART015",
+      "asOf": "2026-12-12",
+      "expectedUid": "263260df-84be-437a-b740-1f8270d31c72",
+      "nativeUid": "263260df-84be-437a-b740-1f8270d31c72"
+    },
+    {
+      "item": "PART016",
+      "asOf": "2026-12-12",
+      "expectedUid": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085",
+      "nativeUid": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085"
+    },
+    {
+      "item": "PART001",
+      "asOf": "2027-01-01",
+      "expectedUid": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012",
+      "nativeUid": "179458b8-4e8d-4c9a-9d5d-e45fe68c8012"
+    },
+    {
+      "item": "PART002",
+      "asOf": "2027-01-01",
+      "expectedUid": "bc683e3b-468c-4cfb-856b-35bcf96d5adb",
+      "nativeUid": "bc683e3b-468c-4cfb-856b-35bcf96d5adb"
+    },
+    {
+      "item": "PART003",
+      "asOf": "2027-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART004",
+      "asOf": "2027-01-01",
+      "expectedUid": "2ab86b85-ed69-4148-91e5-8062711331f0",
+      "nativeUid": "2ab86b85-ed69-4148-91e5-8062711331f0"
+    },
+    {
+      "item": "PART005",
+      "asOf": "2027-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART006",
+      "asOf": "2027-01-01",
+      "expectedUid": "57d05cfa-dbde-4d08-aaf6-8fb4a60af4c7",
+      "nativeUid": "57d05cfa-dbde-4d08-aaf6-8fb4a60af4c7"
+    },
+    {
+      "item": "PART007",
+      "asOf": "2027-01-01",
+      "expectedUid": "7af6f84a-a0a6-4c25-8b20-e31348facf31",
+      "nativeUid": "7af6f84a-a0a6-4c25-8b20-e31348facf31"
+    },
+    {
+      "item": "PART008",
+      "asOf": "2027-01-01",
+      "expectedUid": "df50ef52-95c6-4b01-bcd0-c7b986a7708b",
+      "nativeUid": "df50ef52-95c6-4b01-bcd0-c7b986a7708b"
+    },
+    {
+      "item": "PART009",
+      "asOf": "2027-01-01",
+      "expectedUid": "51ca52a8-a489-4d56-87fe-01083852c8cb",
+      "nativeUid": "51ca52a8-a489-4d56-87fe-01083852c8cb"
+    },
+    {
+      "item": "PART010",
+      "asOf": "2027-01-01",
+      "expectedUid": "9a8d0e06-ea11-4ead-82c8-16b63c7befb0",
+      "nativeUid": "9a8d0e06-ea11-4ead-82c8-16b63c7befb0"
+    },
+    {
+      "item": "PART011",
+      "asOf": "2027-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART012",
+      "asOf": "2027-01-01",
+      "expectedUid": "9fbbcba4-2ba3-40ff-a7be-4355da2d4a50",
+      "nativeUid": "9fbbcba4-2ba3-40ff-a7be-4355da2d4a50"
+    },
+    {
+      "item": "PART013",
+      "asOf": "2027-01-01",
+      "expectedUid": "b7a94005-91ed-4009-9f73-09f2e2ec8f8c",
+      "nativeUid": "b7a94005-91ed-4009-9f73-09f2e2ec8f8c"
+    },
+    {
+      "item": "PART014",
+      "asOf": "2027-01-01",
+      "expectedUid": "05889868-3f55-44bb-983c-ad194380f269",
+      "nativeUid": "05889868-3f55-44bb-983c-ad194380f269"
+    },
+    {
+      "item": "PART015",
+      "asOf": "2027-01-01",
+      "expectedUid": "86bbdf21-9042-4e01-8b8e-6de00e313cdb",
+      "nativeUid": "86bbdf21-9042-4e01-8b8e-6de00e313cdb"
+    },
+    {
+      "item": "PART016",
+      "asOf": "2027-01-01",
+      "expectedUid": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085",
+      "nativeUid": "19c886cf-d4f4-49d1-9bdd-8bd3ce62d085"
+    },
+    {
+      "item": "PART001",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART002",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART003",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART004",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART005",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART006",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART007",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART008",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART009",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART010",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART011",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART012",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART013",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART014",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART015",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    },
+    {
+      "item": "PART016",
+      "asOf": "2029-01-01",
+      "expectedUid": null,
+      "nativeUid": null
+    }
+  ],
+  "passed": 64,
+  "nativeClass": "HolidayRush.InventoryAPI",
+  "httpDeployment": "pending authenticated web application registration"
+}

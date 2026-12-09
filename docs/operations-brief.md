@@ -1,0 +1,5 @@
+# Operations briefing
+
+Frozen official snapshot Dec 11, 2026. Reproduce with python optimization/operations_brief.py (requires existing optimization dependencies). Six primary KPIs, action queue, overdue order and stale ETA tables, weekly supplier trend, component exposure and fixed-date basket recovery. Click-throughs open relevant existing workspaces, not prefiltered records. Rankings by days overdue then value/units; action categories prioritized by engineering judgment, not a measured cost-optimal dispatch policy. Requested ship-date lateness is distinct from delivery lateness. Supplier delay is calendar-date-based; partial weeks are marked. Stale ETA is not confirmed late receipt. Inventory exclusion uses strict 21-day remaining shelf life. Live outdoor weather and simulated purchasing are explicitly separate from frozen facts.
+
+Validation: source checksums, prior inventory and basket totals, TypeScript, Webpack production build, 15 Playwright tests and six SCO health tests passed. Native integration remains separate.

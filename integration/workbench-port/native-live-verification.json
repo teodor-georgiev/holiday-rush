@@ -1,0 +1,410 @@
+{
+  "import": {
+    "applied": true,
+    "report": {
+      "folder": "CrunchCo-Holiday-Rush-Native",
+      "schema": "SC_Data",
+      "tables": [
+        {
+          "file": "carriers.csv",
+          "table": "Carrier",
+          "ok": true,
+          "columns": 4,
+          "rows": 3,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "locations.csv",
+          "table": "Location",
+          "ok": true,
+          "columns": 10,
+          "rows": 17,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "customers.csv",
+          "table": "Customer",
+          "ok": true,
+          "columns": 5,
+          "rows": 10,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "products.csv",
+          "table": "Product",
+          "ok": true,
+          "columns": 6,
+          "rows": 24,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "BOM.csv",
+          "table": "BOM",
+          "ok": true,
+          "columns": 8,
+          "rows": 39,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "demandPlan.csv",
+          "table": "DemandPlan",
+          "ok": true,
+          "columns": 7,
+          "rows": 38,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "inventoryThresholds.csv",
+          "table": "InventoryThreshold",
+          "ok": true,
+          "columns": 5,
+          "rows": 24,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "productInventory.csv",
+          "table": "ProductInventory",
+          "ok": true,
+          "columns": 6,
+          "rows": 120,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "salesOrders.csv",
+          "table": "SalesOrder",
+          "ok": true,
+          "columns": 11,
+          "rows": 3620,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "salesOrderLines.csv",
+          "table": "SalesOrderLine",
+          "ok": true,
+          "columns": 9,
+          "rows": 7161,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "salesShipments.csv",
+          "table": "SalesShipment",
+          "ok": true,
+          "columns": 13,
+          "rows": 4204,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "salesShipmentLines.csv",
+          "table": "SalesShipmentLine",
+          "ok": true,
+          "columns": 9,
+          "rows": 6625,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "suppliers.csv",
+          "table": "Supplier",
+          "ok": true,
+          "columns": 5,
+          "rows": 6,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "purchaseOrders.csv",
+          "table": "PurchaseOrder",
+          "ok": true,
+          "columns": 9,
+          "rows": 1510,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "purchaseOrderLines.csv",
+          "table": "PurchaseOrderLine",
+          "ok": true,
+          "columns": 9,
+          "rows": 2974,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "supplyShipments.csv",
+          "table": "SupplyShipment",
+          "ok": true,
+          "columns": 13,
+          "rows": 1777,
+          "skippedRows": 0,
+          "orphanRows": 0
+        },
+        {
+          "file": "supplyShipmentLines.csv",
+          "table": "SupplyShipmentLine",
+          "ok": true,
+          "columns": 9,
+          "rows": 2786,
+          "skippedRows": 0,
+          "orphanRows": 0
+        }
+      ],
+      "totalRows": 30938,
+      "totalSkippedRows": 0,
+      "totalOrphanRows": 0,
+      "totalIgnoredHeaders": 0,
+      "ok": true
+    },
+    "nativeCounts": {
+      "SC_Data.Carrier": {
+        "ok": true,
+        "total": 3,
+        "sqlTableName": "SC_Data.Carrier"
+      },
+      "SC_Data.Location": {
+        "ok": true,
+        "total": 17,
+        "sqlTableName": "SC_Data.Location"
+      },
+      "SC_Data.Customer": {
+        "ok": true,
+        "total": 10,
+        "sqlTableName": "SC_Data.Customer"
+      },
+      "SC_Data.Product": {
+        "ok": true,
+        "total": 24,
+        "sqlTableName": "SC_Data.Product"
+      },
+      "SC_Data.BOM": {
+        "ok": true,
+        "total": 39,
+        "sqlTableName": "SC_Data.BOM"
+      },
+      "SC_Data.DemandPlan": {
+        "ok": true,
+        "total": 38,
+        "sqlTableName": "SC_Data.DemandPlan"
+      },
+      "SC_Data.InventoryThreshold": {
+        "ok": true,
+        "total": 24,
+        "sqlTableName": "SC_Data.InventoryThreshold"
+      },
+      "SC_Data.ProductInventory": {
+        "ok": true,
+        "total": 120,
+        "sqlTableName": "SC_Data.ProductInventory"
+      },
+      "SC_Data.SalesOrder": {
+        "ok": true,
+        "total": 3620,
+        "sqlTableName": "SC_Data.SalesOrder"
+      },
+      "SC_Data.SalesOrderLine": {
+        "ok": true,
+        "total": 7161,
+        "sqlTableName": "SC_Data.SalesOrderLine"
+      },
+      "SC_Data.SalesShipment": {
+        "ok": true,
+        "total": 4204,
+        "sqlTableName": "SC_Data.SalesShipment"
+      },
+      "SC_Data.SalesShipmentLine": {
+        "ok": true,
+        "total": 6625,
+        "sqlTableName": "SC_Data.SalesShipmentLine"
+      },
+      "SC_Data.Supplier": {
+        "ok": true,
+        "total": 6,
+        "sqlTableName": "SC_Data.Supplier"
+      },
+      "SC_Data.PurchaseOrder": {
+        "ok": true,
+        "total": 1510,
+        "sqlTableName": "SC_Data.PurchaseOrder"
+      },
+      "SC_Data.PurchaseOrderLine": {
+        "ok": true,
+        "total": 2974,
+        "sqlTableName": "SC_Data.PurchaseOrderLine"
+      },
+      "SC_Data.SupplyShipment": {
+        "ok": true,
+        "total": 1777,
+        "sqlTableName": "SC_Data.SupplyShipment"
+      },
+      "SC_Data.SupplyShipmentLine": {
+        "ok": true,
+        "total": 2786,
+        "sqlTableName": "SC_Data.SupplyShipmentLine"
+      }
+    },
+    "nativeUidHashes": {
+      "Carrier": "e98b106f28d3b9a267d9110a8bd80e449c139a148ff72e1e63822cab955b9aab",
+      "Location": "f05f47ee4033f6e37506bbe2927b7f4c4e1dbe1dc01249799122b17eca3a1acd",
+      "Customer": "70104e202f1dab58985fccf68ad72493b5a81264d96123ebc193a1bc5b6aa85c",
+      "Product": "70d9a89c542bb8666a255103b3953ff7f9fa25af62c54cb9b77ab643e343113d",
+      "BOM": "fd9100f581ceb07275b26171f266614accc4ad14b4498810da09a654e37cdfca",
+      "DemandPlan": "7eae357f2aaa275815381451572b31ab2d233adf867b3107c334e54c9d57e494",
+      "InventoryThreshold": "4a4d5da793aa994a3a09af8ac71a1fc69b2cfa5daa8299efec45c6fffac91890",
+      "ProductInventory": "705f4f069d5a062ceaf3ff6f2d56fd0591a813e9a4a8abfce301ca1fcee4e98b",
+      "SalesOrder": "c4f4fd98930beb23edad50b6b1e8670c24e7490575fadb150e62376d71a00965",
+      "SalesOrderLine": "f244dd3449f35e0d7f8912524cba51fd7589567cf5016f161e45375775acec68",
+      "SalesShipment": "f849283d340be206f1ec9fdae2e01fc2fc1158e7297aba8a5332e4e8a375fce3",
+      "SalesShipmentLine": "b975015bed27fe110be2ad5b6b3d49848884dbb20e86181efe0dd2982b9411c7",
+      "Supplier": "475c20444689975841d3f735e4a26facf9930e17cdf0c805a8e7aaff60ce713b",
+      "PurchaseOrder": "091a3bfe5e667b107f18e715e8afedb01d8f7ce9d6699dd6c8c63736dd9fa721",
+      "PurchaseOrderLine": "df0dc6d3cfe5133148408151a5f970d651ae7b8c15375c415d9dbdaa57afbc53",
+      "SupplyShipment": "4783978760a1aa74580a8899daaae79b2e75524526ad246607b684bb3406d92f",
+      "SupplyShipmentLine": "bc4520c845a516076708b4b4ec8fd40584605f548352dd2fefb4fb24ed4a744a"
+    }
+  },
+  "kpi": {
+    "definition": {
+      "name": "HolidayRushSupplierOnTimeV1",
+      "label": "Supplier on-time delivery",
+      "description": "Eligible delivered shipments arriving on or before their committed calendar date.",
+      "type": "DeepSee",
+      "baseObject": "SupplyShipment",
+      "status": "Active",
+      "deepseeKpiSpec": {
+        "namespace": "SC",
+        "cube": "HolidayRushSupplierDeliveryV1",
+        "kpiMeasure": "ShipmentCount",
+        "valueType": "percentage",
+        "kpiConditions": [
+          "[OutcomeD].[H1].[Outcome].&[ON_TIME]"
+        ],
+        "baseConditions": [
+          "[EligibleD].[H1].[Eligible].&[YES]"
+        ],
+        "kpiDimensions": [
+          {
+            "name": "supplier",
+            "label": "Supplier",
+            "cubeDimension": "[SupplierD].[H1].[Supplier]"
+          }
+        ]
+      }
+    },
+    "nativeAggregate": {
+      "kpiName": "HolidayRushSupplierOnTimeV1",
+      "values": [
+        {
+          "label": "kpi",
+          "value": 60,
+          "details": {
+            "rawValue": 994,
+            "baseValue": 1667
+          }
+        }
+      ]
+    },
+    "nativeSuppliers": {
+      "kpiName": "HolidayRushSupplierOnTimeV1",
+      "expandDimension": "supplier",
+      "values": [
+        {
+          "label": "SUP-0001",
+          "value": 56,
+          "details": {
+            "rawValue": 169,
+            "baseValue": 304
+          }
+        },
+        {
+          "label": "SUP-0002",
+          "value": 57,
+          "details": {
+            "rawValue": 165,
+            "baseValue": 292
+          }
+        },
+        {
+          "label": "SUP-0003",
+          "value": 68,
+          "details": {
+            "rawValue": 185,
+            "baseValue": 276
+          }
+        },
+        {
+          "label": "SUP-0004",
+          "value": 62,
+          "details": {
+            "rawValue": 160,
+            "baseValue": 259
+          }
+        },
+        {
+          "label": "SUP-0005",
+          "value": 58,
+          "details": {
+            "rawValue": 153,
+            "baseValue": 267
+          }
+        },
+        {
+          "label": "SUP-0006",
+          "value": 61,
+          "details": {
+            "rawValue": 162,
+            "baseValue": 269
+          }
+        }
+      ]
+    },
+    "aggregatePercent": 59.62807438512298,
+    "supplierPercents": {
+      "SUP-0001": 55.5921052631579,
+      "SUP-0002": 56.50684931506849,
+      "SUP-0003": 67.02898550724638,
+      "SUP-0004": 61.77606177606177,
+      "SUP-0005": 57.30337078651685,
+      "SUP-0006": 60.22304832713755
+    }
+  },
+  "cube": {
+    "ok": true,
+    "cubeName": "HolidayRushSupplierDeliveryV1",
+    "className": "SC.Workbench.Cube.HolidayRushSupplierDeliveryV1",
+    "state": "built",
+    "factCount": 1777,
+    "message": "Cube \"HolidayRushSupplierDeliveryV1\" built successfully with 1777 facts."
+  },
+  "frontend": {
+    "url": "http://127.0.0.1:3036/holiday-rush",
+    "browser": "Chromium",
+    "version": "1.7.3",
+    "kpiText": "59.6% \u00b7 aggregate and six supplier values match the snapshot. Other metrics remain CSV-based.",
+    "chartHttpStatuses": [
+      200,
+      200,
+      200,
+      200
+    ],
+    "refreshVerified": true
+  },
+  "browser": {
+    "route": "/holiday-rush",
+    "liveStatus": "Native supplier KPI:\n59.6% \u00c2\u00b7 aggregate and six supplier values match the snapshot. Other metrics remain CSV-based.\nRefresh",
+    "pageErrors": [],
+    "overflow": false
+  },
+  "timestamp": "2026-12-09T20:57:46.673037+00:00",
+  "status": "native import, cube, KPI and primary Angular route verified",
+  "candidate": "alternate frontend raw-count check implemented, not promoted; parallel backend precision fix already live"
+}

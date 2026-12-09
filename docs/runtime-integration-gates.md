@@ -1,0 +1,7 @@
+# Runtime integration release gates
+
+- Public demo remains snapshot-based and read-only. The local Muse CLI must remain bound to loopback; demo browser roles are not authentication.
+- Native supplier KPI endpoint requires a successful import and native cube/KPI parity receipt before an operator sets SCO_NATIVE_VERIFIED=1. The dashboard identifies native KPI separately from snapshot data. Other analytics remain snapshot based.
+- Remote model adapter is disabled by default. Configure a fixed HTTPS OpenAI-compatible chat-completions endpoint, provider model name, server-only provider credential, and separate service-access token only after approved authentication and usage controls. The service bearer is checked server-side; never embed it in browser JavaScript or session storage. No model calls occur for anonymous visitors; do not activate the flag until the secure service is ready. This adapter does not provide direct desktop shell or Muse CLI access.
+- Do not expose default-credential SCO, IRIS, or Workbench ports publicly. Keep service secrets in the approved environment configuration. A version response is not import verification.
+- Acceptance: node --test tests/integration-adapters.test.mjs tests/sco-health.test.mjs; npm run check; npm run build; Playwright integration and enterprise regression. Verify deployed source status before claiming any native or remote model operation.

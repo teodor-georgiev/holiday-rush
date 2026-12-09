@@ -1,0 +1,33 @@
+import {KpiRestClient} from '/app/backend/dist/iris/kpi-rest-client.js';
+import {ScbiKpiValueClient} from '/app/backend/dist/iris/kpi-value-client.js';
+import {ScbiIssueClient} from '/app/backend/dist/iris/scbi-issue-client.js';
+import {IssueRestClient} from '/app/backend/dist/iris/issue-rest-client.js';
+import assert from 'node:assert/strict';
+const env=process.env;
+const config={host:env.SCO_HOST,port:Number(env.SCO_WEB_PORT),namespace:env.SCO_NAMESPACE,user:env.SCO_USER,password:env.SCO_PASSWORD,timeoutMs:15000,retries:1};
+assert(['127.0.0.1','localhost'].includes(config.host)&&config.namespace==='SC'&&config.port===52773);
+const definition=JSON.parse(process.argv[2]);
+const batch=JSON.parse(process.argv[3]);
+assert(definition.name==='HolidayRushHumidityRiskV1');
+assert(batch.source==='US National Weather Service'&&batch.location==='Harrisburg, PA');
+const now=Date.now();assert(now-Date.parse(batch.issuedAt)<12*3600000&&now>=Date.parse(batch.issuedAt)-600000);
+const defs=new KpiRestClient(config), values=new ScbiKpiValueClient(config), issues=new IssueRestClient(config), writer=new ScbiIssueClient(config);
+let saved=await defs.get(definition.name);
+if(!saved){await defs.create(definition);saved=await defs.get(definition.name);}
+assert(saved?.name===definition.name);
+assert(saved.deepseeKpiSpec?.cube==='HolidayRushHumidityV1'&&saved.deepseeKpiSpec.kpiMeasure==='ForecastHours');
+const response=await values.values(definition.name,'issuance');
+const scalar=await values.values(definition.name);
+console.log(JSON.stringify({kpi:definition.name,scalarStatus:scalar.status,scalar:scalar.body,breakdownStatus:response.status,breakdown:response.body}));
+assert(response.status===200&&scalar.status===200);
+const v=response.body.values.find(x=>x.label===batch.issuedAt);
+assert(v&&v.details?.rawValue===batch.highHours&&v.details?.baseValue===batch.rows,'Native forecast KPI parity failed');
+const uid='HR-HUMIDITY-LOC-WARE-001-'+new Date(now).toISOString().slice(0,10).replaceAll('-','');
+if(batch.highHours===0){console.log(JSON.stringify({status:'no-alert',uid}));process.exit(0);}
+const candidate={uid,description:'Outdoor RH forecast peaks at '+batch.peakHumidity+'%; inspect moisture-sensitive stock. Threshold 80%.',impactedObjectType:'Location',impactedObjectId:'LOC-WARE-001',triggerType:'KPI',triggerObjectId:definition.name,status:'open',severity:3,urgency:3,source:'US National Weather Service',issueData:JSON.stringify({issuedAt:batch.issuedAt,highHours:batch.highHours,forecastHours:batch.rows,peakHumidity:batch.peakHumidity,threshold:80})};
+assert(candidate.description.length<=128);
+const existing=await issues.get(uid);
+if(!existing)await writer.createIssue(candidate);
+const readback=await issues.get(uid);
+assert(readback?.uid===uid&&readback.impactedObjectId==='LOC-WARE-001'&&readback.triggerObjectId===definition.name);
+console.log(JSON.stringify({status:existing?'already-exists':'created-and-verified',uid,description:readback.description,triggerType:readback.triggerType,triggerObjectId:readback.triggerObjectId,issueStatus:readback.status,exactPercent:100*batch.highHours/batch.rows}));

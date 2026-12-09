@@ -1,0 +1,24 @@
+import {test,expect} from "@playwright/test";
+const base=process.env.QA_BASE_URL||"http://127.0.0.1:3048";
+test("seven workspaces, search, active selection and varied analytics",async({page},testInfo)=>{
+ await page.setViewportSize({width:1440,height:950});await page.goto(base+"/dashboard");
+ const nav=page.getByRole("navigation",{name:"Main navigation"});
+ await expect(nav.getByRole("button")).toHaveCount(7);
+ await nav.getByRole("button",{name:"Sales & fulfillment"}).click();
+ await expect(nav.getByRole("button",{name:"Sales & fulfillment"})).toHaveAttribute("aria-current","page");
+ await expect(page.locator('[data-chart-kind="composition"]')).toBeVisible();
+ await page.getByRole("button",{name:"Customers",exact:true}).click();
+ await expect(page.locator('[data-chart-kind="ranking"]').first()).toBeVisible();
+ await page.getByRole("textbox",{name:"Search navigation"}).fill("Expected Receipts");
+ await nav.getByRole("button",{name:"Expected Receipts",exact:true}).click();
+ await expect(page.getByRole("heading",{name:"Expected Receipts records"})).toBeVisible();
+ await expect(nav.getByRole("button")).toHaveCount(7);
+ await nav.getByRole("button",{name:"Planning",exact:true}).click();
+ await expect(page.getByRole("heading",{name:"Future plan & scenario explorer"})).toBeVisible();
+ await page.getByRole("button",{name:"Optimization",exact:true}).click();
+ await expect(page.locator("details.planning-detail")).toHaveCount(3);
+ await expect(page.locator("details.planning-detail[open]")).toHaveCount(0);
+ await page.getByText("Multi-period benchmark & stress-test details",{exact:true}).click();
+ await expect(page.getByRole("heading",{name:"Rolling replenishment benchmark"})).toBeVisible();
+ await page.screenshot({path:testInfo.outputPath("compact-navigation.png")});
+});

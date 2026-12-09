@@ -1,0 +1,280 @@
+{
+  "snapshot": "2026-12-11",
+  "outstanding": {
+    "baskets": 916,
+    "cents": 4632084,
+    "orders": 504
+  },
+  "overdue": {
+    "baskets": 115,
+    "cents": 591885,
+    "orders": 94
+  },
+  "dueSeven": {
+    "baskets": 173,
+    "cents": 821827,
+    "orders": 93
+  },
+  "inbound": {
+    "total": 110,
+    "units": 48855,
+    "pastEta": 48,
+    "pastEtaUnits": 24823,
+    "pastCommitment": 22,
+    "etaAfterCommitment": 23
+  },
+  "supplier": {
+    "delivered": 1667,
+    "late": 673,
+    "ranking": [
+      {
+        "id": "SUP-0001",
+        "name": "North Pole Confections",
+        "delivered": 304,
+        "late": 135,
+        "onTimePct": 55.6,
+        "avgLateDays": 2.5
+      },
+      {
+        "id": "SUP-0002",
+        "name": "Golden Oven Bakery",
+        "delivered": 292,
+        "late": 127,
+        "onTimePct": 56.5,
+        "avgLateDays": 2.4
+      },
+      {
+        "id": "SUP-0005",
+        "name": "Prairie Crunch Snacks",
+        "delivered": 267,
+        "late": 114,
+        "onTimePct": 57.3,
+        "avgLateDays": 2.4
+      },
+      {
+        "id": "SUP-0006",
+        "name": "Ribbon & Box Packaging",
+        "delivered": 269,
+        "late": 107,
+        "onTimePct": 60.2,
+        "avgLateDays": 2.4
+      },
+      {
+        "id": "SUP-0004",
+        "name": "Harvest Hollow Nut Co.",
+        "delivered": 259,
+        "late": 99,
+        "onTimePct": 61.8,
+        "avgLateDays": 2.6
+      },
+      {
+        "id": "SUP-0003",
+        "name": "Cocoa Ridge Chocolatiers",
+        "delivered": 276,
+        "late": 91,
+        "onTimePct": 67.0,
+        "avgLateDays": 2.1
+      }
+    ],
+    "weekly": [
+      {
+        "week": "2026-11-16",
+        "delivered": 36,
+        "late": 0,
+        "onTime": 100.0
+      },
+      {
+        "week": "2026-11-23",
+        "delivered": 648,
+        "late": 200,
+        "onTime": 69.1
+      },
+      {
+        "week": "2026-11-30",
+        "delivered": 845,
+        "late": 363,
+        "onTime": 57.0
+      },
+      {
+        "week": "2026-12-07",
+        "delivered": 138,
+        "late": 110,
+        "onTime": 20.3
+      }
+    ]
+  },
+  "inventory": {
+    "total": 122783,
+    "expired": 5091,
+    "expiring21": 64569,
+    "expiring7": 21721,
+    "risk": 69660,
+    "riskPct": 56.7,
+    "topRisk": [
+      {
+        "name": "Butter Sugar Cookies (12 ct)",
+        "units": 18894,
+        "expired": 0,
+        "expiring21": 18894
+      },
+      {
+        "name": "Cranberry Granola Bars (6 ct)",
+        "units": 11012,
+        "expired": 270,
+        "expiring21": 10742
+      },
+      {
+        "name": "Milk Chocolate Truffles (12 ct)",
+        "units": 6120,
+        "expired": 340,
+        "expiring21": 5780
+      },
+      {
+        "name": "Caramel Popcorn Tin",
+        "units": 4235,
+        "expired": 1815,
+        "expiring21": 2420
+      },
+      {
+        "name": "Gift Basket & Wrap Set",
+        "units": 4056,
+        "expired": 1766,
+        "expiring21": 2290
+      }
+    ]
+  },
+  "urgentOrders": [
+    {
+      "id": "da8ba9a3-13e0-481a-b05e-077c00bb0619",
+      "customer": "Corner Pantry",
+      "requestedShip": "2026-12-04",
+      "lateDays": 7,
+      "baskets": 1,
+      "cents": 2999
+    },
+    {
+      "id": "007084a5-e611-4390-84a6-bc30a333521a",
+      "customer": "Evergreen Grocers",
+      "requestedShip": "2026-12-05",
+      "lateDays": 6,
+      "baskets": 1,
+      "cents": 8999
+    },
+    {
+      "id": "588703a2-503a-4921-a0ab-4bae1a4aa6d5",
+      "customer": "Hearthside Gifts",
+      "requestedShip": "2026-12-05",
+      "lateDays": 6,
+      "baskets": 1,
+      "cents": 8999
+    },
+    {
+      "id": "ad061191-222e-43c2-9e75-a5d703dac452",
+      "customer": "Evergreen Grocers",
+      "requestedShip": "2026-12-05",
+      "lateDays": 6,
+      "baskets": 1,
+      "cents": 8999
+    },
+    {
+      "id": "96093b5d-189a-49c0-abde-4cfe4848135a",
+      "customer": "Giftly Online",
+      "requestedShip": "2026-12-05",
+      "lateDays": 6,
+      "baskets": 1,
+      "cents": 5999
+    },
+    {
+      "id": "fd20014a-ac59-49dd-b7cb-0bc6121eeb26",
+      "customer": "Northpoint Foods",
+      "requestedShip": "2026-12-05",
+      "lateDays": 6,
+      "baskets": 1,
+      "cents": 5999
+    }
+  ],
+  "urgentReceipts": [
+    {
+      "id": "b6eae122-a999-4441-90c8-19e925c10a57",
+      "supplier": "Golden Oven Bakery",
+      "eta": "2026-12-04",
+      "daysPastEta": 7,
+      "units": 640,
+      "parts": [
+        "Chocolate Covered Pretzels (8 oz)",
+        "Honey Roasted Cashews (8 oz)"
+      ]
+    },
+    {
+      "id": "df41b076-8b14-495c-88f9-f663f67ffe9a",
+      "supplier": "Cocoa Ridge Chocolatiers",
+      "eta": "2026-12-04",
+      "daysPastEta": 7,
+      "units": 380,
+      "parts": [
+        "Cranberry Granola Bars (6 ct)",
+        "Milk Chocolate Truffles (12 ct)"
+      ]
+    },
+    {
+      "id": "a9666c60-74c4-42e7-b14b-50ac26084815",
+      "supplier": "Golden Oven Bakery",
+      "eta": "2026-12-04",
+      "daysPastEta": 7,
+      "units": 300,
+      "parts": [
+        "Gingerbread House Kit"
+      ]
+    },
+    {
+      "id": "49423031-534b-488d-a2ab-e76f78c02d69",
+      "supplier": "Harvest Hollow Nut Co.",
+      "eta": "2026-12-05",
+      "daysPastEta": 6,
+      "units": 400,
+      "parts": [
+        "Cranberry Granola Bars (6 ct)",
+        "Hot Cocoa Mix (6 pk)"
+      ]
+    },
+    {
+      "id": "7e2e1d68-6408-43f8-b2c5-f445ed7b6fb2",
+      "supplier": "Cocoa Ridge Chocolatiers",
+      "eta": "2026-12-05",
+      "daysPastEta": 6,
+      "units": 280,
+      "parts": [
+        "Cranberry Granola Bars (6 ct)"
+      ]
+    },
+    {
+      "id": "b9260673-f4ce-4df0-bba6-f456504381cb",
+      "supplier": "North Pole Confections",
+      "eta": "2026-12-05",
+      "daysPastEta": 6,
+      "units": 110,
+      "parts": [
+        "Roasted Cinnamon Almonds (8 oz)"
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "BOM.csv": "840d398e22e3787031881cc6ba788cf7108c64499f54f41ca6bff1e911a77c16",
+    "carriers.csv": "d695064972435872dfd46cdd3e29888eba22b99d1dc3c247952b970f65859d34",
+    "customers.csv": "b81852662e326fd924b3231fe566041f185a6e4264d051e755691530128526f3",
+    "demandPlan.csv": "a2dba63922291d3984ebfdd737bc74f3830248ce4d3fb9bd367d3c8c4fcd95d3",
+    "inventoryThresholds.csv": "43ce0abefbb8a17e045eb98ae79722fa1f2767dc8fde9300d0399d1c90497047",
+    "locations.csv": "d11d1ab784af399a3680ebda2fd6a6583256a9888f6579a7f300c7bbad6e6b45",
+    "productInventory.csv": "18791bc28acfb60d9817953a66834a31b1417be0d794702c0a09ca5274315104",
+    "products.csv": "f94d761d56e7a3d0efee4edc5bdb36565413592c5e1f941d370077978b98de52",
+    "purchaseOrderLines.csv": "7a3a2ff748127ff2f2e4744740a2c31e927806a5fd913aa55aa6a8753246de08",
+    "purchaseOrders.csv": "86835e24850b17af4c3d89dbeb044234d479276cff82198ef716b465b89788a3",
+    "salesOrderLines.csv": "3f3366b587f2eb19a53517fe208662f3e0b62023d812f618ec6ce438ece23496",
+    "salesOrders.csv": "c69f348703a51cf5eddb7a8397734d513f77bf786a12e9806473c65badaad0f1",
+    "salesShipmentLines.csv": "77244e2237fb9b971f25c6221fa4e8ae69796a2efd84e772ec76907fd8731c53",
+    "salesShipments.csv": "36029ccddf1173d4a2b91f51c79fbbd0cdad23180e7912ed8c4f27e4f24dc705",
+    "suppliers.csv": "dcda6dc4e0ec31760853ec4651e1a1b28d5cb7ed8fd6bd1bbfe87755a12d7db9",
+    "supplyShipmentLines.csv": "74df38c647adc75e397775025e56079981e613de021ce441bb2d8fe25ae28967",
+    "supplyShipments.csv": "e36b47be75ba9384c4f289753d9b31daa949ffcf823e5a4809be90283b7cdf88"
+  }
+}

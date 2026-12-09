@@ -1,0 +1,25 @@
+{
+  "name": "HolidayRushHumidityRiskV1",
+  "label": "High-humidity forecast hours",
+  "description": "Share of ingested outdoor forecast hours with relative humidity at least 80%; not indoor sensor readings.",
+  "type": "DeepSee",
+  "baseObject": "Location",
+  "status": "Active",
+  "deepseeKpiSpec": {
+    "namespace": "SC",
+    "cube": "HolidayRushHumidityV1",
+    "kpiMeasure": "ForecastHours",
+    "valueType": "percentage",
+    "kpiConditions": [
+      "[HighD].[H1].[Risk].&[HIGH]"
+    ],
+    "baseConditions": [],
+    "kpiDimensions": [
+      {
+        "name": "issuance",
+        "label": "Forecast issuance",
+        "cubeDimension": "[IssuedD].[H1].[Issued]"
+      }
+    ]
+  }
+}

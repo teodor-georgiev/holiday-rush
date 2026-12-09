@@ -1,0 +1,119 @@
+[
+  {
+    "cubeName": "HolidayRushInventoryRiskV1",
+    "sourceClass": "SC.Data.ProductInventory",
+    "displayName": "Holiday Rush inventory expiry risk",
+    "description": "Warehouse stock eligibility at the December 11 contest snapshot.",
+    "dimensions": [
+      {
+        "name": "ExpiryD",
+        "type": "data",
+        "hasAll": true,
+        "hierarchies": [
+          {
+            "name": "H1",
+            "levels": [
+              {
+                "name": "Risk",
+                "factNumber": 2,
+                "sourceExpression": "$select(%source.expirationDate=\"\":\"UNKNOWN\",$piece(%source.expirationDate,\" \",1)]\"2027-01-01\":\"ELIGIBLE\",1:\"RISK\")"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ProductD",
+        "type": "data",
+        "hasAll": true,
+        "hierarchies": [
+          {
+            "name": "H1",
+            "levels": [
+              {
+                "name": "Product",
+                "factNumber": 3,
+                "sourceProperty": "productId"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "measures": [
+      {
+        "name": "InventoryUnits",
+        "sourceProperty": "quantity",
+        "aggregate": "SUM",
+        "type": "integer"
+      }
+    ]
+  },
+  {
+    "cubeName": "HolidayRushInboundRiskV1",
+    "sourceClass": "SC.Data.SupplyShipment",
+    "displayName": "Holiday Rush inbound ETA risk",
+    "description": "Shipped inbound records with past estimated arrival at the December 11 contest snapshot.",
+    "dimensions": [
+      {
+        "name": "TransitD",
+        "type": "data",
+        "hasAll": true,
+        "hierarchies": [
+          {
+            "name": "H1",
+            "levels": [
+              {
+                "name": "Transit",
+                "factNumber": 2,
+                "sourceExpression": "$select($zconvert(%source.status,\"U\")=\"SHIPPED\":\"SHIPPED\",1:\"OTHER\")"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "EtaD",
+        "type": "data",
+        "hasAll": true,
+        "hierarchies": [
+          {
+            "name": "H1",
+            "levels": [
+              {
+                "name": "Eta",
+                "factNumber": 3,
+                "sourceExpression": "$select(($zconvert(%source.status,\"U\")=\"SHIPPED\")&($piece(%source.estimatedTimeOfArrival,\" \",1)'=\"\")&(\"2026-12-11\"]$piece(%source.estimatedTimeOfArrival,\" \",1)):\"STALE\",1:\"OTHER\")"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "SupplierD",
+        "type": "data",
+        "hasAll": true,
+        "hierarchies": [
+          {
+            "name": "H1",
+            "levels": [
+              {
+                "name": "Supplier",
+                "factNumber": 4,
+                "sourceProperty": "supplierId"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "measures": [
+      {
+        "name": "ShipmentCount",
+        "sourceExpression": "1",
+        "aggregate": "SUM",
+        "type": "integer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css";
+@theme inline {
+ --color-background: var(--bg);
+ --color-foreground: var(--text);
+ --color-card: var(--panel);
+ --color-card-foreground: var(--text);
+ --color-primary: #7660ef;
+ --color-primary-foreground: #fff;
+ --color-secondary: #25314b;
+ --color-secondary-foreground: #e4e9f4;
+ --color-muted: #25314b;
+ --color-muted-foreground: var(--muted);
+ --color-accent: #322c52;
+ --color-accent-foreground: #e4e9f4;
+ --color-destructive: #ad4359;
+ --color-border: var(--border);
+ --color-input: var(--border);
+ --color-ring: #a798ff;
+ --radius: .625rem;
+}
+[data-slot="card"] {min-width:0;}
+[data-slot="button"][data-variant="outline"] {border-color:var(--border);border-style:solid;border-width:1px;}
+[data-slot="button"]:focus-visible, [data-slot="input"]:focus-visible {outline:2px solid #a798ff;outline-offset:2px;}
+[data-slot="card"] {border-style:solid;border-width:1px;border-color:var(--border);}
+[data-slot="badge"][data-variant="outline"] {border-color:var(--border);border-style:solid;border-width:1px;}
+@media(max-width:900px){.demo-tag[data-slot="badge"]{display:none;}}

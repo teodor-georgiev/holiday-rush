@@ -1,0 +1,2 @@
+import {test,expect} from "@playwright/test";
+test("competition review is not part of warehouse interface",async({page})=>{await page.goto((process.env.QA_BASE_URL||"http://127.0.0.1:3051")+"/dashboard");await expect(page.getByRole("heading",{name:"Warehouse Command Center"})).toBeVisible();await expect(page.getByRole("button",{name:"Administration",exact:true})).toHaveCount(0);await expect(page.getByText("Contest readiness · internal assessment")).toHaveCount(0);});

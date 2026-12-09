@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "route": "/",
+      "status": 200,
+      "directDashboard": true
+    },
+    {
+      "route": "/login",
+      "status": 200,
+      "directDashboard": true
+    },
+    {
+      "route": "/dashboard",
+      "status": 200,
+      "directDashboard": true
+    },
+    {
+      "route": "/api/sco/health",
+      "source": "snapshot",
+      "reason": "not-configured"
+    },
+    {
+      "route": "/api/sco/kpi",
+      "source": "snapshot",
+      "reason": "import-parity-not-verified"
+    }
+  ],
+  "status": "passed",
+  "containerUserId": 1000,
+  "image": "holiday-rush-frontend:39d1b0c",
+  "sourceCommit": "39d1b0c"
+}

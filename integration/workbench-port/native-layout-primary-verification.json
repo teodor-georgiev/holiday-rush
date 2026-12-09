@@ -1,0 +1,131 @@
+{
+  "results": [
+    {
+      "counts": {
+        "counts": {
+          "SC.Data.SupplyShipment": {
+            "ok": true,
+            "total": 1777,
+            "sqlTableName": "SC_Data.SupplyShipment"
+          },
+          "SC.Data.ProductInventory": {
+            "ok": true,
+            "total": 120,
+            "sqlTableName": "SC_Data.ProductInventory"
+          },
+          "SC.Data.SalesOrder": {
+            "ok": true,
+            "total": 3620,
+            "sqlTableName": "SC_Data.SalesOrder"
+          },
+          "SC.Data.PurchaseOrder": {
+            "ok": true,
+            "total": 1510,
+            "sqlTableName": "SC_Data.PurchaseOrder"
+          },
+          "SC.Data.HolidayRushWeatherReading": {
+            "ok": true,
+            "total": 23,
+            "sqlTableName": "SC_Data.HolidayRushWeatherReading"
+          }
+        }
+      },
+      "charts": [
+        {
+          "id": "hr-native-supplier-total",
+          "values": [
+            59.62807438512298
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-stock-risk",
+          "values": [
+            56.73423845320607
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-inbound-risk",
+          "values": [
+            43.63636363636363
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-humidity",
+          "values": [
+            56.52173913043478
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-supplier-breakdown",
+          "values": [
+            55.5921052631579,
+            56.5068493150685,
+            67.02898550724638,
+            61.77606177606177,
+            57.30337078651685,
+            60.223048327137555
+          ],
+          "categoryCount": 6,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-risk-by-product",
+          "values": [
+            0,
+            49.484667260465706,
+            66.77740863787376,
+            67.3211781206171,
+            69.92481203007519,
+            51.62167059249864,
+            34.599728629579374,
+            60.824742268041234,
+            68.09127127852227,
+            47.92332268370607,
+            70.6384431546603,
+            49.37796588431448,
+            67.49003984063745,
+            84.89053345667593,
+            32.06603698706246,
+            63.91427670973842
+          ],
+          "categoryCount": 16,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-eta-by-supplier",
+          "values": [
+            46.15384615384615,
+            42.857142857142854,
+            40,
+            56.52173913043478,
+            33.33333333333333,
+            40
+          ],
+          "categoryCount": 6,
+          "unit": "percent"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "layoutTiles": 12,
+      "chartQueries": 7,
+      "tableCounts": 5,
+      "canaryOnly": false
+    }
+  ],
+  "browser": {
+    "route": "http://127.0.0.1:13036/workbench?view=dashboard",
+    "desktopFits": true,
+    "mobileFits": true,
+    "pageErrors": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "asOf": "2026-12-09T20:33:05.825443+00:00",
+  "upstream": "2e003fbb2f98327d1b5c00f7d922e74fb4e9c4a8",
+  "image": "holiday-rush-workbench:port-v1",
+  "build": "passed",
+  "angularTests": 3,
+  "nativeLayoutTilesValidated": 6,
+  "runtimeContainerHealth": "SCO and gateway healthy",
+  "nativeAuthentication": "HTTP 401 with configured credentials; not modified",
+  "liveImport": "unverified",
+  "route": "/holiday-rush",
+  "deployed": false,
+  "sourceFiles": {
+    "apply_port.py": "735c842042bc19eca74f3104f0e068449f930a95c3df7a94b960215bda178b80",
+    "holiday-rush.css": "cb69b272d4f34c81a1f8fc0f1dafbcdad32535342631246f59f5e1c12fe7266d",
+    "holiday-rush.html": "813bbaf3969d61accc500ca7b54ba81dc2204e6016ab577c3403fd8303ea7cb6",
+    "holiday-rush.spec.ts": "78134243572f545b6dde2bb51e18e749533922d0200bf6d0f9738ff45662a68b",
+    "holiday-rush.ts": "2a260ce629a8548c3ac8f853dd9753e553af7487389bd4e6a1f91db6680843a7",
+    "native-layout.json": "0785e3dc003aa754554b7b4c477a39848e5bde263b80b5562d549f8cd9a681c4",
+    "README.md": "8809da12564cc38ce493fb9945d30de9a5a003270e1a3dc23a9d42227d64ded2"
+  },
+  "remoteReceipt": "[detached HEAD 364a141] Port Holiday Rush operations into guarded Angular Workbench route\n 7 files changed, 145 insertions(+)\n create mode 100644 frontend/src/app/holiday-rush/holiday-rush.css\n create mode 100644 frontend/src/app/holiday-rush/holiday-rush.html\n create mode 100644 frontend/src/app/holiday-rush/holiday-rush.spec.ts\n create mode 100644 frontend/src/app/holiday-rush/holiday-rush.ts\n create mode 100644 frontend/src/app/holiday-rush/snapshot-data.ts\n364a141aecbd49ffacefd2b9888824353cc294f4\n{\"portBundle\":[\"chunk-UKKSY5BX.js\"],\"servedBy\":\"Workbench static backend\"}\nsha256:177b444f6da2d9026f7f93ed880ac55eb1aa27bbc915017f531d8a25e81a1b46\nholiday-rush-webgateway Up 5 minutes (healthy)\nsco-ce-setup-sco-1 Up 7 minutes (healthy)\nholiday-rush-workbench Up 34 minutes\n"
+}

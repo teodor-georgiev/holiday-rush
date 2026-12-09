@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Export generator="Cache" version="25">
+  <Document name="holiday-rush-native.ZPM">
+    <Module>
+      <Name>holiday-rush-native</Name>
+      <Version>0.1.0</Version>
+      <Description>Holiday Rush native inventory and analytics extensions for SCO</Description>
+      <Packaging>module</Packaging>
+      <SourcesRoot>ipm-src</SourcesRoot>
+      <Resource Name="HolidayRush.InventoryAPI.CLS" Flags="ck" />
+      <Resource Name="SC.Data.HolidayRushWeatherReading.CLS" Flags="ck" />
+      <Resource Name="SC.Workbench.IntegrationHRWeatherV1.Message.HolidayRushWeatherRequest.CLS" Flags="ck" />
+      <Resource Name="SC.Workbench.IntegrationHRWeatherV1.DTL.HolidayRushWeatherTransformation.CLS" Flags="ck" />
+      <Resource Name="SC.Workbench.IntegrationHRWeatherV1.BP.HolidayRushWeatherProcess.CLS" Flags="ck" />
+      <Resource Name="SC.Workbench.IntegrationHRWeatherV1.BS.HolidayRushWeatherService.CLS" Flags="ck" />
+      <Resource Name="SC.Workbench.Cube.HolidayRushHumidityV1.CLS" Flags="ck" />
+      <Resource Name="SC.Workbench.Cube.HolidayRushInventoryRiskV1.CLS" Flags="ck" />
+      <Resource Name="SC.Workbench.Cube.HolidayRushInboundRiskV1.CLS" Flags="ck" />
+    </Module>
+  </Document>
+</Export>

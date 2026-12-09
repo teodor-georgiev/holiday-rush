@@ -1,0 +1,56 @@
+{
+  "cubeName": "HolidayRushHumidityV1",
+  "sourceClass": "SC.Data.HolidayRushWeatherReading",
+  "displayName": "Holiday Rush forecast humidity",
+  "description": "High humidity hours among ingested outdoor forecasts, by issuance.",
+  "dimensions": [
+    {
+      "name": "HighD",
+      "type": "data",
+      "hasAll": true,
+      "hierarchies": [
+        {
+          "name": "H1",
+          "levels": [
+            {
+              "name": "Risk",
+              "factNumber": 2,
+              "sourceExpression": "$select(%source.highFlag=1:\"HIGH\",1:\"NORMAL\")"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IssuedD",
+      "type": "data",
+      "hasAll": true,
+      "hierarchies": [
+        {
+          "name": "H1",
+          "levels": [
+            {
+              "name": "Issued",
+              "factNumber": 3,
+              "sourceProperty": "issuedAt"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "measures": [
+    {
+      "name": "ForecastHours",
+      "sourceExpression": "1",
+      "aggregate": "SUM",
+      "type": "integer"
+    },
+    {
+      "name": "PeakHumidity",
+      "sourceProperty": "relativeHumidity",
+      "aggregate": "MAX",
+      "type": "integer"
+    }
+  ]
+}

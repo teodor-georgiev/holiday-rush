@@ -1,0 +1,323 @@
+{
+  "status": "staged-not-imported",
+  "referenceCommit": "2e003fbb2f98327d1b5c00f7d922e74fb4e9c4a8",
+  "tables": [
+    {
+      "source": "BOM.csv",
+      "target": "BOM.csv",
+      "rows": 39,
+      "sourceSha256": "840d398e22e3787031881cc6ba788cf7108c64499f54f41ca6bff1e911a77c16",
+      "stagedSha256": "c889dda98ca358ceea419627b59e160482c112e52427b15ee95a526efd8c9c30",
+      "mapping": {
+        "bomid": "uid",
+        "ProductId": "productId",
+        "ItemId": "itemId",
+        "Parent Item Id": "parentItemId",
+        "Quantity": "quantity",
+        "Unit of Measure": "unitOfMeasure",
+        "Is Alternate": "isAlternate",
+        "SubstituteFor": "substituteFor"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "carriers.csv",
+      "target": "Carrier.csv",
+      "rows": 3,
+      "sourceSha256": "d695064972435872dfd46cdd3e29888eba22b99d1dc3c247952b970f65859d34",
+      "stagedSha256": "8c6f0d3f6f1f6ad824bdc3c2f3417ec0c6c82661f48ac863fa7d1affce8c38c6",
+      "mapping": {
+        "ID": "uid",
+        "Name": "name",
+        "Type": "type",
+        "Status": "status"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "customers.csv",
+      "target": "Customer.csv",
+      "rows": 10,
+      "sourceSha256": "b81852662e326fd924b3231fe566041f185a6e4264d051e755691530128526f3",
+      "stagedSha256": "6af2eea6132731e46133b4b62109d767b99ed7fb21e65a94da8592a589e4a215",
+      "mapping": {
+        "ID": "uid",
+        "Name": "name",
+        "Type": "type",
+        "Status": "status",
+        "PrimaryLocation": "primaryLocationId"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "demandPlan.csv",
+      "target": "DemandPlan.csv",
+      "rows": 38,
+      "sourceSha256": "a2dba63922291d3984ebfdd737bc74f3830248ce4d3fb9bd367d3c8c4fcd95d3",
+      "stagedSha256": "de38c26e535279a09e02617874d2459748d90acb98bbe0272f8a2b143c495060",
+      "mapping": {
+        "ID": "uid",
+        "Product": "productId",
+        "Location": "locationId",
+        "StartDate": "startDate",
+        "PeriodLength": "timeFrameDays",
+        "Quantity": "quantity",
+        "QuantityUOM": "quantityUom"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "inventoryThresholds.csv",
+      "target": "InventoryThreshold.csv",
+      "rows": 24,
+      "sourceSha256": "43ce0abefbb8a17e045eb98ae79722fa1f2767dc8fde9300d0399d1c90497047",
+      "stagedSha256": "47e4bbbf772646bac428fc1b792895f9a2ae98502dbbae2f59124b7033d9ea21",
+      "mapping": {
+        "id": "uid",
+        "LocationId": "siteLocationId",
+        "ProductId": "productId",
+        "UpperThreshold": "quantityUpperThreshold",
+        "LowerThreshold": "quantityLowerThreshold"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "locations.csv",
+      "target": "Location.csv",
+      "rows": 17,
+      "sourceSha256": "d11d1ab784af399a3680ebda2fd6a6583256a9888f6579a7f300c7bbad6e6b45",
+      "stagedSha256": "3931b472819c4fdada61b4f2d3f695f8ee4b44317c700b1c3b5ba11e8603fc6d",
+      "mapping": {
+        "ID": "uid",
+        "Name": "name",
+        "Type": "type",
+        "Status": "status",
+        "Street": "street",
+        "City": "city",
+        "State": "stateProvince",
+        "Country": "country",
+        "Zip": "postalCode",
+        "Coordinates": "coordinates"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "productInventory.csv",
+      "target": "ProductInventory.csv",
+      "rows": 120,
+      "sourceSha256": "18791bc28acfb60d9817953a66834a31b1417be0d794702c0a09ca5274315104",
+      "stagedSha256": "a2ee945ffa0678822ec69489d2c12c7ecaf58d8859b316e89f1048cb9c7261cd",
+      "mapping": {
+        "id": "uid",
+        "LocationId": "siteLocationId",
+        "ProductId": "productId",
+        "Quantity": "quantity",
+        "UoM": "quantityUom",
+        "ExpirationDate": "expirationDate"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "products.csv",
+      "target": "Product.csv",
+      "rows": 24,
+      "sourceSha256": "f94d761d56e7a3d0efee4edc5bdb36565413592c5e1f941d370077978b98de52",
+      "stagedSha256": "da5eddde65e6a046d3db833235b3a061f882c34934309565fb482352e708caa6",
+      "mapping": {
+        "ID": "uid",
+        "Name": "name",
+        "Type": "type",
+        "Brand": "productBrand",
+        "Category": "productCategory",
+        "Family": "productFamily"
+      },
+      "unmappedSourceColumns": [
+        "ImageUrl"
+      ]
+    },
+    {
+      "source": "purchaseOrderLines.csv",
+      "target": "PurchaseOrderLine.csv",
+      "rows": 2974,
+      "sourceSha256": "7a3a2ff748127ff2f2e4744740a2c31e927806a5fd913aa55aa6a8753246de08",
+      "stagedSha256": "b0f6be4f158ddb6eb4e607114d5c0ce8f03c1d7199afe06df0df33874a43b4e6",
+      "mapping": {
+        "ID": "uid",
+        "OrderId": "purchaseOrderId",
+        "lineNumber": "lineNumber",
+        "ProductId": "productId",
+        "Quantity": "quantity",
+        "UoM": "unitOfMeasure",
+        "Status": "status",
+        "Value": "value",
+        "Currency": "valueCurrency"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "purchaseOrders.csv",
+      "target": "PurchaseOrder.csv",
+      "rows": 1510,
+      "sourceSha256": "86835e24850b17af4c3d89dbeb044234d479276cff82198ef716b465b89788a3",
+      "stagedSha256": "5c646f11204de64645ef89e2dc40c0f3bf2bd524b6d3ffc8e2b4945c7a043fb1",
+      "mapping": {
+        "ID": "uid",
+        "SupplierId": "supplierId",
+        "Status": "orderStatus",
+        "PlacedDate": "orderPlacedDate",
+        "ShipTo": "shipToLocationId",
+        "OrderValue": "orderValue",
+        "ValueCurrency": "orderCurrency",
+        "RequestShipDate": "requestedShipDate",
+        "RequestedDeliveryDate": "requestedDeliveryDate"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "salesOrderLines.csv",
+      "target": "SalesOrderLine.csv",
+      "rows": 7161,
+      "sourceSha256": "3f3366b587f2eb19a53517fe208662f3e0b62023d812f618ec6ce438ece23496",
+      "stagedSha256": "ca6136c5ebda6f63da136f815932c3e42a87611123dd7d1d4c0146cde2c16c34",
+      "mapping": {
+        "ID": "uid",
+        "OrderId": "salesOrderId",
+        "lineNumber": "lineNumber",
+        "ProductId": "productId",
+        "Quantity": "quantity",
+        "UoM": "unitOfMeasure",
+        "Status": "status",
+        "Value": "value",
+        "Currency": "valueCurrency"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "salesOrders.csv",
+      "target": "SalesOrder.csv",
+      "rows": 3620,
+      "sourceSha256": "c69f348703a51cf5eddb7a8397734d513f77bf786a12e9806473c65badaad0f1",
+      "stagedSha256": "d6b385e8020025e2cfaf390c20759de89b79cf30a8f175bdbe3eaeb3b1440309",
+      "mapping": {
+        "ID": "uid",
+        "CustomerId": "customerId",
+        "Status": "orderStatus",
+        "PlacedDate": "orderPlacedDate",
+        "ShipTo": "shipToLocationId",
+        "OrderValue": "orderValue",
+        "ValueCurrency": "orderCurrency",
+        "RequestShipDate": "requestedShipDate",
+        "RequestedDeliveryDate": "requestedDeliveryDate",
+        "CommittedShipDate": "committedShipDate",
+        "CommittedDeliveryDate": "committedDeliveryDate"
+      },
+      "unmappedSourceColumns": [
+        "Type"
+      ]
+    },
+    {
+      "source": "salesShipmentLines.csv",
+      "target": "SalesShipmentLine.csv",
+      "rows": 6625,
+      "sourceSha256": "77244e2237fb9b971f25c6221fa4e8ae69796a2efd84e772ec76907fd8731c53",
+      "stagedSha256": "5629a9c8614295df23001b31d0fd689ad606d476b7cc9a8a59b0325d7ffe2bf8",
+      "mapping": {
+        "ID": "uid",
+        "ShipmentId": "salesShipmentId",
+        "lineNumber": "lineNumber",
+        "OrderLineId": "salesOrderLineId",
+        "OrderId": "salesOrderId",
+        "OrderLineNumber": "salesOrderLineNumber",
+        "ProductId": "productId",
+        "Quantity": "quantityShipped",
+        "UoM": "unitOfMeasure"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "salesShipments.csv",
+      "target": "SalesShipment.csv",
+      "rows": 4204,
+      "sourceSha256": "36029ccddf1173d4a2b91f51c79fbbd0cdad23180e7912ed8c4f27e4f24dc705",
+      "stagedSha256": "02b9b003be55c33ab439ca132b5b2412d4d597de1a2a0319171cad0529f1bf21",
+      "mapping": {
+        "ID": "uid",
+        "CustomerId": "customerId",
+        "Status": "status",
+        "CarrierID": "carrierId",
+        "OriginId": "originLocationId",
+        "DestinationId": "destinationLocationId",
+        "ShipDate": "actualShipDate",
+        "ETA": "estimatedTimeOfArrival",
+        "DeliveryDate": "actualTimeOfArrival",
+        "RequestedDeliveryDate": "requestedTimeOfArrival",
+        "CommittedDeliveryDate": "committedTimeOfArrival"
+      },
+      "unmappedSourceColumns": [
+        "TransportMode",
+        "LatestCoordinate"
+      ]
+    },
+    {
+      "source": "suppliers.csv",
+      "target": "Supplier.csv",
+      "rows": 6,
+      "sourceSha256": "dcda6dc4e0ec31760853ec4651e1a1b28d5cb7ed8fd6bd1bbfe87755a12d7db9",
+      "stagedSha256": "4496927325b743351586d1482ea523bb6e7deb0f5476f584fb7e79f2e26f7f15",
+      "mapping": {
+        "ID": "uid",
+        "Name": "name",
+        "Type": "type",
+        "Status": "status",
+        "PrimaryLocation": "primaryLocationId"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "supplyShipmentLines.csv",
+      "target": "SupplyShipmentLine.csv",
+      "rows": 2786,
+      "sourceSha256": "74df38c647adc75e397775025e56079981e613de021ce441bb2d8fe25ae28967",
+      "stagedSha256": "d53a8a6074f184b2b2500143271217c9b3dfbb324986894127d068d2b22a816e",
+      "mapping": {
+        "ID": "uid",
+        "ShipmentId": "supplyShipmentId",
+        "lineNumber": "lineNumber",
+        "OrderLineId": "purchaseOrderLineId",
+        "OrderId": "purchaseOrderId",
+        "OrderLineNumber": "purchaseOrderLineNumber",
+        "ProductId": "productId",
+        "Quantity": "quantityShipped",
+        "UoM": "unitOfMeasure"
+      },
+      "unmappedSourceColumns": []
+    },
+    {
+      "source": "supplyShipments.csv",
+      "target": "SupplyShipment.csv",
+      "rows": 1777,
+      "sourceSha256": "e36b47be75ba9384c4f289753d9b31daa949ffcf823e5a4809be90283b7cdf88",
+      "stagedSha256": "40bd37e0d673d1e89190fea1bea1dc2cde31ad1981740594cc05302bf8db158e",
+      "mapping": {
+        "ID": "uid",
+        "SupplierId": "supplierId",
+        "Status": "status",
+        "CarrierID": "carrierId",
+        "OriginId": "originLocationId",
+        "DestinationId": "destinationLocationId",
+        "ShipDate": "actualShipDate",
+        "ETA": "estimatedTimeOfArrival",
+        "DeliveryDate": "actualTimeOfArrival",
+        "RequestedDeliveryDate": "requestedTimeOfArrival",
+        "CommittedDeliveryDate": "committedTimeOfArrival"
+      },
+      "unmappedSourceColumns": [
+        "TransportMode",
+        "LatestCoordinate"
+      ]
+    }
+  ],
+  "totalRows": 30938,
+  "knownForeignKeyOrphans": [],
+  "note": "Source columns outside the reference fixture remain in original CSVs; re-evaluate them against live metadata. No native import performed."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "className": "SC.Workbench.IntegrationHRWeatherV1.BP.HolidayRushWeatherProcess",
+    "name": "SC.Workbench.IntegrationHRWeatherV1.BP.HolidayRushWeatherProcess",
+    "poolSize": 1,
+    "settings": [],
+    "note": "Business Process (runs the DTL, %Save()s the target). Enable this FIRST."
+  },
+  {
+    "className": "SC.Workbench.IntegrationHRWeatherV1.BS.HolidayRushWeatherService",
+    "name": "SC.Workbench.IntegrationHRWeatherV1.BS.HolidayRushWeatherService",
+    "poolSize": 1,
+    "settings": [],
+    "note": "Business Service (inbound adapter). Enable this LAST \u2014 it starts polling on enable."
+  }
+]

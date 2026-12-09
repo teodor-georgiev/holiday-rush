@@ -1,0 +1,14 @@
+set prod=##class(Ens.Config.Production).%OpenId("SC.Core.BP.SCDefaultProduction")
+write "HR_BEFORE=",prod.Items.Count(),!
+set it=prod.FindItemByConfigName("SC.Workbench.IntegrationHRWeatherV1.BP.HolidayRushWeatherProcess")
+if '$isobject(it) {set it=##class(Ens.Config.Item).%New(),it.Name="SC.Workbench.IntegrationHRWeatherV1.BP.HolidayRushWeatherProcess",it.ClassName="SC.Workbench.IntegrationHRWeatherV1.BP.HolidayRushWeatherProcess",it.Enabled=0,it.PoolSize=1 do prod.Items.Insert(it)}
+set it=prod.FindItemByConfigName("SC.Workbench.IntegrationHRWeatherV1.BS.HolidayRushWeatherService")
+if '$isobject(it) {set it=##class(Ens.Config.Item).%New(),it.Name="SC.Workbench.IntegrationHRWeatherV1.BS.HolidayRushWeatherService",it.ClassName="SC.Workbench.IntegrationHRWeatherV1.BS.HolidayRushWeatherService",it.Enabled=0,it.PoolSize=1 do prod.Items.Insert(it)}
+set sc=prod.%Save()
+do $SYSTEM.Status.DisplayError(sc)
+write "HR_SAVE=",$SYSTEM.Status.IsOK(sc),!
+if $SYSTEM.Status.IsOK(sc) {set sc=##class(Ens.Director).UpdateProduction() do $SYSTEM.Status.DisplayError(sc) write "HR_UPDATE=",$SYSTEM.Status.IsOK(sc),!}
+set prod=##class(Ens.Config.Production).%OpenId("SC.Core.BP.SCDefaultProduction")
+write "HR_AFTER=",prod.Items.Count(),!
+for i=1:1:prod.Items.Count() {set it=prod.Items.GetAt(i) if $isobject(it) {write "HR_HOST=",it.Name,"|",it.Enabled,!}}
+halt

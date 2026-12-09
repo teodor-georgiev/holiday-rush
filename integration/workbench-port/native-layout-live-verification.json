@@ -1,0 +1,131 @@
+{
+  "results": [
+    {
+      "counts": {
+        "counts": {
+          "SC.Data.SupplyShipment": {
+            "ok": true,
+            "total": 1777,
+            "sqlTableName": "SC_Data.SupplyShipment"
+          },
+          "SC.Data.ProductInventory": {
+            "ok": true,
+            "total": 120,
+            "sqlTableName": "SC_Data.ProductInventory"
+          },
+          "SC.Data.SalesOrder": {
+            "ok": true,
+            "total": 3620,
+            "sqlTableName": "SC_Data.SalesOrder"
+          },
+          "SC.Data.PurchaseOrder": {
+            "ok": true,
+            "total": 1510,
+            "sqlTableName": "SC_Data.PurchaseOrder"
+          },
+          "SC.Data.HolidayRushWeatherReading": {
+            "ok": true,
+            "total": 23,
+            "sqlTableName": "SC_Data.HolidayRushWeatherReading"
+          }
+        }
+      },
+      "charts": [
+        {
+          "id": "hr-native-supplier-total",
+          "values": [
+            60
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-stock-risk",
+          "values": [
+            57
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-inbound-risk",
+          "values": [
+            44
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-humidity",
+          "values": [
+            57
+          ],
+          "categoryCount": 1,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-supplier-breakdown",
+          "values": [
+            56,
+            57,
+            68,
+            62,
+            58,
+            61
+          ],
+          "categoryCount": 6,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-risk-by-product",
+          "values": [
+            0,
+            50,
+            67,
+            68,
+            70,
+            52,
+            35,
+            61,
+            69,
+            48,
+            71,
+            50,
+            68,
+            85,
+            33,
+            64
+          ],
+          "categoryCount": 16,
+          "unit": "percent"
+        },
+        {
+          "id": "hr-native-eta-by-supplier",
+          "values": [
+            47,
+            43,
+            40,
+            57,
+            34,
+            40
+          ],
+          "categoryCount": 6,
+          "unit": "percent"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "layoutTiles": 12,
+      "chartQueries": 7,
+      "tableCounts": 5,
+      "canaryOnly": true
+    }
+  ],
+  "browser": {
+    "route": "http://127.0.0.1:13037/workbench?view=dashboard",
+    "desktopFits": true,
+    "mobileFits": true,
+    "pageErrors": []
+  }
+}

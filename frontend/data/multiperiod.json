@@ -1,0 +1,1546 @@
+{
+  "runId": "conformal-multiperiod-v1",
+  "snapshot": "2026-12-11",
+  "end": "2027-01-31",
+  "historyDays": 22,
+  "nominalCoverage": 0.8,
+  "forecast": [
+    {
+      "days": 1,
+      "end": "2026-12-12",
+      "calibration": {
+        "origins": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scoreCount": 15,
+        "q": 0.17391304347826086
+      },
+      "diagnostic": {
+        "calibrationOrigins": 8,
+        "raw": {
+          "coverage": 1.0,
+          "width": 68.625,
+          "winkler": 68.625
+        },
+        "adjusted": {
+          "coverage": 1.0,
+          "width": 119.71120689655173,
+          "winkler": 119.71120689655173
+        },
+        "actualTotal": 59
+      },
+      "products": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "p10": 11.0,
+          "p50": 26.0,
+          "p90": 33.0,
+          "lower": 6.478260869565218,
+          "upper": 37.52173913043478
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "p10": 9.0,
+          "p50": 23.0,
+          "p90": 32.0,
+          "lower": 5.0,
+          "upper": 36.0
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "p10": 6.0,
+          "p50": 20.0,
+          "p90": 29.0,
+          "lower": 2.5217391304347827,
+          "upper": 32.47826086956522
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "p10": 2.0,
+          "p50": 22.0,
+          "p90": 26.0,
+          "lower": 0.0,
+          "upper": 29.82608695652174
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "p10": 7.0,
+          "p50": 23.0,
+          "p90": 28.0,
+          "lower": 3.0,
+          "upper": 32.0
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "p10": 8.0,
+          "p50": 22.0,
+          "p90": 23.0,
+          "lower": 4.173913043478261,
+          "upper": 26.82608695652174
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "p10": 8.0,
+          "p50": 21.0,
+          "p90": 27.0,
+          "lower": 4.3478260869565215,
+          "upper": 30.652173913043477
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "p10": 8.0,
+          "p50": 20.0,
+          "p90": 31.0,
+          "lower": 4.521739130434783,
+          "upper": 34.47826086956522
+        }
+      ]
+    },
+    {
+      "days": 3,
+      "end": "2026-12-14",
+      "calibration": {
+        "origins": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "scoreCount": 13,
+        "q": 0.7878787878787878
+      },
+      "diagnostic": {
+        "calibrationOrigins": 6,
+        "raw": {
+          "coverage": 0.25,
+          "width": 121.75,
+          "winkler": 183.0
+        },
+        "adjusted": {
+          "coverage": 1.0,
+          "width": 287.0325,
+          "winkler": 287.0325
+        },
+        "actualTotal": 460
+      },
+      "products": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "p10": 55.0,
+          "p50": 70.0,
+          "p90": 85.0,
+          "lower": 0.0,
+          "upper": 140.15151515151516
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "p10": 55.0,
+          "p50": 70.0,
+          "p90": 83.0,
+          "lower": 0.0,
+          "upper": 138.15151515151516
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "p10": 44.0,
+          "p50": 64.0,
+          "p90": 78.0,
+          "lower": 0.0,
+          "upper": 128.42424242424244
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "p10": 43.0,
+          "p50": 62.0,
+          "p90": 70.0,
+          "lower": 0.0,
+          "upper": 118.84848484848484
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "p10": 45.0,
+          "p50": 63.0,
+          "p90": 74.0,
+          "lower": 0.0,
+          "upper": 123.63636363636363
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "p10": 40.0,
+          "p50": 54.0,
+          "p90": 67.0,
+          "lower": 0.0,
+          "upper": 109.54545454545455
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "p10": 45.0,
+          "p50": 60.0,
+          "p90": 70.0,
+          "lower": 0.0,
+          "upper": 117.27272727272728
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "p10": 45.0,
+          "p50": 64.0,
+          "p90": 82.0,
+          "lower": 0.0,
+          "upper": 132.42424242424244
+        }
+      ]
+    },
+    {
+      "days": 7,
+      "end": "2026-12-18",
+      "calibration": {
+        "origins": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "scoreCount": 9,
+        "q": 0.6425992779783394
+      },
+      "diagnostic": {
+        "calibrationOrigins": 2,
+        "raw": {
+          "coverage": 0.375,
+          "width": 200.3375,
+          "winkler": 326.5875
+        },
+        "adjusted": null,
+        "actualTotal": 1142
+      },
+      "products": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "p10": 135.0,
+          "p50": 161.0,
+          "p90": 185.0,
+          "lower": 31.541516245487358,
+          "upper": 288.45848375451266
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "p10": 138.0,
+          "p50": 163.0,
+          "p90": 186.0,
+          "lower": 33.256317689530675,
+          "upper": 290.74368231046935
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "p10": 113.0,
+          "p50": 141.0,
+          "p90": 168.0,
+          "lower": 22.393501805054143,
+          "upper": 258.60649819494586
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "p10": 107.0,
+          "p50": 135.0,
+          "p90": 156.0,
+          "lower": 20.249097472924177,
+          "upper": 242.75090252707582
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "p10": 118.0,
+          "p50": 141.0,
+          "p90": 164.0,
+          "lower": 27.393501805054143,
+          "upper": 254.60649819494586
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "p10": 103.0,
+          "p50": 123.0,
+          "p90": 144.0,
+          "lower": 23.96028880866426,
+          "upper": 223.03971119133575
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "p10": 114.0,
+          "p50": 136.0,
+          "p90": 153.70000000000005,
+          "lower": 26.606498194945843,
+          "upper": 241.0935018050542
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "p10": 117.0,
+          "p50": 147.0,
+          "p90": 173.0,
+          "lower": 22.53790613718411,
+          "upper": 267.4620938628159
+        }
+      ]
+    },
+    {
+      "days": 14,
+      "end": "2026-12-25",
+      "calibration": {
+        "origins": [
+          7,
+          8
+        ],
+        "scoreCount": 2,
+        "q": null
+      },
+      "diagnostic": null,
+      "products": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "p10": 287.0,
+          "p50": 322.0,
+          "p90": 356.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "p10": 290.0,
+          "p50": 324.0,
+          "p90": 356.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "p10": 244.0,
+          "p50": 285.0,
+          "p90": 321.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "p10": 227.0,
+          "p50": 267.0,
+          "p90": 299.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "p10": 249.0,
+          "p50": 281.0,
+          "p90": 312.70000000000005,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "p10": 215.3,
+          "p50": 247.0,
+          "p90": 276.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "p10": 241.0,
+          "p50": 270.0,
+          "p90": 297.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "p10": 250.0,
+          "p50": 291.0,
+          "p90": 330.0,
+          "lower": null,
+          "upper": null
+        }
+      ]
+    },
+    {
+      "days": 28,
+      "end": "2027-01-08",
+      "calibration": {
+        "origins": [],
+        "scoreCount": 0,
+        "q": null
+      },
+      "diagnostic": null,
+      "products": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "p10": 598.3,
+          "p50": 644.0,
+          "p90": 692.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "p10": 599.0,
+          "p50": 649.0,
+          "p90": 694.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "p10": 515.0,
+          "p50": 569.0,
+          "p90": 622.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "p10": 479.3,
+          "p50": 536.0,
+          "p90": 581.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "p10": 517.3,
+          "p50": 567.0,
+          "p90": 609.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "p10": 451.0,
+          "p50": 492.0,
+          "p90": 536.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "p10": 502.0,
+          "p50": 541.0,
+          "p90": 580.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "p10": 522.3,
+          "p50": 581.0,
+          "p90": 636.7,
+          "lower": null,
+          "upper": null
+        }
+      ]
+    },
+    {
+      "days": 51,
+      "end": "2027-01-31",
+      "calibration": {
+        "origins": [],
+        "scoreCount": 0,
+        "q": null
+      },
+      "diagnostic": null,
+      "products": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "p10": 1107.0,
+          "p50": 1171.0,
+          "p90": 1239.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "p10": 1114.0,
+          "p50": 1179.0,
+          "p90": 1243.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "p10": 960.0,
+          "p50": 1035.0,
+          "p90": 1105.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "p10": 898.3,
+          "p50": 967.0,
+          "p90": 1033.7,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "p10": 965.3,
+          "p50": 1024.0,
+          "p90": 1084.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "p10": 837.3,
+          "p50": 896.0,
+          "p90": 951.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "p10": 930.0,
+          "p50": 981.0,
+          "p90": 1036.0,
+          "lower": null,
+          "upper": null
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "p10": 979.0,
+          "p50": 1054.0,
+          "p90": 1132.0,
+          "lower": null,
+          "upper": null
+        }
+      ]
+    }
+  ],
+  "selected": "conformal",
+  "training": {
+    "noBuy": {
+      "proxyCost": 577027.5808164063,
+      "purchaseSpend": 0.0,
+      "purchasedUnits": 0.0,
+      "onTimeRate": 0.6943195370045598,
+      "terminalBacklog": 17057.765625,
+      "backlogUnitDays": 340417.4140625,
+      "wasteUnits": 129462.109375
+    },
+    "mean": {
+      "proxyCost": 309287.4423242188,
+      "purchaseSpend": 62161.8671875,
+      "purchasedUnits": 15070.0625,
+      "onTimeRate": 0.8036039985969835,
+      "terminalBacklog": 2403.1171875,
+      "backlogUnitDays": 65625.4296875,
+      "wasteUnits": 129462.109375
+    },
+    "q50": {
+      "proxyCost": 308748.34633984376,
+      "purchaseSpend": 62330.451171875,
+      "purchasedUnits": 15110.5234375,
+      "onTimeRate": 0.8056473918925691,
+      "terminalBacklog": 2372.6328125,
+      "backlogUnitDays": 64940.4140625,
+      "wasteUnits": 129462.109375
+    },
+    "q80": {
+      "proxyCost": 303641.3439765625,
+      "purchaseSpend": 64543.37109375,
+      "purchasedUnits": 15642.21875,
+      "onTimeRate": 0.8286274239615172,
+      "terminalBacklog": 2075.375,
+      "backlogUnitDays": 56673.3125,
+      "wasteUnits": 129462.109375
+    },
+    "q90": {
+      "proxyCost": 301234.3902734375,
+      "purchaseSpend": 65617.44140625,
+      "purchasedUnits": 15898.671875,
+      "onTimeRate": 0.8389874480132284,
+      "terminalBacklog": 1935.40625,
+      "backlogUnitDays": 52901.2734375,
+      "wasteUnits": 129462.109375
+    },
+    "q95": {
+      "proxyCost": 299774.59374218754,
+      "purchaseSpend": 66628.2734375,
+      "purchasedUnits": 16146.453125,
+      "onTimeRate": 0.8460299644235105,
+      "terminalBacklog": 1833.8515625,
+      "backlogUnitDays": 50476.6953125,
+      "wasteUnits": 129462.109375
+    },
+    "conformal": {
+      "proxyCost": 288961.53953125,
+      "purchaseSpend": 92681.384765625,
+      "purchasedUnits": 22571.8203125,
+      "onTimeRate": 0.951362178684171,
+      "terminalBacklog": 440.5390625,
+      "backlogUnitDays": 15004.0234375,
+      "wasteUnits": 129497.921875
+    }
+  },
+  "evaluation": {
+    "noBuy": {
+      "proxyCost": 595738.5094765625,
+      "purchaseSpend": 0.0,
+      "purchasedUnits": 0.0,
+      "onTimeRate": 0.6819470860754996,
+      "terminalBacklog": 17886.12890625,
+      "backlogUnitDays": 357661.77734375,
+      "wasteUnits": 128692.87109375,
+      "daily": [
+        {
+          "day": 0,
+          "meanBacklog": 16.0,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 1,
+          "meanBacklog": 85.9296875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 2,
+          "meanBacklog": 251.0625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 3,
+          "meanBacklog": 505.546875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 4,
+          "meanBacklog": 369.75,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 5,
+          "meanBacklog": 497.5859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 6,
+          "meanBacklog": 632.203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 7,
+          "meanBacklog": 760.6640625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 8,
+          "meanBacklog": 888.91015625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 9,
+          "meanBacklog": 1034.95703125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 10,
+          "meanBacklog": 1145.5859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 11,
+          "meanBacklog": 1313.5,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 12,
+          "meanBacklog": 1500.09765625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 13,
+          "meanBacklog": 1739.28125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 14,
+          "meanBacklog": 2000.484375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 15,
+          "meanBacklog": 2195.19140625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 16,
+          "meanBacklog": 2461.296875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 17,
+          "meanBacklog": 2746.9140625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 18,
+          "meanBacklog": 3062.77734375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 19,
+          "meanBacklog": 3345.60546875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 20,
+          "meanBacklog": 3596.62109375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 21,
+          "meanBacklog": 3835.5234375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 22,
+          "meanBacklog": 4170.64453125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 23,
+          "meanBacklog": 4566.19140625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 24,
+          "meanBacklog": 4980.9765625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 25,
+          "meanBacklog": 5280.87890625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 26,
+          "meanBacklog": 5727.53125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 27,
+          "meanBacklog": 6168.3359375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 28,
+          "meanBacklog": 6605.87109375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 29,
+          "meanBacklog": 7057.72265625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 30,
+          "meanBacklog": 7511.80078125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 31,
+          "meanBacklog": 8004.44921875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 32,
+          "meanBacklog": 8463.3203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 33,
+          "meanBacklog": 8994.41796875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 34,
+          "meanBacklog": 9506.62109375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 35,
+          "meanBacklog": 9913.5546875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 36,
+          "meanBacklog": 10370.76171875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 37,
+          "meanBacklog": 10944.0234375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 38,
+          "meanBacklog": 11462.9375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 39,
+          "meanBacklog": 11921.46875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 40,
+          "meanBacklog": 12428.578125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 41,
+          "meanBacklog": 12916.2734375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 42,
+          "meanBacklog": 13451.859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 43,
+          "meanBacklog": 14032.06640625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 44,
+          "meanBacklog": 14561.0859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 45,
+          "meanBacklog": 15013.69140625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 46,
+          "meanBacklog": 15427.265625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 47,
+          "meanBacklog": 15848.9375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 48,
+          "meanBacklog": 16332.03125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 49,
+          "meanBacklog": 16776.640625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 50,
+          "meanBacklog": 17350.22265625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 51,
+          "meanBacklog": 17886.12890625,
+          "meanPurchaseReceipts": 0.0
+        }
+      ]
+    },
+    "mean": {
+      "proxyCost": 315563.68966015626,
+      "purchaseSpend": 64884.404296875,
+      "purchasedUnits": 15702.83984375,
+      "onTimeRate": 0.7938675425093332,
+      "terminalBacklog": 2590.67578125,
+      "backlogUnitDays": 69241.88671875,
+      "wasteUnits": 128692.87109375,
+      "daily": [
+        {
+          "day": 0,
+          "meanBacklog": 16.0,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 1,
+          "meanBacklog": 85.9296875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 2,
+          "meanBacklog": 251.0625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 3,
+          "meanBacklog": 505.546875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 4,
+          "meanBacklog": 369.75,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 5,
+          "meanBacklog": 497.5859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 6,
+          "meanBacklog": 632.203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 7,
+          "meanBacklog": 713.125,
+          "meanPurchaseReceipts": 132.0
+        },
+        {
+          "day": 8,
+          "meanBacklog": 841.92578125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 9,
+          "meanBacklog": 973.58203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 10,
+          "meanBacklog": 1092.82421875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 11,
+          "meanBacklog": 1245.578125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 12,
+          "meanBacklog": 1427.05078125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 13,
+          "meanBacklog": 1656.61328125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 14,
+          "meanBacklog": 334.44921875,
+          "meanPurchaseReceipts": 2404.62890625
+        },
+        {
+          "day": 15,
+          "meanBacklog": 502.86328125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 16,
+          "meanBacklog": 692.58203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 17,
+          "meanBacklog": 906.55078125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 18,
+          "meanBacklog": 1130.203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 19,
+          "meanBacklog": 1344.94921875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 20,
+          "meanBacklog": 1566.16796875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 21,
+          "meanBacklog": 414.41015625,
+          "meanPurchaseReceipts": 1719.37109375
+        },
+        {
+          "day": 22,
+          "meanBacklog": 601.625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 23,
+          "meanBacklog": 855.37890625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 24,
+          "meanBacklog": 1138.828125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 25,
+          "meanBacklog": 1399.76953125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 26,
+          "meanBacklog": 1724.9921875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 27,
+          "meanBacklog": 2072.09375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 28,
+          "meanBacklog": 608.703125,
+          "meanPurchaseReceipts": 2635.1796875
+        },
+        {
+          "day": 29,
+          "meanBacklog": 828.80859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 30,
+          "meanBacklog": 1088.27734375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 31,
+          "meanBacklog": 1418.18359375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 32,
+          "meanBacklog": 1817.86328125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 33,
+          "meanBacklog": 2265.0859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 34,
+          "meanBacklog": 2717.421875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 35,
+          "meanBacklog": 799.046875,
+          "meanPurchaseReceipts": 3966.9609375
+        },
+        {
+          "day": 36,
+          "meanBacklog": 970.79296875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 37,
+          "meanBacklog": 1224.73828125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 38,
+          "meanBacklog": 1499.3828125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 39,
+          "meanBacklog": 1805.58203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 40,
+          "meanBacklog": 2185.890625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 41,
+          "meanBacklog": 2570.09375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 42,
+          "meanBacklog": 1328.125,
+          "meanPurchaseReceipts": 2689.05078125
+        },
+        {
+          "day": 43,
+          "meanBacklog": 1586.62109375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 44,
+          "meanBacklog": 1866.703125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 45,
+          "meanBacklog": 2171.3203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 46,
+          "meanBacklog": 2577.47265625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 47,
+          "meanBacklog": 2930.6875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 48,
+          "meanBacklog": 3341.97265625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 49,
+          "meanBacklog": 1849.21875,
+          "meanPurchaseReceipts": 2155.6484375
+        },
+        {
+          "day": 50,
+          "meanBacklog": 2205.578125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 51,
+          "meanBacklog": 2590.67578125,
+          "meanPurchaseReceipts": 0.0
+        }
+      ]
+    },
+    "conformal": {
+      "proxyCost": 291784.41420703125,
+      "purchaseSpend": 95825.2548828125,
+      "purchasedUnits": 23263.76171875,
+      "onTimeRate": 0.9489632295377081,
+      "terminalBacklog": 480.67578125,
+      "backlogUnitDays": 15835.98828125,
+      "wasteUnits": 128712.4296875,
+      "daily": [
+        {
+          "day": 0,
+          "meanBacklog": 16.0,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 1,
+          "meanBacklog": 85.9296875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 2,
+          "meanBacklog": 251.0625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 3,
+          "meanBacklog": 505.546875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 4,
+          "meanBacklog": 369.75,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 5,
+          "meanBacklog": 497.5859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 6,
+          "meanBacklog": 632.203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 7,
+          "meanBacklog": 267.57421875,
+          "meanPurchaseReceipts": 2467.0
+        },
+        {
+          "day": 8,
+          "meanBacklog": 321.25,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 9,
+          "meanBacklog": 391.27734375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 10,
+          "meanBacklog": 465.34375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 11,
+          "meanBacklog": 550.94921875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 12,
+          "meanBacklog": 673.5390625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 13,
+          "meanBacklog": 840.54296875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 14,
+          "meanBacklog": 46.00390625,
+          "meanPurchaseReceipts": 5190.62109375
+        },
+        {
+          "day": 15,
+          "meanBacklog": 62.44140625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 16,
+          "meanBacklog": 79.38671875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 17,
+          "meanBacklog": 107.61328125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 18,
+          "meanBacklog": 149.56640625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 19,
+          "meanBacklog": 197.91015625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 20,
+          "meanBacklog": 261.9609375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 21,
+          "meanBacklog": 187.484375,
+          "meanPurchaseReceipts": 2511.3359375
+        },
+        {
+          "day": 22,
+          "meanBacklog": 207.26953125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 23,
+          "meanBacklog": 228.7265625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 24,
+          "meanBacklog": 250.8984375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 25,
+          "meanBacklog": 270.8515625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 26,
+          "meanBacklog": 290.6875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 27,
+          "meanBacklog": 321.0546875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 28,
+          "meanBacklog": 292.375,
+          "meanPurchaseReceipts": 3184.96484375
+        },
+        {
+          "day": 29,
+          "meanBacklog": 338.1484375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 30,
+          "meanBacklog": 379.25390625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 31,
+          "meanBacklog": 424.84765625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 32,
+          "meanBacklog": 479.70703125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 33,
+          "meanBacklog": 534.83203125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 34,
+          "meanBacklog": 591.7109375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 35,
+          "meanBacklog": 79.640625,
+          "meanPurchaseReceipts": 5821.0546875
+        },
+        {
+          "day": 36,
+          "meanBacklog": 100.9453125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 37,
+          "meanBacklog": 124.25,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 38,
+          "meanBacklog": 147.171875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 39,
+          "meanBacklog": 178.046875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 40,
+          "meanBacklog": 230.19921875,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 41,
+          "meanBacklog": 300.59765625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 42,
+          "meanBacklog": 85.609375,
+          "meanPurchaseReceipts": 3187.4453125
+        },
+        {
+          "day": 43,
+          "meanBacklog": 130.53125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 44,
+          "meanBacklog": 177.05859375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 45,
+          "meanBacklog": 234.40234375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 46,
+          "meanBacklog": 308.328125,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 47,
+          "meanBacklog": 418.734375,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 48,
+          "meanBacklog": 553.2265625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 49,
+          "meanBacklog": 324.375,
+          "meanPurchaseReceipts": 901.33984375
+        },
+        {
+          "day": 50,
+          "meanBacklog": 390.91015625,
+          "meanPurchaseReceipts": 0.0
+        },
+        {
+          "day": 51,
+          "meanBacklog": 480.67578125,
+          "meanPurchaseReceipts": 0.0
+        }
+      ]
+    }
+  },
+  "stress": {
+    "0.5": {
+      "mean": {
+        "proxyCost": 247217.20669140626,
+        "purchaseSpend": 30259.48828125,
+        "purchasedUnits": 7123.265625,
+        "onTimeRate": 0.9236163699825799,
+        "terminalBacklog": 626.3203125,
+        "backlogUnitDays": 17344.2265625,
+        "wasteUnits": 142846.3125
+      },
+      "conformal": {
+        "proxyCost": 265535.82257421874,
+        "purchaseSpend": 65058.181640625,
+        "purchasedUnits": 15831.578125,
+        "onTimeRate": 0.976604327534847,
+        "terminalBacklog": 16.8203125,
+        "backlogUnitDays": 4258.390625,
+        "wasteUnits": 143675.9609375
+      }
+    },
+    "1.5": {
+      "mean": {
+        "proxyCost": 403477.8020507813,
+        "purchaseSpend": 99560.400390625,
+        "purchasedUnits": 24952.734375,
+        "onTimeRate": 0.661871354859164,
+        "terminalBacklog": 5445.6171875,
+        "backlogUnitDays": 149759.8125,
+        "wasteUnits": 119225.8515625
+      },
+      "conformal": {
+        "proxyCost": 334023.65064453124,
+        "purchaseSpend": 127504.439453125,
+        "purchasedUnits": 31887.515625,
+        "onTimeRate": 0.9050761258794581,
+        "terminalBacklog": 1312.6796875,
+        "backlogUnitDays": 35749.703125,
+        "wasteUnits": 119225.8515625
+      }
+    }
+  },
+  "knownBaskets": 916,
+  "pendingPOUnits": 91845,
+  "scenarioCounts": [
+    128,
+    256
+  ],
+  "seeds": [
+    612091,
+    612092,
+    612093
+  ],
+  "scope": "Booking forecast, not deliveries. Chronological rolling conformal adjustment uses max normalized score across products per origin; temporal dependence and reused history prevent coverage guarantee. 14/28/51-day bands uncalibrated. Component-only simulation; new bookings immediately consume components; no assembly constraint or actual orders. 7-day lead, weekly review, 60-day new purchase life, conservative 53-day external life. Disruption assumes 100% on ETA, 50% +3d, or no receipt, equiprobable. Cost = purchases + 0.2% value/day holding + 20% value of stock becoming unusable under the 21-day rule (not measured spoilage) + $0.10 per backlog unit-day + 5x terminal backlog value. No supplier capacity or MOQs.",
+  "sourceHashes": {
+    "BOM.csv": "840d398e22e3787031881cc6ba788cf7108c64499f54f41ca6bff1e911a77c16",
+    "carriers.csv": "d695064972435872dfd46cdd3e29888eba22b99d1dc3c247952b970f65859d34",
+    "customers.csv": "b81852662e326fd924b3231fe566041f185a6e4264d051e755691530128526f3",
+    "demandPlan.csv": "a2dba63922291d3984ebfdd737bc74f3830248ce4d3fb9bd367d3c8c4fcd95d3",
+    "inventoryThresholds.csv": "43ce0abefbb8a17e045eb98ae79722fa1f2767dc8fde9300d0399d1c90497047",
+    "locations.csv": "d11d1ab784af399a3680ebda2fd6a6583256a9888f6579a7f300c7bbad6e6b45",
+    "productInventory.csv": "18791bc28acfb60d9817953a66834a31b1417be0d794702c0a09ca5274315104",
+    "products.csv": "f94d761d56e7a3d0efee4edc5bdb36565413592c5e1f941d370077978b98de52",
+    "purchaseOrderLines.csv": "7a3a2ff748127ff2f2e4744740a2c31e927806a5fd913aa55aa6a8753246de08",
+    "purchaseOrders.csv": "86835e24850b17af4c3d89dbeb044234d479276cff82198ef716b465b89788a3",
+    "salesOrderLines.csv": "3f3366b587f2eb19a53517fe208662f3e0b62023d812f618ec6ce438ece23496",
+    "salesOrders.csv": "c69f348703a51cf5eddb7a8397734d513f77bf786a12e9806473c65badaad0f1",
+    "salesShipmentLines.csv": "77244e2237fb9b971f25c6221fa4e8ae69796a2efd84e772ec76907fd8731c53",
+    "salesShipments.csv": "36029ccddf1173d4a2b91f51c79fbbd0cdad23180e7912ed8c4f27e4f24dc705",
+    "suppliers.csv": "dcda6dc4e0ec31760853ec4651e1a1b28d5cb7ed8fd6bd1bbfe87755a12d7db9",
+    "supplyShipmentLines.csv": "74df38c647adc75e397775025e56079981e613de021ce441bb2d8fe25ae28967",
+    "supplyShipments.csv": "e36b47be75ba9384c4f289753d9b31daa949ffcf823e5a4809be90283b7cdf88"
+  },
+  "runtimeSeconds": 2.226
+}

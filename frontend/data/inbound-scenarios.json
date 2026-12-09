@@ -1,0 +1,3968 @@
+{
+  "runId": "inbound-scenarios-v1",
+  "snapshot": "2026-12-11",
+  "end": "2027-01-31",
+  "shipments": 110,
+  "receiptLines": 184,
+  "receiptUnits": 48855,
+  "demandBaskets": 916,
+  "scope": "Scenario only. No new purchase orders or unshipped PO balances. Assumed ETA delays and receipt shelf life. No actual future outcome or delivered-service claim.",
+  "sourceHashes": {
+    "BOM.csv": "840d398e22e3787031881cc6ba788cf7108c64499f54f41ca6bff1e911a77c16",
+    "carriers.csv": "d695064972435872dfd46cdd3e29888eba22b99d1dc3c247952b970f65859d34",
+    "customers.csv": "b81852662e326fd924b3231fe566041f185a6e4264d051e755691530128526f3",
+    "demandPlan.csv": "a2dba63922291d3984ebfdd737bc74f3830248ce4d3fb9bd367d3c8c4fcd95d3",
+    "inventoryThresholds.csv": "43ce0abefbb8a17e045eb98ae79722fa1f2767dc8fde9300d0399d1c90497047",
+    "locations.csv": "d11d1ab784af399a3680ebda2fd6a6583256a9888f6579a7f300c7bbad6e6b45",
+    "productInventory.csv": "18791bc28acfb60d9817953a66834a31b1417be0d794702c0a09ca5274315104",
+    "products.csv": "f94d761d56e7a3d0efee4edc5bdb36565413592c5e1f941d370077978b98de52",
+    "purchaseOrderLines.csv": "7a3a2ff748127ff2f2e4744740a2c31e927806a5fd913aa55aa6a8753246de08",
+    "purchaseOrders.csv": "86835e24850b17af4c3d89dbeb044234d479276cff82198ef716b465b89788a3",
+    "salesOrderLines.csv": "3f3366b587f2eb19a53517fe208662f3e0b62023d812f618ec6ce438ece23496",
+    "salesOrders.csv": "c69f348703a51cf5eddb7a8397734d513f77bf786a12e9806473c65badaad0f1",
+    "salesShipmentLines.csv": "77244e2237fb9b971f25c6221fa4e8ae69796a2efd84e772ec76907fd8731c53",
+    "salesShipments.csv": "36029ccddf1173d4a2b91f51c79fbbd0cdad23180e7912ed8c4f27e4f24dc705",
+    "suppliers.csv": "dcda6dc4e0ec31760853ec4651e1a1b28d5cb7ed8fd6bd1bbfe87755a12d7db9",
+    "supplyShipmentLines.csv": "74df38c647adc75e397775025e56079981e613de021ce441bb2d8fe25ae28967",
+    "supplyShipments.csv": "e36b47be75ba9384c4f289753d9b31daa949ffcf823e5a4809be90283b7cdf88"
+  },
+  "scenarios": [
+    {
+      "delayDays": null,
+      "assumedShelfLifeDays": 60,
+      "policy": "chronological",
+      "served": 350,
+      "onTime": 238,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.29712858926342073,
+      "lateServed": 112,
+      "overdueServed": 112,
+      "remaining": 566,
+      "grossValueCents": 1659150,
+      "receivedUnits": 0,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 11,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-16",
+          "served": 12,
+          "backlog": 45,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-17",
+          "served": 19,
+          "backlog": 56,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-18",
+          "served": 14,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-19",
+          "served": 14,
+          "backlog": 75,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-20",
+          "served": 16,
+          "backlog": 93,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-21",
+          "served": 13,
+          "backlog": 101,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-22",
+          "served": 16,
+          "backlog": 106,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-23",
+          "served": 13,
+          "backlog": 115,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 13,
+          "backlog": 128,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 10,
+          "backlog": 138,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 12,
+          "backlog": 166,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 5,
+          "backlog": 185,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 2,
+          "backlog": 206,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 3,
+          "backlog": 227,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 0,
+          "backlog": 235,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 3,
+          "backlog": 261,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 2,
+          "backlog": 274,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 4,
+          "backlog": 287,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 1,
+          "backlog": 300,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 1,
+          "backlog": 320,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 0,
+          "backlog": 331,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 0,
+          "backlog": 345,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 0,
+          "backlog": 367,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 0,
+          "backlog": 388,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 0,
+          "backlog": 412,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 0,
+          "backlog": 428,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 0,
+          "backlog": 440,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 0,
+          "backlog": 454,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 0,
+          "backlog": 467,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 0,
+          "backlog": 476,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 0,
+          "backlog": 485,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 0,
+          "backlog": 492,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 0,
+          "backlog": 511,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 511,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 0,
+          "backlog": 514,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 0,
+          "backlog": 528,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 0,
+          "backlog": 535,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 0,
+          "backlog": 547,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 0,
+          "backlog": 560,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 565,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": null,
+      "assumedShelfLifeDays": 60,
+      "policy": "value",
+      "served": 350,
+      "onTime": 238,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.29712858926342073,
+      "lateServed": 112,
+      "overdueServed": 112,
+      "remaining": 566,
+      "grossValueCents": 1664650,
+      "receivedUnits": 0,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 11,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-16",
+          "served": 12,
+          "backlog": 45,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-17",
+          "served": 19,
+          "backlog": 56,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-18",
+          "served": 14,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-19",
+          "served": 14,
+          "backlog": 75,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-20",
+          "served": 16,
+          "backlog": 93,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-21",
+          "served": 13,
+          "backlog": 101,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-22",
+          "served": 16,
+          "backlog": 106,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-23",
+          "served": 13,
+          "backlog": 115,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 13,
+          "backlog": 128,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 10,
+          "backlog": 138,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 12,
+          "backlog": 166,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 5,
+          "backlog": 185,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 2,
+          "backlog": 206,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 3,
+          "backlog": 227,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 0,
+          "backlog": 235,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 3,
+          "backlog": 261,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 2,
+          "backlog": 274,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 4,
+          "backlog": 287,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 1,
+          "backlog": 300,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 1,
+          "backlog": 320,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 0,
+          "backlog": 331,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 0,
+          "backlog": 345,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 0,
+          "backlog": 367,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 0,
+          "backlog": 388,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 0,
+          "backlog": 412,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 0,
+          "backlog": 428,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 0,
+          "backlog": 440,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 0,
+          "backlog": 454,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 0,
+          "backlog": 467,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 0,
+          "backlog": 476,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 0,
+          "backlog": 485,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 0,
+          "backlog": 492,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 0,
+          "backlog": 511,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 511,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 0,
+          "backlog": 514,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 0,
+          "backlog": 528,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 0,
+          "backlog": 535,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 0,
+          "backlog": 547,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 0,
+          "backlog": 560,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 565,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 566,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 0,
+      "assumedShelfLifeDays": 60,
+      "policy": "chronological",
+      "served": 889,
+      "onTime": 767,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.9575530586766542,
+      "lateServed": 122,
+      "overdueServed": 115,
+      "remaining": 27,
+      "grossValueCents": 4504611,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-14",
+          "served": 31,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-15",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-16",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-17",
+          "served": 30,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-18",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-19",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 15,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 17,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 11,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 16,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 3,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 8,
+          "backlog": 6,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 6,
+          "backlog": 7,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 7,
+          "backlog": 12,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 4,
+          "backlog": 21,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 26,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 0,
+      "assumedShelfLifeDays": 60,
+      "policy": "value",
+      "served": 889,
+      "onTime": 767,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.9575530586766542,
+      "lateServed": 122,
+      "overdueServed": 115,
+      "remaining": 27,
+      "grossValueCents": 4504611,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-14",
+          "served": 31,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-15",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-16",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-17",
+          "served": 30,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-18",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-19",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 15,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 17,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 11,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 16,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 3,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 8,
+          "backlog": 6,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 6,
+          "backlog": 7,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 7,
+          "backlog": 12,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 4,
+          "backlog": 21,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 26,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 27,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 3,
+      "assumedShelfLifeDays": 60,
+      "policy": "chronological",
+      "served": 913,
+      "onTime": 765,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.9550561797752809,
+      "lateServed": 148,
+      "overdueServed": 115,
+      "remaining": 3,
+      "grossValueCents": 4619087,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 49,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-16",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-17",
+          "served": 30,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-18",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-19",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 15,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 17,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 11,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 16,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 3,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 11,
+          "backlog": 2,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 4,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 1,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 3,
+      "assumedShelfLifeDays": 60,
+      "policy": "value",
+      "served": 913,
+      "onTime": 765,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.9550561797752809,
+      "lateServed": 148,
+      "overdueServed": 115,
+      "remaining": 3,
+      "grossValueCents": 4619087,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 49,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-16",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-17",
+          "served": 30,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-18",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-19",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 15,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 17,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 11,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 16,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 3,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 11,
+          "backlog": 2,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 4,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 1,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 3,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 7,
+      "assumedShelfLifeDays": 60,
+      "policy": "chronological",
+      "served": 916,
+      "onTime": 738,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.9213483146067416,
+      "lateServed": 178,
+      "overdueServed": 115,
+      "remaining": 0,
+      "grossValueCents": 4632084,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 11,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-16",
+          "served": 12,
+          "backlog": 45,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-17",
+          "served": 19,
+          "backlog": 56,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-18",
+          "served": 14,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-19",
+          "served": 89,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 15,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 17,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 11,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 16,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 3,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 5,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 1,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 7,
+      "assumedShelfLifeDays": 60,
+      "policy": "value",
+      "served": 916,
+      "onTime": 738,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.9213483146067416,
+      "lateServed": 178,
+      "overdueServed": 115,
+      "remaining": 0,
+      "grossValueCents": 4632084,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 11,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-16",
+          "served": 12,
+          "backlog": 45,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-17",
+          "served": 19,
+          "backlog": 56,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-18",
+          "served": 14,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-19",
+          "served": 89,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 15,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 17,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 11,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 16,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 9,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 3,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 14,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 7,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 12,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 5,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 1,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 0,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 0,
+      "assumedShelfLifeDays": 30,
+      "policy": "chronological",
+      "served": 507,
+      "onTime": 385,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.48064918851435706,
+      "lateServed": 122,
+      "overdueServed": 115,
+      "remaining": 409,
+      "grossValueCents": 2518493,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-14",
+          "served": 31,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-15",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-16",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-17",
+          "served": 30,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-18",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-19",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 13,
+          "backlog": 13,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 12,
+          "backlog": 21,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 21,
+          "backlog": 40,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 13,
+          "backlog": 51,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 8,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 5,
+          "backlog": 85,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 0,
+          "backlog": 93,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 7,
+          "backlog": 115,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 5,
+          "backlog": 125,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 5,
+          "backlog": 137,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 3,
+          "backlog": 148,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 2,
+          "backlog": 167,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 4,
+          "backlog": 174,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 0,
+          "backlog": 188,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 0,
+          "backlog": 210,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 0,
+          "backlog": 231,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 0,
+          "backlog": 255,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 0,
+          "backlog": 271,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 0,
+          "backlog": 283,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 0,
+          "backlog": 297,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 0,
+          "backlog": 310,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 0,
+          "backlog": 319,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 0,
+          "backlog": 328,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 0,
+          "backlog": 335,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 0,
+          "backlog": 354,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 354,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 0,
+          "backlog": 357,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 0,
+          "backlog": 371,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 0,
+          "backlog": 378,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 0,
+          "backlog": 390,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 0,
+          "backlog": 403,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 408,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 0,
+      "assumedShelfLifeDays": 30,
+      "policy": "value",
+      "served": 507,
+      "onTime": 385,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.48064918851435706,
+      "lateServed": 122,
+      "overdueServed": 115,
+      "remaining": 409,
+      "grossValueCents": 2518493,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 29,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-13",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-14",
+          "served": 31,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-15",
+          "served": 13,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-16",
+          "served": 19,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-17",
+          "served": 30,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-18",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-19",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-24",
+          "served": 13,
+          "backlog": 13,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-25",
+          "served": 12,
+          "backlog": 21,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-26",
+          "served": 21,
+          "backlog": 40,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-27",
+          "served": 13,
+          "backlog": 51,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 8,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 5,
+          "backlog": 85,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 0,
+          "backlog": 93,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 7,
+          "backlog": 115,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 5,
+          "backlog": 125,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 5,
+          "backlog": 137,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 3,
+          "backlog": 148,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 2,
+          "backlog": 167,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 4,
+          "backlog": 174,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 0,
+          "backlog": 188,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 0,
+          "backlog": 210,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 0,
+          "backlog": 231,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 0,
+          "backlog": 255,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 0,
+          "backlog": 271,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 0,
+          "backlog": 283,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 0,
+          "backlog": 297,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 0,
+          "backlog": 310,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 0,
+          "backlog": 319,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 0,
+          "backlog": 328,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 0,
+          "backlog": 335,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 0,
+          "backlog": 354,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 354,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 0,
+          "backlog": 357,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 0,
+          "backlog": 371,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 0,
+          "backlog": 378,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 0,
+          "backlog": 390,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 0,
+          "backlog": 403,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 408,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 409,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 7,
+      "assumedShelfLifeDays": 30,
+      "policy": "chronological",
+      "served": 617,
+      "onTime": 439,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.5480649188514357,
+      "lateServed": 178,
+      "overdueServed": 115,
+      "remaining": 299,
+      "grossValueCents": 3134883,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 11,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-16",
+          "served": 12,
+          "backlog": 45,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-17",
+          "served": 19,
+          "backlog": 56,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-18",
+          "served": 14,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-19",
+          "served": 89,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 17,
+          "backlog": 12,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 7,
+          "backlog": 20,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 10,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 3,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 2,
+          "backlog": 57,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 4,
+          "backlog": 64,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 0,
+          "backlog": 78,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 0,
+          "backlog": 100,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 0,
+          "backlog": 121,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 0,
+          "backlog": 145,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 0,
+          "backlog": 161,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 0,
+          "backlog": 173,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 0,
+          "backlog": 187,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 0,
+          "backlog": 200,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 0,
+          "backlog": 209,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 0,
+          "backlog": 218,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 0,
+          "backlog": 225,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 0,
+          "backlog": 244,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 244,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 0,
+          "backlog": 247,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 0,
+          "backlog": 261,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 0,
+          "backlog": 268,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 0,
+          "backlog": 280,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 0,
+          "backlog": 293,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 298,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        }
+      ]
+    },
+    {
+      "delayDays": 7,
+      "assumedShelfLifeDays": 30,
+      "policy": "value",
+      "served": 617,
+      "onTime": 439,
+      "onTimeEligible": 801,
+      "onTimeRate": 0.5480649188514357,
+      "lateServed": 178,
+      "overdueServed": 115,
+      "remaining": 299,
+      "grossValueCents": 3134883,
+      "receivedUnits": 48855,
+      "daily": [
+        {
+          "date": "2026-12-11",
+          "served": 129,
+          "backlog": 10,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-12",
+          "served": 11,
+          "backlog": 18,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-13",
+          "served": 8,
+          "backlog": 23,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-14",
+          "served": 18,
+          "backlog": 36,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-15",
+          "served": 11,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-16",
+          "served": 12,
+          "backlog": 45,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-17",
+          "served": 19,
+          "backlog": 56,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-18",
+          "served": 14,
+          "backlog": 66,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-19",
+          "served": 89,
+          "backlog": 0,
+          "incomingUnits": 32176
+        },
+        {
+          "date": "2026-12-20",
+          "served": 34,
+          "backlog": 0,
+          "incomingUnits": 4125
+        },
+        {
+          "date": "2026-12-21",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 2503
+        },
+        {
+          "date": "2026-12-22",
+          "served": 21,
+          "backlog": 0,
+          "incomingUnits": 3880
+        },
+        {
+          "date": "2026-12-23",
+          "served": 22,
+          "backlog": 0,
+          "incomingUnits": 2770
+        },
+        {
+          "date": "2026-12-24",
+          "served": 26,
+          "backlog": 0,
+          "incomingUnits": 1961
+        },
+        {
+          "date": "2026-12-25",
+          "served": 20,
+          "backlog": 0,
+          "incomingUnits": 1210
+        },
+        {
+          "date": "2026-12-26",
+          "served": 40,
+          "backlog": 0,
+          "incomingUnits": 230
+        },
+        {
+          "date": "2026-12-27",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-28",
+          "served": 23,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-29",
+          "served": 24,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-30",
+          "served": 8,
+          "backlog": 0,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2026-12-31",
+          "served": 17,
+          "backlog": 12,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-01",
+          "served": 7,
+          "backlog": 20,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-02",
+          "served": 10,
+          "backlog": 27,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-03",
+          "served": 3,
+          "backlog": 38,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-04",
+          "served": 2,
+          "backlog": 57,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-05",
+          "served": 4,
+          "backlog": 64,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-06",
+          "served": 0,
+          "backlog": 78,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-07",
+          "served": 0,
+          "backlog": 100,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-08",
+          "served": 0,
+          "backlog": 121,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-09",
+          "served": 0,
+          "backlog": 145,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-10",
+          "served": 0,
+          "backlog": 161,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-11",
+          "served": 0,
+          "backlog": 173,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-12",
+          "served": 0,
+          "backlog": 187,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-13",
+          "served": 0,
+          "backlog": 200,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-14",
+          "served": 0,
+          "backlog": 209,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-15",
+          "served": 0,
+          "backlog": 218,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-16",
+          "served": 0,
+          "backlog": 225,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-17",
+          "served": 0,
+          "backlog": 244,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-18",
+          "served": 0,
+          "backlog": 244,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-19",
+          "served": 0,
+          "backlog": 247,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-20",
+          "served": 0,
+          "backlog": 261,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-21",
+          "served": 0,
+          "backlog": 268,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-22",
+          "served": 0,
+          "backlog": 280,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-23",
+          "served": 0,
+          "backlog": 293,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-24",
+          "served": 0,
+          "backlog": 298,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-25",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-26",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-27",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-28",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-29",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-30",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        },
+        {
+          "date": "2027-01-31",
+          "served": 0,
+          "backlog": 299,
+          "incomingUnits": 0
+        }
+      ]
+    }
+  ],
+  "runtimeSeconds": 0.5002
+}

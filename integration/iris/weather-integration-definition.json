@@ -1,0 +1,52 @@
+{
+  "id": "HRWeatherV1",
+  "name": "HolidayRushWeather",
+  "adapter": "File",
+  "service": {
+    "filePath": "/external/holiday-rush-weather/inbox/",
+    "fileSpec": "*.csv"
+  },
+  "process": {
+    "hasHeader": true,
+    "targetClass": "SC.Data.HolidayRushWeatherReading",
+    "mappings": [
+      {
+        "sourceField": "uid",
+        "sourceType": "string",
+        "targetProperty": "uid"
+      },
+      {
+        "sourceField": "warehouseId",
+        "sourceType": "string",
+        "targetProperty": "warehouseId"
+      },
+      {
+        "sourceField": "issuedAt",
+        "sourceType": "string",
+        "targetProperty": "issuedAt"
+      },
+      {
+        "sourceField": "forecastAt",
+        "sourceType": "string",
+        "targetProperty": "forecastAt"
+      },
+      {
+        "sourceField": "relativeHumidity",
+        "sourceType": "integer",
+        "targetProperty": "relativeHumidity"
+      },
+      {
+        "sourceField": "highFlag",
+        "sourceType": "integer",
+        "targetProperty": "highFlag"
+      },
+      {
+        "sourceField": "dataSource",
+        "sourceType": "string",
+        "targetProperty": "dataSource"
+      }
+    ]
+  },
+  "keyIndex": "uidIndex",
+  "keyRequestProp": "uid"
+}

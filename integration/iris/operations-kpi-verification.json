@@ -1,0 +1,396 @@
+{
+  "cases": [
+    {
+      "definition": {
+        "name": "HolidayRushStockRiskV1",
+        "label": "Stock not ship-eligible",
+        "description": "Inventory units expiring on or before Jan 1, 2027, at the frozen contest date.",
+        "type": "DeepSee",
+        "baseObject": "ProductInventory",
+        "status": "Active",
+        "deepseeKpiSpec": {
+          "namespace": "SC",
+          "cube": "HolidayRushInventoryRiskV1",
+          "kpiMeasure": "InventoryUnits",
+          "valueType": "percentage",
+          "kpiConditions": [
+            "[ExpiryD].[H1].[Risk].&[RISK]"
+          ],
+          "baseConditions": [],
+          "kpiDimensions": [
+            {
+              "name": "product",
+              "label": "Product",
+              "cubeDimension": "[ProductD].[H1].[Product]"
+            }
+          ]
+        }
+      },
+      "expected": [
+        69660,
+        122783
+      ],
+      "dimension": "product",
+      "groups": {
+        "PART001": [
+          0,
+          70
+        ],
+        "PART002": [
+          3889,
+          7859
+        ],
+        "PART003": [
+          18894,
+          28294
+        ],
+        "PART004": [
+          480,
+          713
+        ],
+        "PART005": [
+          1116,
+          1596
+        ],
+        "PART006": [
+          2849,
+          5519
+        ],
+        "PART007": [
+          6120,
+          17688
+        ],
+        "PART008": [
+          590,
+          970
+        ],
+        "PART009": [
+          3760,
+          5522
+        ],
+        "PART010": [
+          2700,
+          5634
+        ],
+        "PART011": [
+          2069,
+          2929
+        ],
+        "PART012": [
+          3850,
+          7797
+        ],
+        "PART013": [
+          4235,
+          6275
+        ],
+        "PART014": [
+          11012,
+          12972
+        ],
+        "PART015": [
+          4040,
+          12599
+        ],
+        "PART016": [
+          4056,
+          6346
+        ]
+      }
+    },
+    {
+      "definition": {
+        "name": "HolidayRushStaleInboundV1",
+        "label": "Shipped inbound past ETA",
+        "description": "Share of shipped inbound records with a calendar-date ETA before the snapshot; not confirmed late receipt.",
+        "type": "DeepSee",
+        "baseObject": "SupplyShipment",
+        "status": "Active",
+        "deepseeKpiSpec": {
+          "namespace": "SC",
+          "cube": "HolidayRushInboundRiskV1",
+          "kpiMeasure": "ShipmentCount",
+          "valueType": "percentage",
+          "kpiConditions": [
+            "[EtaD].[H1].[Eta].&[STALE]"
+          ],
+          "baseConditions": [
+            "[TransitD].[H1].[Transit].&[SHIPPED]"
+          ],
+          "kpiDimensions": [
+            {
+              "name": "supplier",
+              "label": "Supplier",
+              "cubeDimension": "[SupplierD].[H1].[Supplier]"
+            }
+          ]
+        }
+      },
+      "expected": [
+        48,
+        110
+      ],
+      "dimension": "supplier",
+      "groups": {
+        "SUP-0003": [
+          8,
+          20
+        ],
+        "SUP-0002": [
+          9,
+          21
+        ],
+        "SUP-0006": [
+          6,
+          15
+        ],
+        "SUP-0001": [
+          6,
+          13
+        ],
+        "SUP-0005": [
+          6,
+          18
+        ],
+        "SUP-0004": [
+          13,
+          23
+        ]
+      }
+    }
+  ],
+  "results": [
+    {
+      "name": "HolidayRushStockRiskV1",
+      "response": {
+        "kpiName": "HolidayRushStockRiskV1",
+        "values": [
+          {
+            "label": "kpi",
+            "value": 57,
+            "details": {
+              "rawValue": 69660,
+              "baseValue": 122783
+            }
+          }
+        ]
+      },
+      "expected": [
+        69660,
+        122783
+      ]
+    },
+    {
+      "name": "HolidayRushStockRiskV1",
+      "verified": true,
+      "groups": 16,
+      "percent": 56.73423845320606,
+      "breakdown": [
+        {
+          "label": "PART001",
+          "value": 0,
+          "details": {
+            "rawValue": 0,
+            "baseValue": 70
+          }
+        },
+        {
+          "label": "PART002",
+          "value": 50,
+          "details": {
+            "rawValue": 3889,
+            "baseValue": 7859
+          }
+        },
+        {
+          "label": "PART003",
+          "value": 67,
+          "details": {
+            "rawValue": 18894,
+            "baseValue": 28294
+          }
+        },
+        {
+          "label": "PART004",
+          "value": 68,
+          "details": {
+            "rawValue": 480,
+            "baseValue": 713
+          }
+        },
+        {
+          "label": "PART005",
+          "value": 70,
+          "details": {
+            "rawValue": 1116,
+            "baseValue": 1596
+          }
+        },
+        {
+          "label": "PART006",
+          "value": 52,
+          "details": {
+            "rawValue": 2849,
+            "baseValue": 5519
+          }
+        },
+        {
+          "label": "PART007",
+          "value": 35,
+          "details": {
+            "rawValue": 6120,
+            "baseValue": 17688
+          }
+        },
+        {
+          "label": "PART008",
+          "value": 61,
+          "details": {
+            "rawValue": 590,
+            "baseValue": 970
+          }
+        },
+        {
+          "label": "PART009",
+          "value": 69,
+          "details": {
+            "rawValue": 3760,
+            "baseValue": 5522
+          }
+        },
+        {
+          "label": "PART010",
+          "value": 48,
+          "details": {
+            "rawValue": 2700,
+            "baseValue": 5634
+          }
+        },
+        {
+          "label": "PART011",
+          "value": 71,
+          "details": {
+            "rawValue": 2069,
+            "baseValue": 2929
+          }
+        },
+        {
+          "label": "PART012",
+          "value": 50,
+          "details": {
+            "rawValue": 3850,
+            "baseValue": 7797
+          }
+        },
+        {
+          "label": "PART013",
+          "value": 68,
+          "details": {
+            "rawValue": 4235,
+            "baseValue": 6275
+          }
+        },
+        {
+          "label": "PART014",
+          "value": 85,
+          "details": {
+            "rawValue": 11012,
+            "baseValue": 12972
+          }
+        },
+        {
+          "label": "PART015",
+          "value": 33,
+          "details": {
+            "rawValue": 4040,
+            "baseValue": 12599
+          }
+        },
+        {
+          "label": "PART016",
+          "value": 64,
+          "details": {
+            "rawValue": 4056,
+            "baseValue": 6346
+          }
+        }
+      ]
+    },
+    {
+      "name": "HolidayRushStaleInboundV1",
+      "response": {
+        "kpiName": "HolidayRushStaleInboundV1",
+        "values": [
+          {
+            "label": "kpi",
+            "value": 44,
+            "details": {
+              "rawValue": 48,
+              "baseValue": 110
+            }
+          }
+        ]
+      },
+      "expected": [
+        48,
+        110
+      ]
+    },
+    {
+      "name": "HolidayRushStaleInboundV1",
+      "verified": true,
+      "groups": 6,
+      "percent": 43.63636363636363,
+      "breakdown": [
+        {
+          "label": "SUP-0001",
+          "value": 47,
+          "details": {
+            "rawValue": 6,
+            "baseValue": 13
+          }
+        },
+        {
+          "label": "SUP-0002",
+          "value": 43,
+          "details": {
+            "rawValue": 9,
+            "baseValue": 21
+          }
+        },
+        {
+          "label": "SUP-0003",
+          "value": 40,
+          "details": {
+            "rawValue": 8,
+            "baseValue": 20
+          }
+        },
+        {
+          "label": "SUP-0004",
+          "value": 57,
+          "details": {
+            "rawValue": 13,
+            "baseValue": 23
+          }
+        },
+        {
+          "label": "SUP-0005",
+          "value": 34,
+          "details": {
+            "rawValue": 6,
+            "baseValue": 18
+          }
+        },
+        {
+          "label": "SUP-0006",
+          "value": 40,
+          "details": {
+            "rawValue": 6,
+            "baseValue": 15
+          }
+        }
+      ]
+    }
+  ]
+}
