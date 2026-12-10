@@ -1,0 +1,117 @@
+{
+  "runId": "conditional-arrival-rolling-diagnostic-v1",
+  "snapshot": "2026-12-11",
+  "results": [
+    {
+      "horizon": 1,
+      "origins": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "eligibleRows": 3100,
+      "supportedRows": 3099,
+      "distinctSupportedShipments": 1183,
+      "metrics": {
+        "pooled": {
+          "brier": 0.19416805967411271,
+          "logLoss": 0.5734817026748786,
+          "meanPrediction": 0.2965403057307937,
+          "observedRate": 0.3213939980638916
+        },
+        "supplierShrinkage": {
+          "brier": 0.19558609594550255,
+          "logLoss": 0.5770509618053566,
+          "meanPrediction": 0.29775930430858033,
+          "observedRate": 0.3213939980638916
+        },
+        "recentPooled": {
+          "brier": 0.19436859009776844,
+          "logLoss": 0.5739872270470492,
+          "meanPrediction": 0.2996050828379553,
+          "observedRate": 0.3213939980638916
+        }
+      }
+    },
+    {
+      "horizon": 3,
+      "origins": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "eligibleRows": 3100,
+      "supportedRows": 3076,
+      "distinctSupportedShipments": 1173,
+      "metrics": {
+        "pooled": {
+          "brier": 0.15564515107062327,
+          "logLoss": 0.4689246968205524,
+          "meanPrediction": 0.7433104796864912,
+          "observedRate": 0.7701560468140443
+        },
+        "supplierShrinkage": {
+          "brier": 0.15666745995079548,
+          "logLoss": 0.47137541041817915,
+          "meanPrediction": 0.7452634905314938,
+          "observedRate": 0.7701560468140443
+        },
+        "recentPooled": {
+          "brier": 0.15577998380284944,
+          "logLoss": 0.46923813028134687,
+          "meanPrediction": 0.7440506806921727,
+          "observedRate": 0.7701560468140443
+        }
+      }
+    },
+    {
+      "horizon": 7,
+      "origins": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "eligibleRows": 3100,
+      "supportedRows": 2446,
+      "distinctSupportedShipments": 880,
+      "metrics": {
+        "pooled": {
+          "brier": 0.015944399018806215,
+          "logLoss": 0.220280997040347,
+          "meanPrediction": 1.0,
+          "observedRate": 0.9840556009811938
+        },
+        "supplierShrinkage": {
+          "brier": 0.015944399018806215,
+          "logLoss": 0.220280997040347,
+          "meanPrediction": 1.0,
+          "observedRate": 0.9840556009811938
+        },
+        "recentPooled": {
+          "brier": 0.015944399018806215,
+          "logLoss": 0.220280997040347,
+          "meanPrediction": 1.0,
+          "observedRate": 0.9840556009811938
+        }
+      }
+    }
+  ],
+  "sourceHash": "e36b47be75ba9384c4f289753d9b31daa949ffcf823e5a4809be90283b7cdf88",
+  "scope": "Exploratory chronological diagnostic, repeated shipment-date rows, outcomes mature by snapshot. Fixed supplier shrinkage and 7-day recent-cohort baseline. Snapshot statuses and retrospective timestamps; no historical ETA versions. Not an untouched independent holdout; no promotion.",
+  "runtimeSeconds": 9.6344
+}

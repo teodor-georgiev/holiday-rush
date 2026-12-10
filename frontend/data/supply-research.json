@@ -1,0 +1,854 @@
+{
+  "snapshot": "2026-12-11",
+  "paths": 512,
+  "validation": {
+    "target": "delivered within 3 calendar days of shipment",
+    "trainMatureBy": "2026-12-04",
+    "testShipDates": [
+      "2026-12-05",
+      "2026-12-08"
+    ],
+    "trainRows": 1370,
+    "testRows": 83,
+    "positiveRate": 0.30120481927710846,
+    "pooled": {
+      "brier": 0.29417851276168655,
+      "logLoss": 0.7825806519935119
+    },
+    "supplierShrinkage": {
+      "brier": 0.2937155521036903,
+      "logLoss": 0.782206829469396
+    }
+  },
+  "arrivals": {
+    "shipments": 110,
+    "unsupported7": 18,
+    "expectedArrivingShipments7": 91.3281859071605
+  },
+  "suppliers": [
+    {
+      "id": "SUP-0001",
+      "name": "North Pole Confections",
+      "shipments": 13,
+      "unsupported": 3,
+      "expectedWithin7": 9.937457589946558,
+      "units": 4794
+    },
+    {
+      "id": "SUP-0002",
+      "name": "Golden Oven Bakery",
+      "shipments": 21,
+      "unsupported": 4,
+      "expectedWithin7": 16.776531717175715,
+      "units": 8075
+    },
+    {
+      "id": "SUP-0003",
+      "name": "Cocoa Ridge Chocolatiers",
+      "shipments": 20,
+      "unsupported": 4,
+      "expectedWithin7": 15.830566608676925,
+      "units": 9350
+    },
+    {
+      "id": "SUP-0004",
+      "name": "Harvest Hollow Nut Co.",
+      "shipments": 23,
+      "unsupported": 3,
+      "expectedWithin7": 19.943556809519883,
+      "units": 10715
+    },
+    {
+      "id": "SUP-0005",
+      "name": "Prairie Crunch Snacks",
+      "shipments": 18,
+      "unsupported": 3,
+      "expectedWithin7": 14.889082547060946,
+      "units": 8117
+    },
+    {
+      "id": "SUP-0006",
+      "name": "Ribbon & Box Packaging",
+      "shipments": 15,
+      "unsupported": 1,
+      "expectedWithin7": 13.95099063478049,
+      "units": 7804
+    }
+  ],
+  "horizons": [
+    {
+      "days": 7,
+      "selectedOnTraining": "noBuy",
+      "targets": {
+        "0.95": "noBuy",
+        "0.98": "noBuy"
+      },
+      "productRisk": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "probAnyBacklog": 0.142578125,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 201.087890625
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "probAnyBacklog": 0.056640625,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 208.908203125
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "probAnyBacklog": 0.04296875,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 182.978515625
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "probAnyBacklog": 0.078125,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 163.060546875
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "probAnyBacklog": 0.0,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 172.560546875
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "probAnyBacklog": 0.0,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 158.904296875
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "probAnyBacklog": 1.0,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 163.83984375
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "probAnyBacklog": 0.162109375,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 180.591796875
+        }
+      ],
+      "policies": [
+        {
+          "id": "noBuy",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        },
+        {
+          "id": "mean",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        },
+        {
+          "id": "componentOpt",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        },
+        {
+          "id": "scale0.1",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        },
+        {
+          "id": "scale0.25",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        },
+        {
+          "id": "scale0.5",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        },
+        {
+          "id": "scale0.75",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        },
+        {
+          "id": "scale1.25",
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "purchases": []
+        }
+      ]
+    },
+    {
+      "days": 14,
+      "selectedOnTraining": "noBuy",
+      "targets": {
+        "0.95": "noBuy",
+        "0.98": "scale0.5"
+      },
+      "productRisk": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "probAnyBacklog": 0.134765625,
+          "meanEndingBacklog": 0.326171875,
+          "meanDemand": 386.447265625
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "probAnyBacklog": 0.0625,
+          "meanEndingBacklog": 0.333984375,
+          "meanDemand": 388.123046875
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "probAnyBacklog": 0.861328125,
+          "meanEndingBacklog": 41.451171875,
+          "meanDemand": 340.05078125
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "probAnyBacklog": 0.083984375,
+          "meanEndingBacklog": 0.6796875,
+          "meanDemand": 319.21875
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "probAnyBacklog": 0.0,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 336.01953125
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "probAnyBacklog": 0.0,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 295.328125
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "probAnyBacklog": 1.0,
+          "meanEndingBacklog": 0.1875,
+          "meanDemand": 326.6015625
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "probAnyBacklog": 0.79296875,
+          "meanEndingBacklog": 34.16796875,
+          "meanDemand": 345.064453125
+        }
+      ],
+      "policies": [
+        {
+          "id": "noBuy",
+          "spend": 0.0,
+          "proxyCost": 787.016796875,
+          "meanEndingBacklog": 77.146484375,
+          "onTimeReservationRate": 0.9638927286623767,
+          "purchases": []
+        },
+        {
+          "id": "mean",
+          "spend": 1264.0,
+          "proxyCost": 1401.2220703125,
+          "meanEndingBacklog": 13.310546875,
+          "onTimeReservationRate": 0.9872173008894081,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 2,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 14,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 368,
+              "unitCost": 3.25
+            }
+          ]
+        },
+        {
+          "id": "componentOpt",
+          "spend": 1407.25,
+          "proxyCost": 1500.646875,
+          "meanEndingBacklog": 8.98046875,
+          "onTimeReservationRate": 0.988799438223496,
+          "purchases": [
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 433,
+              "unitCost": 3.25
+            }
+          ]
+        },
+        {
+          "id": "scale0.1",
+          "spend": 143.0,
+          "proxyCost": 823.9087890625,
+          "meanEndingBacklog": 66.76953125,
+          "onTimeReservationRate": 0.9676842918811449,
+          "purchases": [
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 44,
+              "unitCost": 3.25
+            }
+          ]
+        },
+        {
+          "id": "scale0.25",
+          "spend": 354.25,
+          "proxyCost": 889.88125,
+          "meanEndingBacklog": 52.53125,
+          "onTimeReservationRate": 0.9728867191096071,
+          "purchases": [
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 109,
+              "unitCost": 3.25
+            }
+          ]
+        },
+        {
+          "id": "scale0.5",
+          "spend": 705.25,
+          "proxyCost": 1033.049609375,
+          "meanEndingBacklog": 32.10546875,
+          "onTimeReservationRate": 0.9803499542200677,
+          "purchases": [
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 217,
+              "unitCost": 3.25
+            }
+          ]
+        },
+        {
+          "id": "scale0.75",
+          "spend": 1056.25,
+          "proxyCost": 1238.0603515625,
+          "meanEndingBacklog": 17.712890625,
+          "onTimeReservationRate": 0.9856087589178095,
+          "purchases": [
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 325,
+              "unitCost": 3.25
+            }
+          ]
+        },
+        {
+          "id": "scale1.25",
+          "spend": 1761.5,
+          "proxyCost": 1815.6322265625,
+          "meanEndingBacklog": 5.09765625,
+          "onTimeReservationRate": 0.9902181522605581,
+          "purchases": [
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 542,
+              "unitCost": 3.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "days": 28,
+      "selectedOnTraining": "noBuy",
+      "targets": {
+        "0.95": "mean",
+        "0.98": "mean"
+      },
+      "productRisk": [
+        {
+          "id": "PROD001",
+          "name": "Classic Holiday Cookie Basket",
+          "probAnyBacklog": 0.56640625,
+          "meanEndingBacklog": 30.05859375,
+          "meanDemand": 744.791015625
+        },
+        {
+          "id": "PROD002",
+          "name": "Peppermint Lovers Basket",
+          "probAnyBacklog": 1.0,
+          "meanEndingBacklog": 297.9140625,
+          "meanDemand": 756.12890625
+        },
+        {
+          "id": "PROD003",
+          "name": "Chocolate Deluxe Basket",
+          "probAnyBacklog": 1.0,
+          "meanEndingBacklog": 354.611328125,
+          "meanDemand": 656.60546875
+        },
+        {
+          "id": "PROD004",
+          "name": "Gingerbread House Kit Basket",
+          "probAnyBacklog": 1.0,
+          "meanEndingBacklog": 243.76171875,
+          "meanDemand": 619.9765625
+        },
+        {
+          "id": "PROD005",
+          "name": "Nutcracker Nut Sampler",
+          "probAnyBacklog": 0.0,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 648.810546875
+        },
+        {
+          "id": "PROD006",
+          "name": "Fireside Snack Box",
+          "probAnyBacklog": 0.0,
+          "meanEndingBacklog": 0.0,
+          "meanDemand": 565.998046875
+        },
+        {
+          "id": "PROD007",
+          "name": "Winter Wonderland Grand Basket",
+          "probAnyBacklog": 1.0,
+          "meanEndingBacklog": 244.896484375,
+          "meanDemand": 628.611328125
+        },
+        {
+          "id": "PROD008",
+          "name": "Office Party Sharing Tray",
+          "probAnyBacklog": 1.0,
+          "meanEndingBacklog": 353.29296875,
+          "meanDemand": 666.365234375
+        }
+      ],
+      "policies": [
+        {
+          "id": "noBuy",
+          "spend": 0.0,
+          "proxyCost": 16341.91328125,
+          "meanEndingBacklog": 1524.53515625,
+          "onTimeReservationRate": 0.7075273790205058,
+          "purchases": []
+        },
+        {
+          "id": "mean",
+          "spend": 33203.25,
+          "proxyCost": 33658.6201171875,
+          "meanEndingBacklog": 44.591796875,
+          "onTimeReservationRate": 0.9874333740535505,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 1344,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART002",
+              "name": "Peppermint Bark (8 oz)",
+              "quantity": 22,
+              "unitCost": 6.0
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 1567,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART007",
+              "name": "Milk Chocolate Truffles (12 ct)",
+              "quantity": 4,
+              "unitCost": 8.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 2876,
+              "unitCost": 3.25
+            },
+            {
+              "id": "PART012",
+              "name": "Mixed Holiday Nuts (16 oz)",
+              "quantity": 393,
+              "unitCost": 9.0
+            },
+            {
+              "id": "PART015",
+              "name": "Chocolate Covered Pretzels (8 oz)",
+              "quantity": 21,
+              "unitCost": 4.75
+            },
+            {
+              "id": "PART016",
+              "name": "Gift Basket & Wrap Set",
+              "quantity": 3214,
+              "unitCost": 3.0
+            }
+          ]
+        },
+        {
+          "id": "componentOpt",
+          "spend": 34068.25,
+          "proxyCost": 34354.8255859375,
+          "meanEndingBacklog": 27.98046875,
+          "onTimeReservationRate": 0.9905751228902169,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 1403,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 1628,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 2963,
+              "unitCost": 3.25
+            },
+            {
+              "id": "PART012",
+              "name": "Mixed Holiday Nuts (16 oz)",
+              "quantity": 412,
+              "unitCost": 9.0
+            },
+            {
+              "id": "PART016",
+              "name": "Gift Basket & Wrap Set",
+              "quantity": 3299,
+              "unitCost": 3.0
+            }
+          ]
+        },
+        {
+          "id": "scale0.1",
+          "spend": 3419.25,
+          "proxyCost": 17812.852734375,
+          "meanEndingBacklog": 1352.1875,
+          "onTimeReservationRate": 0.7401239928764862,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 141,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 163,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 297,
+              "unitCost": 3.25
+            },
+            {
+              "id": "PART012",
+              "name": "Mixed Holiday Nuts (16 oz)",
+              "quantity": 42,
+              "unitCost": 9.0
+            },
+            {
+              "id": "PART016",
+              "name": "Gift Basket & Wrap Set",
+              "quantity": 330,
+              "unitCost": 3.0
+            }
+          ]
+        },
+        {
+          "id": "scale0.25",
+          "spend": 8519.25,
+          "proxyCost": 20015.301171875,
+          "meanEndingBacklog": 1090.873046875,
+          "onTimeReservationRate": 0.7895471559692674,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 351,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 407,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 741,
+              "unitCost": 3.25
+            },
+            {
+              "id": "PART012",
+              "name": "Mixed Holiday Nuts (16 oz)",
+              "quantity": 103,
+              "unitCost": 9.0
+            },
+            {
+              "id": "PART016",
+              "name": "Gift Basket & Wrap Set",
+              "quantity": 825,
+              "unitCost": 3.0
+            }
+          ]
+        },
+        {
+          "id": "scale0.5",
+          "spend": 17038.5,
+          "proxyCost": 23994.6765625,
+          "meanEndingBacklog": 671.279296875,
+          "onTimeReservationRate": 0.8689061431625313,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 702,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 814,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 1482,
+              "unitCost": 3.25
+            },
+            {
+              "id": "PART012",
+              "name": "Mixed Holiday Nuts (16 oz)",
+              "quantity": 206,
+              "unitCost": 9.0
+            },
+            {
+              "id": "PART016",
+              "name": "Gift Basket & Wrap Set",
+              "quantity": 1650,
+              "unitCost": 3.0
+            }
+          ]
+        },
+        {
+          "id": "scale0.75",
+          "spend": 25557.75,
+          "proxyCost": 28115.4517578125,
+          "meanEndingBacklog": 250.18359375,
+          "onTimeReservationRate": 0.9485491991218618,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 1053,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 1221,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 2223,
+              "unitCost": 3.25
+            },
+            {
+              "id": "PART012",
+              "name": "Mixed Holiday Nuts (16 oz)",
+              "quantity": 309,
+              "unitCost": 9.0
+            },
+            {
+              "id": "PART016",
+              "name": "Gift Basket & Wrap Set",
+              "quantity": 2475,
+              "unitCost": 3.0
+            }
+          ]
+        },
+        {
+          "id": "scale1.25",
+          "spend": 42587.5,
+          "proxyCost": 42599.00546875,
+          "meanEndingBacklog": 0.875,
+          "onTimeReservationRate": 0.9957016590871899,
+          "purchases": [
+            {
+              "id": "PART001",
+              "name": "Candy Canes (12 ct)",
+              "quantity": 1754,
+              "unitCost": 2.5
+            },
+            {
+              "id": "PART004",
+              "name": "Gingerbread Cookies (10 ct)",
+              "quantity": 2035,
+              "unitCost": 4.5
+            },
+            {
+              "id": "PART008",
+              "name": "Dark Chocolate Santas",
+              "quantity": 3704,
+              "unitCost": 3.25
+            },
+            {
+              "id": "PART012",
+              "name": "Mixed Holiday Nuts (16 oz)",
+              "quantity": 515,
+              "unitCost": 9.0
+            },
+            {
+              "id": "PART016",
+              "name": "Gift Basket & Wrap Set",
+              "quantity": 4124,
+              "unitCost": 3.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Conservative stress scenario: only modeled current shipped receipts by day 7, no pending unshipped PO or later arrivals. 22 historical booking days; recent 7 bootstrapped jointly; new bookings immediately request reservations. Complete-basket allocation with rotating product priority, FEFO, no lookahead, shared components; no assembly limit. Purchase at day 7 assumed available, no capacity or MOQ. Proxy $0.10 per backlog basket-day plus $10 terminal basket and purchase spend. Product probability is scenario frequency, not observed/calibrated stockout probability. No real purchase or realized savings.",
+  "sourceRuns": [
+    "probabilistic-supply-pilot-v1",
+    "dated-basket-frontier-v2"
+  ],
+  "arrivalDiagnostic": [
+    {
+      "days": 1,
+      "supportedRows": 3099,
+      "eligibleRows": 3100,
+      "metrics": {
+        "pooled": {
+          "brier": 0.19416805967411271,
+          "logLoss": 0.5734817026748786,
+          "meanPrediction": 0.2965403057307937,
+          "observedRate": 0.3213939980638916
+        },
+        "supplierShrinkage": {
+          "brier": 0.19558609594550255,
+          "logLoss": 0.5770509618053566,
+          "meanPrediction": 0.29775930430858033,
+          "observedRate": 0.3213939980638916
+        },
+        "recentPooled": {
+          "brier": 0.19436859009776844,
+          "logLoss": 0.5739872270470492,
+          "meanPrediction": 0.2996050828379553,
+          "observedRate": 0.3213939980638916
+        }
+      }
+    },
+    {
+      "days": 3,
+      "supportedRows": 3076,
+      "eligibleRows": 3100,
+      "metrics": {
+        "pooled": {
+          "brier": 0.15564515107062327,
+          "logLoss": 0.4689246968205524,
+          "meanPrediction": 0.7433104796864912,
+          "observedRate": 0.7701560468140443
+        },
+        "supplierShrinkage": {
+          "brier": 0.15666745995079548,
+          "logLoss": 0.47137541041817915,
+          "meanPrediction": 0.7452634905314938,
+          "observedRate": 0.7701560468140443
+        },
+        "recentPooled": {
+          "brier": 0.15577998380284944,
+          "logLoss": 0.46923813028134687,
+          "meanPrediction": 0.7440506806921727,
+          "observedRate": 0.7701560468140443
+        }
+      }
+    },
+    {
+      "days": 7,
+      "supportedRows": 2446,
+      "eligibleRows": 3100,
+      "metrics": {
+        "pooled": {
+          "brier": 0.015944399018806215,
+          "logLoss": 0.220280997040347,
+          "meanPrediction": 1.0,
+          "observedRate": 0.9840556009811938
+        },
+        "supplierShrinkage": {
+          "brier": 0.015944399018806215,
+          "logLoss": 0.220280997040347,
+          "meanPrediction": 1.0,
+          "observedRate": 0.9840556009811938
+        },
+        "recentPooled": {
+          "brier": 0.015944399018806215,
+          "logLoss": 0.220280997040347,
+          "meanPrediction": 1.0,
+          "observedRate": 0.9840556009811938
+        }
+      }
+    }
+  ]
+}

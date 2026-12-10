@@ -49,3 +49,5 @@
 @container(max-width:760px){.decision-grid{grid-template-columns:minmax(0,1fr)}.decision-hero{align-items:flex-start;flex-direction:column}.decision-hero-stat{text-align:left}}
 
 .ops-grid>.decision-cockpit{grid-column:1/-1}
+
+.supply-research{margin-bottom:10px;min-width:0}.supply-research select{max-width:100%;padding:7px;border-radius:6px;border:1px solid var(--border);background:#101a2d;color:#eaf1ff}.supply-research .source-note{display:block;margin-top:8px}.research-cell{display:block;text-align:center;padding:6px;border-radius:5px;font-variant-numeric:tabular-nums}.research-cell.high{background:#502d3d;color:#fecdd3}.research-cell.mid{background:#493b25;color:#fde68a}.research-cell.low{background:#153b35;color:#a7f3d0}.research-heatmap th,.research-heatmap td{white-space:normal}.research-heatmap th[scope=row]{min-width:140px}.supply-research .ops-section-head{flex-wrap:wrap}
