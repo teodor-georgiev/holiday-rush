@@ -1,0 +1,3810 @@
+{
+  "runId": "dated-basket-frontier-v2",
+  "snapshot": "2026-12-11",
+  "scenarioCounts": [
+    256,
+    512
+  ],
+  "seeds": "train 13110+h, evaluation 13210+h",
+  "horizons": [
+    {
+      "days": 7,
+      "selectedOnTraining": "noBuy",
+      "serviceTargets": {
+        "0.95": "noBuy",
+        "0.98": "noBuy"
+      },
+      "training": {
+        "noBuy": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        },
+        "mean": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        },
+        "componentOpt": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        },
+        "scale0.1": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        },
+        "scale0.25": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        },
+        "scale0.5": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        },
+        "scale0.75": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        },
+        "scale1.25": {
+          "spend": 0.0,
+          "proxyCost": 2.8140625000000004,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839643037110486
+        }
+      },
+      "evaluation": {
+        "noBuy": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        },
+        "mean": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        },
+        "componentOpt": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        },
+        "scale0.1": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        },
+        "scale0.25": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        },
+        "scale0.5": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        },
+        "scale0.75": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        },
+        "scale1.25": {
+          "spend": 0.0,
+          "proxyCost": 2.9564453125,
+          "meanEndingBacklog": 0.0,
+          "onTimeReservationRate": 0.9839555124538123,
+          "meanBacklogBasketDays": 29.564453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 201.087890625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.056640625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 208.908203125
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.04296875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 182.978515625
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.060546875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 172.560546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 158.904296875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 163.83984375
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.162109375,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 180.591796875
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.931640625
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.234375
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.375
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 1.4921875
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 3.63671875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 6.89453125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            }
+          ]
+        }
+      },
+      "purchases": {
+        "noBuy": [],
+        "mean": [],
+        "componentOpt": [],
+        "scale0.1": [],
+        "scale0.25": [],
+        "scale0.5": [],
+        "scale0.75": [],
+        "scale1.25": []
+      }
+    },
+    {
+      "days": 14,
+      "selectedOnTraining": "noBuy",
+      "serviceTargets": {
+        "0.95": "noBuy",
+        "0.98": "scale0.5"
+      },
+      "training": {
+        "noBuy": {
+          "spend": 0.0,
+          "proxyCost": 770.00703125,
+          "meanEndingBacklog": 75.515625,
+          "onTimeReservationRate": 0.9648896593144162
+        },
+        "mean": {
+          "spend": 1264.0,
+          "proxyCost": 1397.96953125,
+          "meanEndingBacklog": 13.0,
+          "onTimeReservationRate": 0.9876665499642777
+        },
+        "componentOpt": {
+          "spend": 1407.25,
+          "proxyCost": 1504.014453125,
+          "meanEndingBacklog": 9.32421875,
+          "onTimeReservationRate": 0.9890057810378543
+        },
+        "scale0.1": {
+          "spend": 143.0,
+          "proxyCost": 805.365625,
+          "meanEndingBacklog": 64.97265625,
+          "onTimeReservationRate": 0.9687308757518054
+        },
+        "scale0.25": {
+          "spend": 354.25,
+          "proxyCost": 864.762890625,
+          "meanEndingBacklog": 50.0703125,
+          "onTimeReservationRate": 0.9741603832392598
+        },
+        "scale0.5": {
+          "spend": 705.25,
+          "proxyCost": 1015.3171875,
+          "meanEndingBacklog": 30.359375,
+          "onTimeReservationRate": 0.9813418497613294
+        },
+        "scale0.75": {
+          "spend": 1056.25,
+          "proxyCost": 1231.4234375,
+          "meanEndingBacklog": 17.06640625,
+          "onTimeReservationRate": 0.9861849989041361
+        },
+        "scale1.25": {
+          "spend": 1761.5,
+          "proxyCost": 1820.924609375,
+          "meanEndingBacklog": 5.63671875,
+          "onTimeReservationRate": 0.9903492817110278
+        }
+      },
+      "evaluation": {
+        "noBuy": {
+          "spend": 0.0,
+          "proxyCost": 787.016796875,
+          "meanEndingBacklog": 77.146484375,
+          "onTimeReservationRate": 0.9638927286623767,
+          "meanBacklogBasketDays": 155.51953125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.134765625,
+              "meanEndingBacklog": 0.326171875,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0625,
+              "meanEndingBacklog": 0.333984375,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.861328125,
+              "meanEndingBacklog": 41.451171875,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.083984375,
+              "meanEndingBacklog": 0.6796875,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.79296875,
+              "meanEndingBacklog": 34.16796875,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.02734375
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.3515625
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 2.29296875
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 12.794921875
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 37.583984375
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 77.146484375
+            }
+          ]
+        },
+        "mean": {
+          "spend": 1264.0,
+          "proxyCost": 1401.2220703125,
+          "meanEndingBacklog": 13.310546875,
+          "onTimeReservationRate": 0.9872173008894081,
+          "meanBacklogBasketDays": 41.166015625,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.140625,
+              "meanEndingBacklog": 0.78515625,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.060546875,
+              "meanEndingBacklog": 0.3125,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.333984375,
+              "meanEndingBacklog": 6.90234375,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.09765625,
+              "meanEndingBacklog": 1.14453125,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1796875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.33203125,
+              "meanEndingBacklog": 3.986328125,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.03125
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.158203125
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 2.34375
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 13.310546875
+            }
+          ]
+        },
+        "componentOpt": {
+          "spend": 1407.25,
+          "proxyCost": 1500.646875,
+          "meanEndingBacklog": 8.98046875,
+          "onTimeReservationRate": 0.988799438223496,
+          "meanBacklogBasketDays": 35.921875,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.875,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0625,
+              "meanEndingBacklog": 0.310546875,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.234375,
+              "meanEndingBacklog": 3.833984375,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.1015625,
+              "meanEndingBacklog": 1.265625,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.267578125,
+              "meanEndingBacklog": 2.5078125,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.123046875
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 1.49609375
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 8.98046875
+            }
+          ]
+        },
+        "scale0.1": {
+          "spend": 143.0,
+          "proxyCost": 823.9087890625,
+          "meanEndingBacklog": 66.76953125,
+          "onTimeReservationRate": 0.9676842918811449,
+          "meanBacklogBasketDays": 132.134765625,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.134765625,
+              "meanEndingBacklog": 0.439453125,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0625,
+              "meanEndingBacklog": 0.31640625,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.81640625,
+              "meanEndingBacklog": 35.708984375,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.0859375,
+              "meanEndingBacklog": 0.8359375,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.75390625,
+              "meanEndingBacklog": 29.28125,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.001953125
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.2421875
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 1.37890625
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 8.65625
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 29.763671875
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 66.76953125
+            }
+          ]
+        },
+        "scale0.25": {
+          "spend": 354.25,
+          "proxyCost": 889.88125,
+          "meanEndingBacklog": 52.53125,
+          "onTimeReservationRate": 0.9728867191096071,
+          "meanBacklogBasketDays": 103.1875,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.134765625,
+              "meanEndingBacklog": 0.478515625,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0625,
+              "meanEndingBacklog": 0.310546875,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.734375,
+              "meanEndingBacklog": 28.591796875,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.0859375,
+              "meanEndingBacklog": 0.849609375,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.697265625,
+              "meanEndingBacklog": 22.11328125,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.1171875
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.67578125
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 4.611328125
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 19.9296875
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 52.53125
+            }
+          ]
+        },
+        "scale0.5": {
+          "spend": 705.25,
+          "proxyCost": 1033.049609375,
+          "meanEndingBacklog": 32.10546875,
+          "onTimeReservationRate": 0.9803499542200677,
+          "meanBacklogBasketDays": 67.44921875,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.13671875,
+              "meanEndingBacklog": 0.55859375,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0625,
+              "meanEndingBacklog": 0.310546875,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.60546875,
+              "meanEndingBacklog": 17.427734375,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.08984375,
+              "meanEndingBacklog": 0.98046875,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.544921875,
+              "meanEndingBacklog": 12.640625,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0078125
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.177734375
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 1.2109375
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 8.625
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 32.10546875
+            }
+          ]
+        },
+        "scale0.75": {
+          "spend": 1056.25,
+          "proxyCost": 1238.0603515625,
+          "meanEndingBacklog": 17.712890625,
+          "onTimeReservationRate": 0.9856087589178095,
+          "meanBacklogBasketDays": 46.814453125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.138671875,
+              "meanEndingBacklog": 0.70703125,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0625,
+              "meanEndingBacklog": 0.310546875,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.40625,
+              "meanEndingBacklog": 9.568359375,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.099609375,
+              "meanEndingBacklog": 1.23828125,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.38671875,
+              "meanEndingBacklog": 5.701171875,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0625
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.2578125
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 3.458984375
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 17.712890625
+            }
+          ]
+        },
+        "scale1.25": {
+          "spend": 1761.5,
+          "proxyCost": 1815.6322265625,
+          "meanEndingBacklog": 5.09765625,
+          "onTimeReservationRate": 0.9902181522605581,
+          "meanBacklogBasketDays": 31.556640625,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.142578125,
+              "meanEndingBacklog": 0.966796875,
+              "meanDemand": 386.447265625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0625,
+              "meanEndingBacklog": 0.310546875,
+              "meanDemand": 388.123046875
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.123046875,
+              "meanEndingBacklog": 1.216796875,
+              "meanDemand": 340.05078125
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.103515625,
+              "meanEndingBacklog": 1.310546875,
+              "meanDemand": 319.21875
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 336.01953125
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 295.328125
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.1875,
+              "meanDemand": 326.6015625
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.216796875,
+              "meanEndingBacklog": 1.10546875,
+              "meanDemand": 345.064453125
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 0.736328125
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 8.36328125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.15625
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.533203125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.111328125
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.421875
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.06640625
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 1.0703125
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 5.09765625
+            }
+          ]
+        }
+      },
+      "purchases": {
+        "noBuy": [],
+        "mean": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 2,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 14,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 368,
+            "unitCost": 3.25
+          }
+        ],
+        "componentOpt": [
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 433,
+            "unitCost": 3.25
+          }
+        ],
+        "scale0.1": [
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 44,
+            "unitCost": 3.25
+          }
+        ],
+        "scale0.25": [
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 109,
+            "unitCost": 3.25
+          }
+        ],
+        "scale0.5": [
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 217,
+            "unitCost": 3.25
+          }
+        ],
+        "scale0.75": [
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 325,
+            "unitCost": 3.25
+          }
+        ],
+        "scale1.25": [
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 542,
+            "unitCost": 3.25
+          }
+        ]
+      }
+    },
+    {
+      "days": 28,
+      "selectedOnTraining": "noBuy",
+      "serviceTargets": {
+        "0.95": "mean",
+        "0.98": "mean"
+      },
+      "training": {
+        "noBuy": {
+          "spend": 0.0,
+          "proxyCost": 16573.550390625,
+          "meanEndingBacklog": 1545.5234375,
+          "onTimeReservationRate": 0.7043890070281605
+        },
+        "mean": {
+          "spend": 33203.25,
+          "proxyCost": 33727.29296875,
+          "meanEndingBacklog": 51.3515625,
+          "onTimeReservationRate": 0.9863321257329446
+        },
+        "componentOpt": {
+          "spend": 34068.25,
+          "proxyCost": 34413.5703125,
+          "meanEndingBacklog": 33.78515625,
+          "onTimeReservationRate": 0.9896468229544809
+        },
+        "scale0.1": {
+          "spend": 3419.25,
+          "proxyCost": 18050.47578125,
+          "meanEndingBacklog": 1373.84765625,
+          "onTimeReservationRate": 0.7367834095608045
+        },
+        "scale0.25": {
+          "spend": 8519.25,
+          "proxyCost": 20206.86875,
+          "meanEndingBacklog": 1108.39453125,
+          "onTimeReservationRate": 0.7868731503628329
+        },
+        "scale0.5": {
+          "spend": 17038.5,
+          "proxyCost": 24186.06328125,
+          "meanEndingBacklog": 689.22265625,
+          "onTimeReservationRate": 0.8659688873983276
+        },
+        "scale0.75": {
+          "spend": 25557.75,
+          "proxyCost": 28298.40234375,
+          "meanEndingBacklog": 267.9453125,
+          "onTimeReservationRate": 0.9454619163623096
+        },
+        "scale1.25": {
+          "spend": 42587.5,
+          "proxyCost": 42600.087890625,
+          "meanEndingBacklog": 1.00390625,
+          "onTimeReservationRate": 0.9958324887501521
+        }
+      },
+      "evaluation": {
+        "noBuy": {
+          "spend": 0.0,
+          "proxyCost": 16341.91328125,
+          "meanEndingBacklog": 1524.53515625,
+          "onTimeReservationRate": 0.7075273790205058,
+          "meanBacklogBasketDays": 10965.6171875,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.56640625,
+              "meanEndingBacklog": 30.05859375,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 297.9140625,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 354.611328125,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 243.76171875,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 244.896484375,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 353.29296875,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.078125
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.4609375
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 2.265625
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 11.685546875
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 35.1015625
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 73.28125
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 120.8203125
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 178.208984375
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 261.4140625
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 362.45703125
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 465.93359375
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 588.6328125
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 700.220703125
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 813.232421875
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 925.943359375
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 1045.08984375
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 1156.90234375
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 1274.849609375
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 1398.0078125
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 1524.53515625
+            }
+          ]
+        },
+        "mean": {
+          "spend": 33203.25,
+          "proxyCost": 33658.6201171875,
+          "meanEndingBacklog": 44.591796875,
+          "onTimeReservationRate": 0.9874333740535505,
+          "meanBacklogBasketDays": 94.521484375,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.19140625,
+              "meanEndingBacklog": 2.15234375,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.4375,
+              "meanEndingBacklog": 16.361328125,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.123046875,
+              "meanEndingBacklog": 2.3359375,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.50390625,
+              "meanEndingBacklog": 12.314453125,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 9.58203125,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.2265625,
+              "meanEndingBacklog": 1.845703125,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 0.345703125
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 1.693359375
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 5.1015625
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 16.29296875
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 44.591796875
+            }
+          ]
+        },
+        "componentOpt": {
+          "spend": 34068.25,
+          "proxyCost": 34354.8255859375,
+          "meanEndingBacklog": 27.98046875,
+          "onTimeReservationRate": 0.9905751228902169,
+          "meanBacklogBasketDays": 67.708984375,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.16796875,
+              "meanEndingBacklog": 1.111328125,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.3125,
+              "meanEndingBacklog": 10.326171875,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.095703125,
+              "meanEndingBacklog": 1.2734375,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.380859375,
+              "meanEndingBacklog": 8.19140625,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 6.046875,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.203125,
+              "meanEndingBacklog": 1.03125,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 0.197265625
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 0.802734375
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 2.86328125
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 9.369140625
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 27.98046875
+            }
+          ]
+        },
+        "scale0.1": {
+          "spend": 3419.25,
+          "proxyCost": 17812.852734375,
+          "meanEndingBacklog": 1352.1875,
+          "onTimeReservationRate": 0.7401239928764862,
+          "meanBacklogBasketDays": 8717.27734375,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.513671875,
+              "meanEndingBacklog": 27.72265625,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 273.505859375,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 309.16796875,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 216.009765625,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 212.6796875,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 313.1015625,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.01953125
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.162109375
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.724609375
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 3.7265625
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 16.802734375
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 44.541015625
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 83.517578125
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 136.509765625
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 211.658203125
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 301.724609375
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 419.1640625
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 529.9453125
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 642.791015625
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 755.416015625
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 874.556640625
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 986.326171875
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 1104.046875
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 1226.9609375
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 1352.1875
+            }
+          ]
+        },
+        "scale0.25": {
+          "spend": 8519.25,
+          "proxyCost": 20015.301171875,
+          "meanEndingBacklog": 1090.873046875,
+          "onTimeReservationRate": 0.7895471559692674,
+          "meanBacklogBasketDays": 5873.20703125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.3359375,
+              "meanEndingBacklog": 14.396484375,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 226.521484375,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 242.23828125,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 185.51171875,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 169.916015625,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 252.2890625,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.0078125
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 0.068359375
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 0.28125
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 1.638671875
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 8.416015625
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 25.126953125
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 56.009765625
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 104.28125
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 189.916015625
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 286.31640625
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 394.8984375
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 506.06640625
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 624.697265625
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 735.615234375
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 851.732421875
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 970.765625
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 1090.873046875
+            }
+          ]
+        },
+        "scale0.5": {
+          "spend": 17038.5,
+          "proxyCost": 23994.6765625,
+          "meanEndingBacklog": 671.279296875,
+          "onTimeReservationRate": 0.8689061431625313,
+          "meanBacklogBasketDays": 2433.8359375,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.345703125,
+              "meanEndingBacklog": 12.19921875,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 137.498046875,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.998046875,
+              "meanEndingBacklog": 143.623046875,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 121.478515625,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 115.45703125,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 141.0234375,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 0.201171875
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 1.755859375
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 7.994140625
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 23.091796875
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 59.939453125
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 124.0078125
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 215.89453125
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 318.794921875
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 432.8671875
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 551.513671875
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 671.279296875
+            }
+          ]
+        },
+        "scale0.75": {
+          "spend": 25557.75,
+          "proxyCost": 28115.4517578125,
+          "meanEndingBacklog": 250.18359375,
+          "onTimeReservationRate": 0.9485491991218618,
+          "meanBacklogBasketDays": 558.658203125,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.23828125,
+              "meanEndingBacklog": 4.7734375,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.9375,
+              "meanEndingBacklog": 64.037109375,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.787109375,
+              "meanEndingBacklog": 40.0859375,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.962890625,
+              "meanEndingBacklog": 48.927734375,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 50.75,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.76953125,
+              "meanEndingBacklog": 41.609375,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 0.17578125
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 0.912109375
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 3.49609375
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 12.10546875
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 33.16015625
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 79.162109375
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 152.966796875
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 250.18359375
+            }
+          ]
+        },
+        "scale1.25": {
+          "spend": 42587.5,
+          "proxyCost": 42599.00546875,
+          "meanEndingBacklog": 0.875,
+          "onTimeReservationRate": 0.9957016590871899,
+          "meanBacklogBasketDays": 27.5546875,
+          "productRisk": [
+            {
+              "id": "PROD001",
+              "name": "Classic Holiday Cookie Basket",
+              "probAnyBacklog": 0.140625,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 744.791015625
+            },
+            {
+              "id": "PROD002",
+              "name": "Peppermint Lovers Basket",
+              "probAnyBacklog": 0.0703125,
+              "meanEndingBacklog": 0.423828125,
+              "meanDemand": 756.12890625
+            },
+            {
+              "id": "PROD003",
+              "name": "Chocolate Deluxe Basket",
+              "probAnyBacklog": 0.05078125,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 656.60546875
+            },
+            {
+              "id": "PROD004",
+              "name": "Gingerbread House Kit Basket",
+              "probAnyBacklog": 0.0859375,
+              "meanEndingBacklog": 0.26953125,
+              "meanDemand": 619.9765625
+            },
+            {
+              "id": "PROD005",
+              "name": "Nutcracker Nut Sampler",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 648.810546875
+            },
+            {
+              "id": "PROD006",
+              "name": "Fireside Snack Box",
+              "probAnyBacklog": 0.0,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 565.998046875
+            },
+            {
+              "id": "PROD007",
+              "name": "Winter Wonderland Grand Basket",
+              "probAnyBacklog": 1.0,
+              "meanEndingBacklog": 0.181640625,
+              "meanDemand": 628.611328125
+            },
+            {
+              "id": "PROD008",
+              "name": "Office Party Sharing Tray",
+              "probAnyBacklog": 0.171875,
+              "meanEndingBacklog": 0.0,
+              "meanDemand": 666.365234375
+            }
+          ],
+          "daily": [
+            {
+              "day": "2026-12-11",
+              "meanBacklog": 8.0
+            },
+            {
+              "day": "2026-12-12",
+              "meanBacklog": 1.068359375
+            },
+            {
+              "day": "2026-12-13",
+              "meanBacklog": 9.080078125
+            },
+            {
+              "day": "2026-12-14",
+              "meanBacklog": 0.421875
+            },
+            {
+              "day": "2026-12-15",
+              "meanBacklog": 0.814453125
+            },
+            {
+              "day": "2026-12-16",
+              "meanBacklog": 2.091796875
+            },
+            {
+              "day": "2026-12-17",
+              "meanBacklog": 5.01953125
+            },
+            {
+              "day": "2026-12-18",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-19",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-20",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-21",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-22",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-23",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-24",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-25",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-26",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-27",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-28",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-29",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-30",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2026-12-31",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-01",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-02",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-03",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-04",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-05",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-06",
+              "meanBacklog": 0.0
+            },
+            {
+              "day": "2027-01-07",
+              "meanBacklog": 0.18359375
+            },
+            {
+              "day": "2027-01-08",
+              "meanBacklog": 0.875
+            }
+          ]
+        }
+      },
+      "purchases": {
+        "noBuy": [],
+        "mean": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 1344,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART002",
+            "name": "Peppermint Bark (8 oz)",
+            "quantity": 22,
+            "unitCost": 6.0
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 1567,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART007",
+            "name": "Milk Chocolate Truffles (12 ct)",
+            "quantity": 4,
+            "unitCost": 8.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 2876,
+            "unitCost": 3.25
+          },
+          {
+            "id": "PART012",
+            "name": "Mixed Holiday Nuts (16 oz)",
+            "quantity": 393,
+            "unitCost": 9.0
+          },
+          {
+            "id": "PART015",
+            "name": "Chocolate Covered Pretzels (8 oz)",
+            "quantity": 21,
+            "unitCost": 4.75
+          },
+          {
+            "id": "PART016",
+            "name": "Gift Basket & Wrap Set",
+            "quantity": 3214,
+            "unitCost": 3.0
+          }
+        ],
+        "componentOpt": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 1403,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 1628,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 2963,
+            "unitCost": 3.25
+          },
+          {
+            "id": "PART012",
+            "name": "Mixed Holiday Nuts (16 oz)",
+            "quantity": 412,
+            "unitCost": 9.0
+          },
+          {
+            "id": "PART016",
+            "name": "Gift Basket & Wrap Set",
+            "quantity": 3299,
+            "unitCost": 3.0
+          }
+        ],
+        "scale0.1": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 141,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 163,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 297,
+            "unitCost": 3.25
+          },
+          {
+            "id": "PART012",
+            "name": "Mixed Holiday Nuts (16 oz)",
+            "quantity": 42,
+            "unitCost": 9.0
+          },
+          {
+            "id": "PART016",
+            "name": "Gift Basket & Wrap Set",
+            "quantity": 330,
+            "unitCost": 3.0
+          }
+        ],
+        "scale0.25": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 351,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 407,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 741,
+            "unitCost": 3.25
+          },
+          {
+            "id": "PART012",
+            "name": "Mixed Holiday Nuts (16 oz)",
+            "quantity": 103,
+            "unitCost": 9.0
+          },
+          {
+            "id": "PART016",
+            "name": "Gift Basket & Wrap Set",
+            "quantity": 825,
+            "unitCost": 3.0
+          }
+        ],
+        "scale0.5": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 702,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 814,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 1482,
+            "unitCost": 3.25
+          },
+          {
+            "id": "PART012",
+            "name": "Mixed Holiday Nuts (16 oz)",
+            "quantity": 206,
+            "unitCost": 9.0
+          },
+          {
+            "id": "PART016",
+            "name": "Gift Basket & Wrap Set",
+            "quantity": 1650,
+            "unitCost": 3.0
+          }
+        ],
+        "scale0.75": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 1053,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 1221,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 2223,
+            "unitCost": 3.25
+          },
+          {
+            "id": "PART012",
+            "name": "Mixed Holiday Nuts (16 oz)",
+            "quantity": 309,
+            "unitCost": 9.0
+          },
+          {
+            "id": "PART016",
+            "name": "Gift Basket & Wrap Set",
+            "quantity": 2475,
+            "unitCost": 3.0
+          }
+        ],
+        "scale1.25": [
+          {
+            "id": "PART001",
+            "name": "Candy Canes (12 ct)",
+            "quantity": 1754,
+            "unitCost": 2.5
+          },
+          {
+            "id": "PART004",
+            "name": "Gingerbread Cookies (10 ct)",
+            "quantity": 2035,
+            "unitCost": 4.5
+          },
+          {
+            "id": "PART008",
+            "name": "Dark Chocolate Santas",
+            "quantity": 3704,
+            "unitCost": 3.25
+          },
+          {
+            "id": "PART012",
+            "name": "Mixed Holiday Nuts (16 oz)",
+            "quantity": 515,
+            "unitCost": 9.0
+          },
+          {
+            "id": "PART016",
+            "name": "Gift Basket & Wrap Set",
+            "quantity": 4124,
+            "unitCost": 3.0
+          }
+        ]
+      }
+    }
+  ],
+  "sourceHashes": {
+    "BOM.csv": "840d398e22e3787031881cc6ba788cf7108c64499f54f41ca6bff1e911a77c16",
+    "carriers.csv": "d695064972435872dfd46cdd3e29888eba22b99d1dc3c247952b970f65859d34",
+    "customers.csv": "b81852662e326fd924b3231fe566041f185a6e4264d051e755691530128526f3",
+    "demandPlan.csv": "a2dba63922291d3984ebfdd737bc74f3830248ce4d3fb9bd367d3c8c4fcd95d3",
+    "inventoryThresholds.csv": "43ce0abefbb8a17e045eb98ae79722fa1f2767dc8fde9300d0399d1c90497047",
+    "locations.csv": "d11d1ab784af399a3680ebda2fd6a6583256a9888f6579a7f300c7bbad6e6b45",
+    "productInventory.csv": "18791bc28acfb60d9817953a66834a31b1417be0d794702c0a09ca5274315104",
+    "products.csv": "f94d761d56e7a3d0efee4edc5bdb36565413592c5e1f941d370077978b98de52",
+    "purchaseOrderLines.csv": "7a3a2ff748127ff2f2e4744740a2c31e927806a5fd913aa55aa6a8753246de08",
+    "purchaseOrders.csv": "86835e24850b17af4c3d89dbeb044234d479276cff82198ef716b465b89788a3",
+    "salesOrderLines.csv": "3f3366b587f2eb19a53517fe208662f3e0b62023d812f618ec6ce438ece23496",
+    "salesOrders.csv": "c69f348703a51cf5eddb7a8397734d513f77bf786a12e9806473c65badaad0f1",
+    "salesShipmentLines.csv": "77244e2237fb9b971f25c6221fa4e8ae69796a2efd84e772ec76907fd8731c53",
+    "salesShipments.csv": "36029ccddf1173d4a2b91f51c79fbbd0cdad23180e7912ed8c4f27e4f24dc705",
+    "suppliers.csv": "dcda6dc4e0ec31760853ec4651e1a1b28d5cb7ed8fd6bd1bbfe87755a12d7db9",
+    "supplyShipmentLines.csv": "74df38c647adc75e397775025e56079981e613de021ce441bb2d8fe25ae28967",
+    "supplyShipments.csv": "e36b47be75ba9384c4f289753d9b31daa949ffcf823e5a4809be90283b7cdf88"
+  },
+  "scope": "Conservative stress scenario: only modeled current shipped receipts by day 7, no pending unshipped PO or later arrivals. 22 historical booking days; recent 7 bootstrapped jointly; new bookings immediately request reservations. Complete-basket allocation with rotating product priority, FEFO, no lookahead, shared components; no assembly limit. Purchase at day 7 assumed available, no capacity or MOQ. Proxy $0.10 per backlog basket-day plus $10 terminal basket and purchase spend. Product probability is scenario frequency, not observed/calibrated stockout probability. No real purchase or realized savings.",
+  "runtimeSeconds": 6.6355
+}
