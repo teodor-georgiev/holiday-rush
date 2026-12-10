@@ -6,6 +6,7 @@ import {ResponsiveContainer,BarChart,Bar,XAxis,YAxis,Tooltip,CartesianGrid,Cell}
 import d from "../data/operations-brief.json";
 import recovery from "../data/basket-recovery.json";
 import DatasetOverview from "./dataset-overview";
+import DecisionCockpit from "./decision-cockpit";
 const n=(x:number)=>x.toLocaleString("en-US");
 const usd=(x:number)=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(x/100);
 const base=recovery.scenarios.find(x=>x.delay===7&&x.hold&&x.budgetCents===0)!;
@@ -23,6 +24,7 @@ export default function OperationsBrief({navigate,liveSupplier}:{navigate:(page:
  return <div className="ops-brief">
  <section className="card ops-headline"><div><span className="eyebrow">WAREHOUSE EXCEPTION BRIEFING</span><h2><AlertTriangle size={22}/> Resolve shipping and stock risks first</h2><p>{d.snapshot} contest snapshot · requested ship date, not delivery lateness · read-only decisions</p></div><button className="ops-cta" onClick={()=>navigate("Optimization")}>Review recovery plan <ArrowUpRight size={17}/></button></section>
  <div className="ops-kpis">{kpis.map(({label,value,detail,icon:Icon,tone,page})=><button key={label} className={"card ops-kpi "+tone} onClick={()=>navigate(page)}><span className="ops-kpi-label"><Icon size={18}/>{label}<ArrowUpRight size={14} className="ops-arrow"/></span><strong>{value}</strong><small>{detail}</small></button>)}</div>
+ <DecisionCockpit navigate={navigate}/>
  <div className="ops-grid">
  <section className="card ops-priorities"><h2>Action queue</h2><p>Priority order chosen for operational urgency; counts are not additive.</p>
  {[{tag:"01 · SHIP",title:"Unblock "+d.overdue.baskets+" overdue baskets",desc:"Review "+d.overdue.orders+" customer orders and allocate eligible lots.",page:"Optimization"},{tag:"02 · EXPEDITE",title:"Chase "+d.inbound.pastEta+" stale inbound ETAs",desc:d.inbound.pastCommitment+" shipments also past committed delivery; confirm actual status.",page:"Inbound Shipments"},{tag:"03 · PROTECT",title:"Segregate "+n(d.inventory.expired)+" expired units",desc:n(d.inventory.expiring7)+" more units expire in the next 7 days.",page:"Inventory & Lots"},{tag:"04 · SUPPLIERS",title:"Escalate "+d.supplier.ranking[0].name,desc:d.supplier.ranking[0].late+" late deliveries · "+d.supplier.ranking[0].avgLateDays+" days average delay among late deliveries.",page:"Suppliers"}].map(a=><button key={a.tag} className="ops-action" onClick={()=>navigate(a.page)}><span>{a.tag}</span><div><strong>{a.title}</strong><small>{a.desc}</small></div><ArrowUpRight size={16}/></button>)}</section>
