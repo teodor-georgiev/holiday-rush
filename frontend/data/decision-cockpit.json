@@ -1,0 +1,297 @@
+{
+  "snapshot": "2026-12-11",
+  "paths": 256,
+  "forecast": [
+    {
+      "date": "12-12",
+      "p10": 59,
+      "p50": 182,
+      "p90": 204,
+      "knownDue": 19
+    },
+    {
+      "date": "12-13",
+      "p10": 59,
+      "p50": 182,
+      "p90": 204,
+      "knownDue": 13
+    },
+    {
+      "date": "12-14",
+      "p10": 59,
+      "p50": 182,
+      "p90": 204,
+      "knownDue": 31
+    },
+    {
+      "date": "12-15",
+      "p10": 59,
+      "p50": 182,
+      "p90": 204,
+      "knownDue": 13
+    },
+    {
+      "date": "12-16",
+      "p10": 59,
+      "p50": 182,
+      "p90": 204,
+      "knownDue": 19
+    },
+    {
+      "date": "12-17",
+      "p10": 59,
+      "p50": 182,
+      "p90": 204,
+      "knownDue": 30
+    },
+    {
+      "date": "12-18",
+      "p10": 59,
+      "p50": 182,
+      "p90": 204,
+      "knownDue": 24
+    }
+  ],
+  "week": {
+    "p10": 958.5,
+    "p50": 1156,
+    "p90": 1282,
+    "knownDue": 149
+  },
+  "policies": [
+    {
+      "id": "noBuy",
+      "proxyCost": 595738.5094765625,
+      "purchaseSpend": 0,
+      "purchasedUnits": 0,
+      "onTimeRate": 0.6819470860754996,
+      "terminalBacklog": 17886.12890625,
+      "backlogUnitDays": 357661.77734375,
+      "wasteUnits": 128692.87109375
+    },
+    {
+      "id": "mean",
+      "proxyCost": 315563.68966015626,
+      "purchaseSpend": 64884.404296875,
+      "purchasedUnits": 15702.83984375,
+      "onTimeRate": 0.7938675425093332,
+      "terminalBacklog": 2590.67578125,
+      "backlogUnitDays": 69241.88671875,
+      "wasteUnits": 128692.87109375
+    },
+    {
+      "id": "conformal",
+      "proxyCost": 291784.41420703125,
+      "purchaseSpend": 95825.2548828125,
+      "purchasedUnits": 23263.76171875,
+      "onTimeRate": 0.9489632295377081,
+      "terminalBacklog": 480.67578125,
+      "backlogUnitDays": 15835.98828125,
+      "wasteUnits": 128712.4296875
+    }
+  ],
+  "demand": 288,
+  "review": "2026-12-18",
+  "scenarios": [
+    {
+      "delay": 0,
+      "hold": false,
+      "budgetCents": 0,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 0,
+      "hold": false,
+      "budgetCents": 100000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 0,
+      "hold": false,
+      "budgetCents": 500000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 0,
+      "hold": true,
+      "budgetCents": 0,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 0,
+      "hold": true,
+      "budgetCents": 100000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 0,
+      "hold": true,
+      "budgetCents": 500000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 3,
+      "hold": false,
+      "budgetCents": 0,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 3,
+      "hold": false,
+      "budgetCents": 100000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 3,
+      "hold": false,
+      "budgetCents": 500000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 3,
+      "hold": true,
+      "budgetCents": 0,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 3,
+      "hold": true,
+      "budgetCents": 100000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 3,
+      "hold": true,
+      "budgetCents": 500000,
+      "baskets": 288,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 7,
+      "hold": false,
+      "budgetCents": 0,
+      "baskets": 219,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 7,
+      "hold": false,
+      "budgetCents": 100000,
+      "baskets": 288,
+      "purchaseCents": 42800,
+      "purchaseLines": [
+        {
+          "part": "PART001",
+          "name": "Candy Canes (12 ct)",
+          "quantity": 110,
+          "unitCents": 250
+        },
+        {
+          "part": "PART004",
+          "name": "Gingerbread Cookies (10 ct)",
+          "quantity": 34,
+          "unitCents": 450
+        }
+      ]
+    },
+    {
+      "delay": 7,
+      "hold": false,
+      "budgetCents": 500000,
+      "baskets": 288,
+      "purchaseCents": 42800,
+      "purchaseLines": [
+        {
+          "part": "PART001",
+          "name": "Candy Canes (12 ct)",
+          "quantity": 110,
+          "unitCents": 250
+        },
+        {
+          "part": "PART004",
+          "name": "Gingerbread Cookies (10 ct)",
+          "quantity": 34,
+          "unitCents": 450
+        }
+      ]
+    },
+    {
+      "delay": 7,
+      "hold": true,
+      "budgetCents": 0,
+      "baskets": 181,
+      "purchaseCents": 0,
+      "purchaseLines": []
+    },
+    {
+      "delay": 7,
+      "hold": true,
+      "budgetCents": 100000,
+      "baskets": 288,
+      "purchaseCents": 60300,
+      "purchaseLines": [
+        {
+          "part": "PART001",
+          "name": "Candy Canes (12 ct)",
+          "quantity": 180,
+          "unitCents": 250
+        },
+        {
+          "part": "PART004",
+          "name": "Gingerbread Cookies (10 ct)",
+          "quantity": 34,
+          "unitCents": 450
+        }
+      ]
+    },
+    {
+      "delay": 7,
+      "hold": true,
+      "budgetCents": 500000,
+      "baskets": 288,
+      "purchaseCents": 60300,
+      "purchaseLines": [
+        {
+          "part": "PART001",
+          "name": "Candy Canes (12 ct)",
+          "quantity": 180,
+          "unitCents": 250
+        },
+        {
+          "part": "PART004",
+          "name": "Gingerbread Cookies (10 ct)",
+          "quantity": 34,
+          "unitCents": 450
+        }
+      ]
+    }
+  ],
+  "sourceRunIds": [
+    "conformal-multiperiod-v1",
+    "basket-recovery-v1"
+  ]
+}
