@@ -47,3 +47,5 @@
 @media(min-width:1001px){.refined:not(.collapsed) .workspace-switcher{display:none}}
 @media(max-width:1000px){.sidebar-subviews{display:none}}
 @container(max-width:760px){.decision-grid{grid-template-columns:minmax(0,1fr)}.decision-hero{align-items:flex-start;flex-direction:column}.decision-hero-stat{text-align:left}}
+
+.ops-grid>.decision-cockpit{grid-column:1/-1}
