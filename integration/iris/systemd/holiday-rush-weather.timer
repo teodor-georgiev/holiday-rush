@@ -1,0 +1,8 @@
+[Unit]
+Description=Refresh Holiday Rush warehouse weather hourly
+[Timer]
+OnCalendar=hourly
+Persistent=true
+Unit=holiday-rush-weather.service
+[Install]
+WantedBy=timers.target

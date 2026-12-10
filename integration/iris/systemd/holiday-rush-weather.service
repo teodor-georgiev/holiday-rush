@@ -1,0 +1,6 @@
+[Unit]
+Description=Holiday Rush validated hourly weather ingestion staging
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /home/deploy/holiday-rush/native-weather/weather-hourly.sh
+TimeoutStartSec=90
