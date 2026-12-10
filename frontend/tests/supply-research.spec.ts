@@ -10,6 +10,11 @@ test("risk and cost/service decision drilldowns",async({page})=>{
  await expect(page.getByRole("region",{name:"Supply research"}).getByText("$705.25",{exact:true})).toBeVisible();
  await page.getByRole("combobox",{name:"Research service target"}).selectOption("0.95");
  await expect(page.getByRole("region",{name:"Supply research"}).getByText("$0.00",{exact:true})).toBeVisible();
+ await expect(page.getByRole("heading",{name:"Economic sensitivity: choose the business penalties"})).toBeVisible();
+ await page.getByRole("slider",{name:"Terminal basket penalty"}).fill("50");
+ await expect(page.getByRole("slider",{name:"Terminal basket penalty"})).toHaveValue("50");
  await page.getByRole("button",{name:"Procurement",exact:true}).click();
  await expect(page.getByRole("heading",{name:"Probabilistic supplier arrivals"})).toBeVisible();
+ await page.getByText("Smoothed arrival alternative and support",{exact:true}).click();
+ await expect(page.getByRole("columnheader",{name:"Minimum historical support"})).toBeVisible();
 });
